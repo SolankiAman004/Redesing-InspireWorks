@@ -1,4 +1,5 @@
 module.exports = {
+  darkMode: 'class', // Enables dark mode class toggling if needed later
   content: [
     "./pages/*.{html,js}",
     "./index.html",
@@ -8,65 +9,71 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        // Primary Colors
+        // Primary Colors - Brand Signature Yellow (Buttons, CTAs, Key Highlights)
         primary: {
-          DEFAULT: "#000000", // black - Timeless sophistication
-          50: "#F5F5F5", // gray-50
-          100: "#E5E5E5", // gray-100
-          900: "#000000", // black
+          DEFAULT: "#FACC15", // Vibrant Yellow (yellow-400)
+          50: "#FEFCE8",
+          100: "#FEF9C3",
+          400: "#FACC15",
+          500: "#EAB308", // Hover state yellow
+          900: "#713F12",
         },
-        // Secondary Colors - Warm Canvas
+        // Secondary Colors - Elevated Dark Surfaces (Cards, Navbars, Sections)
         secondary: {
-          DEFAULT: "#F5F1EB", // warm-gray-50
-          50: "#FAFAF9", // warm-gray-25
-          100: "#F5F1EB", // warm-gray-50
-          200: "#EBE7E1", // warm-gray-100
+          DEFAULT: "#141414", // Deep Charcoal
+          50: "#262626",      // Hover/Active dark surface
+          100: "#1C1C1C",     // Slightly lighter dark card
+          200: "#141414",     // Base dark container
         },
-        // Accent Colors - Rose Gold
+        // Accent Colors - Warm Gold/Yellow Glows & Borders
         accent: {
-          DEFAULT: "#E8B4A0", // rose-gold-400
-          50: "#FDF6F3", // rose-gold-50
-          100: "#F9EBE5", // rose-gold-100
-          200: "#F3D7CB", // rose-gold-200
-          300: "#EDC3B1", // rose-gold-300
-          400: "#E8B4A0", // rose-gold-400
-          500: "#D89A82", // rose-gold-500
-          600: "#C88064", // rose-gold-600
+          DEFAULT: "#FDE047", // Bright Highlight Yellow (yellow-300)
+          50: "#FEFCE8",
+          100: "#FEF08A",
+          200: "#FDE047",
+          300: "#FACC15",
+          400: "#EAB308",
+          500: "#CA8A04",
+          600: "#A16207",
         },
-        // Background Colors
-        background: "#FFFFFF", // white - Clean foundation
-        surface: "#FAFAF9", // warm-gray-25 - Subtle elevation
-        // Text Colors
+        // Background Colors - Deep Black Canvas
+        background: "#09090B", // Rich Void Black (zinc-950)
+        surface: "#101010",
+        "surface-raised": "#171717",
+        border: "#27272A",
+        ink: "#F4F4F5",
+        "muted-ink": "#8F8F99",
+        
+        // Text Colors - High-Contrast White & Grays for Dark Mode
         text: {
-          primary: "#1A1A1A", // gray-900 - Comfortable reading
-          secondary: "#6B6B6B", // gray-600 - Supporting information
-          tertiary: "#9CA3AF", // gray-400
+          primary: "#FFFFFF",   // Crisp White - Main Headings & Bold Text
+          secondary: "#A1A1AA", // Soft Light Gray (zinc-400) - Body Paragraphs
+          tertiary: "#71717A",  // Muted Gray (zinc-500) - Captions & Placeholders
         },
-        // Status Colors
+        // Status Colors - Brightened for Dark Background Visibility
         success: {
-          DEFAULT: "#2D5A27", // green-800 - Booking confirmation
-          50: "#E8F5E6", // green-50
-          100: "#C8E6C4", // green-100
-          600: "#2D5A27", // green-800
+          DEFAULT: "#22C55E", // Bright Green (green-500)
+          50: "#052E16",      // Dark green tint bg
+          100: "#14532D",
+          600: "#16A34A",
         },
         warning: {
-          DEFAULT: "#B8860B", // gold-700 - Availability alerts
-          50: "#FEF9E7", // gold-50
-          100: "#FDF3D0", // gold-100
-          600: "#B8860B", // gold-700
+          DEFAULT: "#F59E0B", // Bright Amber/Gold (amber-500)
+          50: "#451A03",      // Dark amber tint bg
+          100: "#78350F",
+          600: "#D97706",
         },
         error: {
-          DEFAULT: "#8B2635", // red-800 - Helpful corrections
-          50: "#FEF2F2", // red-50
-          100: "#FEE2E2", // red-100
-          600: "#8B2635", // red-800
+          DEFAULT: "#EF4444", // Bright Red (red-500)
+          50: "#450A0A",      // Dark red tint bg
+          100: "#7F1D1D",
+          600: "#DC2626",
         },
       },
       fontFamily: {
-        display: ['Playfair Display', 'serif'], // Headlines and accents
-        body: ['Poppins', 'sans-serif'], // Body text and CTAs
-        sans: ['Poppins', 'sans-serif'],
-        serif: ['Playfair Display', 'serif'],
+        display: ['"Plus Jakarta Sans"', 'sans-serif'], // Headlines and hero text
+        body: ['Inter', 'sans-serif'],                 // Body text, cards, and buttons
+        sans: ['Inter', 'sans-serif'],                 // Default sans fallback
       },
       fontSize: {
         'hero': ['4.5rem', { lineHeight: '1.1', letterSpacing: '-0.02em' }],
@@ -76,11 +83,12 @@ module.exports = {
         'display-sm': ['1.875rem', { lineHeight: '1.35' }],
       },
       boxShadow: {
-        'card': '0 4px 20px rgba(0, 0, 0, 0.08)',
-        'modal': '0 8px 40px rgba(0, 0, 0, 0.12)',
-        'subtle': '0 2px 8px rgba(0, 0, 0, 0.06)',
-        'warm': '0 4px 20px rgba(0, 0, 0, 0.08)',
-        'warm-lg': '0 8px 40px rgba(0, 0, 0, 0.12)',
+        // Updated shadows with deeper black & subtle yellow glow options for dark mode
+        'card': '0 4px 20px rgba(0, 0, 0, 0.5)',
+        'modal': '0 8px 40px rgba(0, 0, 0, 0.75)',
+        'subtle': '0 2px 8px rgba(0, 0, 0, 0.4)',
+        'warm': '0 4px 20px rgba(250, 204, 21, 0.08)',     // Subtle yellow ambient glow
+        'warm-lg': '0 8px 30px rgba(250, 204, 21, 0.15)',  // Hover yellow glow
       },
       transitionDuration: {
         'base': '300ms',
@@ -108,7 +116,8 @@ module.exports = {
         '128': '32rem',
       },
       borderRadius: {
-        'sm': '0.125rem',
+        sm: '6px',
+        md: '8px',
       },
       letterSpacing: {
         'tighter': '-0.02em',

@@ -1,63 +1,62 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   :root {
-    /* Primary Colors */
-    --color-primary: #000000; /* black - Timeless sophistication */
-    --color-primary-50: #F5F5F5; /* gray-50 */
-    --color-primary-100: #E5E5E5; /* gray-100 */
-    --color-primary-900: #000000; /* black */
+    /* Primary Colors - Brand Signature Yellow */
+    --color-primary: #FACC15;        /* Vibrant Yellow (yellow-400) */
+    --color-primary-50: #FEFCE8;     /* yellow-50 */
+    --color-primary-100: #FEF9C3;    /* yellow-100 */
+    --color-primary-400: #FACC15;    /* yellow-400 */
+    --color-primary-500: #EAB308;    /* yellow-500 - Hover state */
+    --color-primary-900: #713F12;    /* yellow-900 */
     
-    /* Secondary Colors */
-    --color-secondary: #F5F1EB; /* warm-gray-50 - Warm canvas */
-    --color-secondary-50: #FAFAF9; /* warm-gray-25 */
-    --color-secondary-100: #F5F1EB; /* warm-gray-50 */
-    --color-secondary-200: #EBE7E1; /* warm-gray-100 */
+    /* Secondary Colors - Elevated Dark Surfaces */
+    --color-secondary: #141414;      /* Deep Charcoal */
+    --color-secondary-50: #262626;   /* Hover/Active dark surface */
+    --color-secondary-100: #1C1C1C;  /* Slightly lighter dark card / border */
+    --color-secondary-200: #141414;  /* Base dark container */
     
-    /* Accent Colors - Rose Gold */
-    --color-accent: #E8B4A0; /* rose-gold-400 - Celebration moments */
-    --color-accent-50: #FDF6F3; /* rose-gold-50 */
-    --color-accent-100: #F9EBE5; /* rose-gold-100 */
-    --color-accent-200: #F3D7CB; /* rose-gold-200 */
-    --color-accent-300: #EDC3B1; /* rose-gold-300 */
-    --color-accent-400: #E8B4A0; /* rose-gold-400 */
-    --color-accent-500: #D89A82; /* rose-gold-500 */
-    --color-accent-600: #C88064; /* rose-gold-600 */
+    /* Accent Colors - Warm Gold/Yellow Glows & Highlights */
+    --color-accent: #FDE047;         /* Bright Highlight Yellow (yellow-300) */
+    --color-accent-50: #FEFCE8;
+    --color-accent-100: #FEF08A;
+    --color-accent-200: #FDE047;
+    --color-accent-300: #FACC15;
+    --color-accent-400: #EAB308;
+    --color-accent-500: #CA8A04;
+    --color-accent-600: #A16207;
     
-    /* Background Colors */
-    --color-background: #FFFFFF; /* white - Clean foundation */
-    --color-surface: #FAFAF9; /* warm-gray-25 - Subtle elevation */
+    /* Background Colors - Deep Black Canvas */
+    --color-background: #09090B;     /* Rich Void Black (zinc-950) */
+    --color-surface: #101010;        /* Elevated Dark Card Surface */
     
-    /* Text Colors */
-    --color-text-primary: #1A1A1A; /* gray-900 - Comfortable reading */
-    --color-text-secondary: #6B6B6B; /* gray-600 - Supporting information */
-    --color-text-tertiary: #9CA3AF; /* gray-400 */
+    /* Text Colors - High-Contrast White & Grays */
+    --color-text-primary: #FFFFFF;   /* Crisp White - Headings & Bold Text */
+    --color-text-secondary: #A1A1AA; /* Soft Light Gray (zinc-400) - Body */
+    --color-text-tertiary: #71717A;  /* Muted Gray (zinc-500) - Captions */
     
-    /* Status Colors */
-    --color-success: #2D5A27; /* green-800 - Booking confirmation */
-    --color-success-50: #E8F5E6; /* green-50 */
-    --color-success-100: #C8E6C4; /* green-100 */
-    --color-success-600: #2D5A27; /* green-800 */
+    /* Status Colors - Brightened for Dark Mode Visibility */
+    --color-success: #22C55E;        /* Bright Green (green-500) */
+    --color-success-50: #052E16;     /* Dark green tint bg */
+    --color-success-100: #14532D;
+    --color-success-600: #16A34A;
     
-    --color-warning: #B8860B; /* gold-700 - Availability alerts */
-    --color-warning-50: #FEF9E7; /* gold-50 */
-    --color-warning-100: #FDF3D0; /* gold-100 */
-    --color-warning-600: #B8860B; /* gold-700 */
+    --color-warning: #F59E0B;        /* Bright Amber/Gold (amber-500) */
+    --color-warning-50: #451A03;     /* Dark amber tint bg */
+    --color-warning-100: #78350F;
+    --color-warning-600: #D97706;
     
-    --color-error: #8B2635; /* red-800 - Helpful corrections */
-    --color-error-50: #FEF2F2; /* red-50 */
-    --color-error-100: #FEE2E2; /* red-100 */
-    --color-error-600: #8B2635; /* red-800 */
+    --color-error: #EF4444;          /* Bright Red (red-500) */
+    --color-error-50: #450A0A;       /* Dark red tint bg */
+    --color-error-100: #7F1D1D;
+    --color-error-600: #DC2626;
     
-    /* Shadows */
-    --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.08);
-    --shadow-modal: 0 8px 40px rgba(0, 0, 0, 0.12);
-    --shadow-subtle: 0 2px 8px rgba(0, 0, 0, 0.06);
+    /* Shadows - Deeper Black & Yellow Ambient Glows */
+    --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.5);
+    --shadow-modal: 0 8px 40px rgba(0, 0, 0, 0.75);
+    --shadow-subtle: 0 2px 8px rgba(0, 0, 0, 0.4);
     
     /* Transitions */
     --transition-base: 300ms ease-out;
@@ -65,109 +64,109 @@
   }
   
   * {
-    @apply border-secondary-100;
+    @apply border-white/10;
   }
   
   body {
-    @apply font-body text-text-primary bg-background antialiased;
+    @apply font-body text-text-primary bg-background antialiased selection:bg-primary selection:text-black;
   }
   
   h1, h2, h3, h4, h5, h6 {
-    @apply font-display;
+    @apply font-display text-text-primary;
   }
 }
 
 @layer components {
   /* Typography Components */
   .heading-hero {
-    @apply font-display font-bold text-5xl md:text-6xl lg:text-7xl leading-tight tracking-tight;
+    @apply font-display font-extrabold text-5xl md:text-6xl lg:text-7xl leading-tight tracking-tight text-text-primary;
   }
   
   .heading-xl {
-    @apply font-display font-bold text-4xl md:text-5xl leading-tight;
+    @apply font-display font-bold text-4xl md:text-5xl leading-tight text-text-primary;
   }
   
   .heading-lg {
-    @apply font-display font-medium text-3xl md:text-4xl leading-snug;
+    @apply font-display font-bold text-3xl md:text-4xl leading-snug text-text-primary;
   }
   
   .heading-md {
-    @apply font-display font-medium text-2xl md:text-3xl leading-snug;
+    @apply font-display font-semibold text-2xl md:text-3xl leading-snug text-text-primary;
   }
   
   .heading-sm {
-    @apply font-display font-medium text-xl md:text-2xl leading-normal;
+    @apply font-display font-semibold text-xl md:text-2xl leading-normal text-text-primary;
   }
   
   .body-lg {
-    @apply font-body font-normal text-lg leading-relaxed;
+    @apply font-body font-normal text-lg leading-relaxed text-text-secondary;
   }
   
   .body-base {
-    @apply font-body font-normal text-base leading-relaxed;
+    @apply font-body font-normal text-base leading-relaxed text-text-secondary;
   }
   
   .body-sm {
-    @apply font-body font-light text-sm leading-relaxed;
+    @apply font-body font-light text-sm leading-relaxed text-text-secondary;
   }
   
   .cta-text {
-    @apply font-body font-medium text-base tracking-wide;
+    @apply font-display font-bold text-base tracking-wide;
   }
   
   .accent-text {
-    @apply font-display font-normal italic text-lg;
+    @apply font-display font-semibold text-primary text-lg;
   }
   
-  /* Button Components */
+  /* Button Components - Updated for Dark Mode Contrast */
   .btn-primary {
-    @apply bg-accent-400 text-white px-8 py-4 rounded-sm font-body font-medium 
-           hover:bg-accent-500 active:bg-accent-600 
+    @apply bg-primary text-black px-8 py-4 rounded-lg font-display font-bold 
+           hover:bg-primary-500 active:bg-accent-500 
            transition-all duration-300 ease-out
-           shadow-modal hover:shadow-card;
+           shadow-warm hover:shadow-warm-lg;
   }
   
   .btn-secondary {
-    @apply bg-primary text-white px-8 py-4 rounded-sm font-body font-medium 
-           hover:bg-text-primary active:bg-primary
+    @apply bg-secondary-50 text-text-primary border border-white/10 px-8 py-4 rounded-lg font-display font-semibold 
+           hover:bg-secondary-100 hover:border-primary/40
            transition-all duration-300 ease-out
            shadow-card hover:shadow-subtle;
   }
   
   .btn-outline {
-    @apply border border-primary text-primary px-8 py-4 rounded-sm font-body font-medium 
-           hover:bg-primary hover:text-white
+    @apply border border-primary text-primary px-8 py-4 rounded-lg font-display font-semibold 
+           hover:bg-primary hover:text-black
            transition-all duration-300 ease-out;
   }
   
   .btn-ghost {
-    @apply text-primary px-6 py-3 rounded-sm font-body font-medium 
-           hover:bg-secondary-100
+    @apply text-text-secondary px-6 py-3 rounded-lg font-body font-medium 
+           hover:text-primary hover:bg-secondary-50
            transition-all duration-300 ease-out;
   }
   
   /* Card Components */
   .card {
-    @apply bg-surface rounded-sm p-6 shadow-card 
-           transition-shadow duration-300 ease-out
-           hover:shadow-modal;
+    @apply bg-surface border border-white/10 rounded-xl p-6 shadow-card 
+           transition-all duration-300 ease-out
+           hover:border-primary/30 hover:shadow-warm;
   }
   
   .card-elevated {
-    @apply bg-background rounded-sm p-8 shadow-modal;
+    @apply bg-secondary border border-white/10 rounded-xl p-8 shadow-modal;
   }
   
   /* Form Components */
   .input-base {
-    @apply w-full px-4 py-3 border border-secondary-100 rounded-sm
-           bg-background text-text-primary
-           focus:outline-none focus:border-accent-400 focus:ring-2 focus:ring-accent-100
+    @apply w-full px-4 py-3 border border-white/10 rounded-lg
+           bg-surface text-text-primary
+           focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20
            transition-all duration-300 ease-out
-           placeholder:text-text-secondary;
+           placeholder:text-text-tertiary;
   }
   
   .input-error {
-    @apply border-error-600 focus:border-error-600 focus:ring-error-100;
+    @apply border-error focus:border-error focus:ring-error/20;
   }
   
   .label-base {
@@ -215,11 +214,11 @@
   }
   
   .shadow-warm {
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 20px rgba(250, 204, 21, 0.12);
   }
   
   .shadow-warm-lg {
-    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 8px 30px rgba(250, 204, 21, 0.22);
   }
 }
 
@@ -250,4 +249,125 @@
 
 .animate-slideUp {
   animation: slideUp 300ms ease-out forwards;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.glass-nav {
+  background: rgba(9, 9, 11, 0.72);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border-bottom: 1px solid rgba(39, 39, 42, 0.5);
+  transition: background 0.4s ease, border-color 0.4s ease;
+}
+
+.glass-nav.scrolled {
+  background: rgba(9, 9, 11, 0.94);
+  border-bottom-color: #27272A;
+}
+
+.word-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+.word {
+  display: inline-block;
+  will-change: transform;
+}
+
+.bento-tile {
+  transition: border-color 0.35s ease, box-shadow 0.35s ease, transform 0.35s ease;
+}
+
+.bento-tile:hover {
+  border-color: rgba(250, 204, 21, 0.35);
+  box-shadow: 0 0 0 1px rgba(250, 204, 21, 0.1), 0 20px 40px rgba(0, 0, 0, 0.4);
+  transform: translateY(-3px);
+}
+
+.magnetic {
+  display: inline-flex;
+  will-change: transform;
+}
+
+.horizontal-scroll-section {
+  overflow: hidden;
+}
+
+.marquee-mask {
+  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+}
+
+.client-logo {
+  filter: grayscale(100%);
+  opacity: 0.5;
+  transition: filter 0.3s ease, opacity 0.3s ease;
+}
+
+.client-logo:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+.process-step .step-circle {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.process-step:hover .step-circle {
+  transform: scale(1.08);
+  box-shadow: 0 0 0 4px rgba(250, 204, 21, 0.15), 0 0 24px rgba(250, 204, 21, 0.3);
+}
+
+.faq-item {
+  transition: border-color 0.3s ease;
+}
+
+.faq-item.open {
+  border-color: rgba(250, 204, 21, 0.35);
+}
+
+.faq-answer {
+  overflow: hidden;
+  height: 0;
+}
+
+.faq-icon {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.faq-item.open .faq-icon {
+  transform: rotate(45deg);
+  color: #FACC15;
+}
+
+.why-card {
+  transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.why-card:hover {
+  border-color: rgba(250, 204, 21, 0.35);
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.newsletter-input:focus {
+  outline: none;
+  border-color: #FACC15;
+  box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.15);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .word {
+    transform: none !important;
+  }
+
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
