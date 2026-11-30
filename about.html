@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Inspire Works — Empowering Ideas, Elevating Brands</title>
+    <meta name="description" content="Learn about Inspire Works, a digital agency specializing in web design, development, branding, UI/UX, and digital marketing. We work with you to make your vision a reality.">
+
+    <link rel="stylesheet" href="css/main.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+</head>
+
+<body class="bg-background text-ink font-body antialiased overflow-x-hidden">
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav id="navbar" class="glass-nav fixed top-0 left-0 right-0 z-50" aria-label="Main navigation">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center space-x-2 group" aria-label="Inspire Works home">
+                    <i class="fa-solid fa-star-of-life text-primary text-xl group-hover:rotate-180 transition-transform duration-500" aria-hidden="true"></i>
+                    <span class="font-display font-bold text-lg text-ink tracking-tight">Inspire Works</span>
+                </a>
+
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="index.html" class="text-sm font-medium text-muted-ink hover:text-ink transition-colors">Home</a>
+                    <a href="services.html" class="text-sm font-medium text-muted-ink hover:text-ink transition-colors">Services</a>
+                    <a href="portfolio.html" class="text-sm font-medium text-muted-ink hover:text-ink transition-colors">Portfolio</a>
+                    <a href="about.html" class="text-sm font-medium text-ink hover:text-ink transition-colors" aria-current="page">About</a>
+                    <a href="contact.html" class="magnetic group inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold rounded-sm text-background bg-primary hover:bg-primary-500 transition-all duration-300">
+                        <i class="fa-solid fa-paper-plane mr-2 fa-bounce" aria-hidden="true"></i>
+                        Contact Us
+                    </a>
+                </div>
+
+                <button id="mobile-toggle" class="md:hidden text-ink p-2" type="button" aria-label="Open navigation menu" aria-controls="mobile-menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars text-xl" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden border-t border-border bg-surface">
+            <div class="px-6 py-4 space-y-3">
+                <a href="index.html" class="block text-ink text-sm font-medium">Home</a>
+                <a href="services.html" class="block text-muted-ink text-sm font-medium">Services</a>
+                <a href="portfolio.html" class="block text-muted-ink text-sm font-medium">Portfolio</a>
+                <a href="about.html" class="block text-primary text-sm font-medium" aria-current="page">About</a>
+                <a href="contact.html" class="magnetic block w-full text-center px-5 py-2.5 text-sm font-semibold rounded-sm text-background bg-primary mt-3">
+                    <i class="fa-solid fa-paper-plane mr-2" aria-hidden="true"></i>Contact Us
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ================= 1. HERO ================= -->
+        <section id="hero" class="relative min-h-screen flex items-center overflow-hidden pt-20">
+            <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+                <div class="blob-a absolute -top-40 right-[-8rem] h-[28rem] w-[28rem] rounded-full bg-primary/8 blur-3xl"></div>
+                <div class="blob-b absolute bottom-0 left-[-10rem] h-80 w-80 rounded-full bg-primary/5 blur-3xl"></div>
+            </div>
+
+            <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 w-full">
+                <div class="grid lg:grid-cols-[1.1fr_0.9fr] gap-14 lg:gap-20 items-center">
+                    <div>
+                        <span class="hero-eyebrow inline-flex items-center gap-2 text-xs font-medium tracking-[0.2em] uppercase text-primary mb-6 border-l-2 border-primary pl-4">
+                            <i class="fa-solid fa-seedling fa-beat" aria-hidden="true"></i>
+                            About Inspire Works
+                        </span>
+
+                        <h1 class="hero-title font-display text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.05] mb-6">
+                            We work with you<br>
+                            to make your <span class="text-primary">vision</span> a reality.
+                        </h1>
+
+                        <p class="hero-subtitle text-base md:text-lg text-muted-ink max-w-xl leading-relaxed mb-8">
+                            At Inspire Works, we specialize in crafting innovative digital solutions — web design, branding, UI/UX, and digital marketing. Our expert team combines creativity and precision to deliver tailored experiences that elevate brands, enhance engagement, and drive business success.
+                        </p>
+
+                        <div class="hero-cta flex flex-col sm:flex-row gap-4 mb-10">
+                            <a href="contact.html" class="magnetic group inline-flex items-center justify-center px-7 py-3.5 text-sm font-semibold rounded-sm text-background bg-primary hover:bg-primary-500 transition-all duration-300">
+                                <i class="fa-solid fa-rocket mr-2 group-hover:fa-bounce" aria-hidden="true"></i>
+                                Start Your Project
+                            </a>
+                            <a href="services.html" class="inline-flex items-center justify-center px-7 py-3.5 text-sm font-semibold rounded-sm text-ink border border-border hover:border-primary hover:text-primary transition-all duration-300">
+                                <i class="fa-solid fa-layer-group mr-2" aria-hidden="true"></i>
+                                Explore Services
+                            </a>
+                        </div>
+
+                        <div class="hero-trust flex flex-wrap gap-x-6 gap-y-2 text-xs text-muted-ink">
+                            <span class="flex items-center gap-1.5">
+                                <i class="fa-solid fa-circle-check text-primary" aria-hidden="true"></i>
+                                Ahmedabad, India
+                            </span>
+                            <span class="flex items-center gap-1.5">
+                                <i class="fa-solid fa-chart-line text-primary fa-fade" aria-hidden="true"></i>
+                                Result-driven experiences
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="hero-panel relative mx-auto w-full max-w-md">
+                        <div class="absolute -inset-5 rounded-sm border border-primary/20 rotate-3" aria-hidden="true"></div>
+                        <div class="relative rounded-sm border border-border bg-surface p-7 md:p-9 shadow-card">
+                            <div class="flex items-center justify-between mb-8">
+                                <span class="text-xs uppercase tracking-[0.18em] text-muted-ink">What we bring</span>
+                                <i class="fa-solid fa-arrow-right text-primary" aria-hidden="true"></i>
+                                <span class="text-xs uppercase tracking-[0.18em] text-muted-ink">To every project</span>
+                            </div>
+
+                            <div class="space-y-4">
+                                <div class="hero-step flex items-center gap-4 rounded-sm border border-border bg-background p-4">
+                                    <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary">
+                                        <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+                                    </span>
+                                    <div>
+                                        <p class="font-display font-semibold text-ink">Innovative design</p>
+                                        <p class="mt-1 text-sm text-muted-ink">User-centric, modern, and bold</p>
+                                    </div>
+                                </div>
+
+                                <div class="ml-9 h-5 border-l border-dashed border-primary/50" aria-hidden="true"></div>
+
+                                <div class="hero-step flex items-center gap-4 rounded-sm border border-primary/30 bg-primary/5 p-4">
+                                    <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary text-background">
+                                        <i class="fa-solid fa-code" aria-hidden="true"></i>
+                                    </span>
+                                    <div>
+                                        <p class="font-display font-semibold text-ink">Precision build</p>
+                                        <p class="mt-1 text-sm text-muted-ink">Clean code, fast performance</p>
+                                    </div>
+                                </div>
+
+                                <div class="ml-9 h-5 border-l border-dashed border-primary/50" aria-hidden="true"></div>
+
+                                <div class="hero-step flex items-center gap-4 rounded-sm border border-border bg-background p-4">
+                                    <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary">
+                                        <i class="fa-solid fa-users" aria-hidden="true"></i>
+                                    </span>
+                                    <div>
+                                        <p class="font-display font-semibold text-ink">True collaboration</p>
+                                        <p class="mt-1 text-sm text-muted-ink">We listen, then we build</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <p class="mt-7 text-center text-xs text-muted-ink">Creativity · Precision · Impact</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-scroll absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2">
+                <span class="text-[10px] uppercase tracking-[0.2em] text-muted-ink">Scroll</span>
+                <i class="fa-solid fa-arrow-down text-muted-ink fa-bounce" aria-hidden="true"></i>
+            </div>
+        </section>
+
+        <!-- ================= 2. STORY ================= -->
+        <section id="story" class="py-24 bg-surface border-y border-border">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="grid lg:grid-cols-[0.9fr_1.1fr] gap-12 lg:gap-20 items-start">
+                    <div data-masked-reveal>
+                        <span class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-4 block">
+                            <i class="fa-solid fa-book-open mr-2" aria-hidden="true"></i>Our Story
+                        </span>
+                        <h2 class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight">
+                            Built on a simple belief: great ideas deserve great execution.
+                        </h2>
+                    </div>
+
+                    <div class="space-y-5 text-sm md:text-base text-muted-ink leading-relaxed story-content">
+                        <p>
+                            Inspire Works began with a straightforward mission — to help brands translate their vision into digital experiences that feel as good as they look. Too often, ambitious ideas get lost in clunky interfaces, inconsistent branding, or slow, outdated websites.
+                        </p>
+                        <p>
+                            We set out to change that. Based in Ahmedabad, our team blends strategic thinking with hands-on craft. Whether it’s a full brand identity, a complex web platform, or a focused marketing campaign, we approach every project with the same level of care: understand deeply, design intentionally, and build for real‑world results.
+                        </p>
+                        <p>
+                            Today, we work with startups, small businesses, and growing agencies who value clarity, collaboration, and work that actually moves the needle.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 3. MISSION & VISION ================= -->
+        <section id="mission-vision" class="py-24 bg-background">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center mb-14" data-masked-reveal>
+                    <h2 class="font-display text-3xl md:text-4xl font-bold text-ink">
+                        Mission &amp; <span class="text-primary">Vision</span>
+                    </h2>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bento-tile rounded-sm border border-border bg-surface p-8 md:p-10">
+                        <div class="w-12 h-12 rounded-sm bg-primary/10 flex items-center justify-center mb-6">
+                            <i class="fa-solid fa-bullseye text-primary text-xl" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-ink mb-3">Our Mission</h3>
+                        <p class="text-sm text-muted-ink leading-relaxed">
+                            To transform your vision into reality with innovative designs, seamless functionality, and a user‑centric approach — helping you enhance your online presence, boost engagement, and drive success in an ever‑evolving digital world.
+                        </p>
+                    </div>
+
+                    <div class="bento-tile rounded-sm border border-border bg-surface p-8 md:p-10">
+                        <div class="w-12 h-12 rounded-sm bg-primary/10 flex items-center justify-center mb-6">
+                            <i class="fa-solid fa-eye text-primary text-xl" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-ink mb-3">Our Vision</h3>
+                        <p class="text-sm text-muted-ink leading-relaxed">
+                            A digital landscape where every brand — regardless of size — has access to thoughtful, well‑crafted experiences that build trust, spark connection, and create lasting impact.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 4. CORE VALUES ================= -->
+        <section id="values" class="py-24 bg-surface border-y border-border">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center mb-14" data-masked-reveal>
+                    <h2 class="font-display text-3xl md:text-4xl font-bold text-ink">What We Stand For</h2>
+                    <p class="mt-3 text-sm text-muted-ink max-w-xl mx-auto">
+                        Principles that guide every project, every decision, and every relationship.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                    <div class="bento-tile md:col-span-2 rounded-sm border border-border bg-background p-7 md:p-8">
+                        <div class="flex items-start gap-5">
+                            <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary">
+                                <i class="fa-solid fa-handshake-angle text-xl" aria-hidden="true"></i>
+                            </span>
+                            <div>
+                                <h3 class="font-display text-lg font-semibold text-ink mb-2">Collaboration over assumptions</h3>
+                                <p class="text-sm text-muted-ink leading-relaxed">
+                                    We don’t guess what you need. We ask, listen, and co‑create. Your input shapes every milestone.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bento-tile rounded-sm border border-border bg-background p-7 md:p-8">
+                        <div class="w-12 h-12 rounded-sm bg-primary/10 flex items-center justify-center mb-5">
+                            <i class="fa-solid fa-gem text-primary text-xl" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="font-display text-lg font-semibold text-ink mb-2">Craft over shortcuts</h3>
+                        <p class="text-sm text-muted-ink leading-relaxed">
+                            Clean code, thoughtful typography, and pixel‑perfect layouts are not extras — they’re the baseline.
+                        </p>
+                    </div>
+
+                    <div class="bento-tile rounded-sm border border-border bg-background p-7 md:p-8">
+                        <div class="w-12 h-12 rounded-sm bg-primary/10 flex items-center justify-center mb-5">
+                            <i class="fa-solid fa-scale-balanced text-primary text-xl" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="font-display text-lg font-semibold text-ink mb-2">Transparency always</h3>
+                        <p class="text-sm text-muted-ink leading-relaxed">
+                            Clear scopes, honest timelines, and no hidden fees. You always know where things stand.
+                        </p>
+                    </div>
+
+                    <div class="bento-tile md:col-span-2 rounded-sm border border-border bg-background p-7 md:p-8">
+                        <div class="flex items-start gap-5">
+                            <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary">
+                                <i class="fa-solid fa-chart-line text-xl" aria-hidden="true"></i>
+                            </span>
+                            <div>
+                                <h3 class="font-display text-lg font-semibold text-ink mb-2">Results that matter</h3>
+                                <p class="text-sm text-muted-ink leading-relaxed">
+                                    Beautiful design is only the start. We optimise for engagement, conversions, and long‑term growth.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 5. SERVICES SNAPSHOT ================= -->
+        <section id="services-snapshot" class="py-24 bg-background">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12" data-masked-reveal>
+                    <div>
+                        <span class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block">
+                            <i class="fa-solid fa-layer-group mr-2" aria-hidden="true"></i>What We Do
+                        </span>
+                        <h2 class="font-display text-3xl md:text-4xl font-bold text-ink">Full‑spectrum digital services</h2>
+                    </div>
+                    <a href="services.html" class="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:gap-3 transition-all">
+                        View all services <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <a href="services.html" class="bento-tile group rounded-sm border border-border bg-surface p-6 flex items-start gap-4">
+                        <i class="fa-solid fa-code text-primary text-xl mt-1" aria-hidden="true"></i>
+                        <div>
+                            <h3 class="font-display font-semibold text-ink group-hover:text-primary transition-colors">Web Development</h3>
+                            <p class="mt-1 text-sm text-muted-ink">Fast, scalable, modern websites.</p>
+                        </div>
+                    </a>
+                    <a href="services.html" class="bento-tile group rounded-sm border border-border bg-surface p-6 flex items-start gap-4">
+                        <i class="fa-solid fa-pen-ruler text-primary text-xl mt-1" aria-hidden="true"></i>
+                        <div>
+                            <h3 class="font-display font-semibold text-ink group-hover:text-primary transition-colors">UI/UX Design</h3>
+                            <p class="mt-1 text-sm text-muted-ink">Interfaces that feel effortless.</p>
+                        </div>
+                    </a>
+                    <a href="services.html" class="bento-tile group rounded-sm border border-border bg-surface p-6 flex items-start gap-4">
+                        <i class="fa-solid fa-palette text-primary text-xl mt-1" aria-hidden="true"></i>
+                        <div>
+                            <h3 class="font-display font-semibold text-ink group-hover:text-primary transition-colors">Branding</h3>
+                            <p class="mt-1 text-sm text-muted-ink">Identities with a clear point of view.</p>
+                        </div>
+                    </a>
+                    <a href="services.html" class="bento-tile group rounded-sm border border-border bg-surface p-6 flex items-start gap-4">
+                        <i class="fa-solid fa-mobile-screen-button text-primary text-xl mt-1" aria-hidden="true"></i>
+                        <div>
+                            <h3 class="font-display font-semibold text-ink group-hover:text-primary transition-colors">Mobile Apps</h3>
+                            <p class="mt-1 text-sm text-muted-ink">Native‑feel experiences on the go.</p>
+                        </div>
+                    </a>
+                    <a href="services.html" class="bento-tile group rounded-sm border border-border bg-surface p-6 flex items-start gap-4">
+                        <i class="fa-solid fa-bullhorn text-primary text-xl mt-1" aria-hidden="true"></i>
+                        <div>
+                            <h3 class="font-display font-semibold text-ink group-hover:text-primary transition-colors">Digital Marketing</h3>
+                            <p class="mt-1 text-sm text-muted-ink">Campaigns built for measurable growth.</p>
+                        </div>
+                    </a>
+                    <a href="services.html" class="bento-tile group rounded-sm border border-border bg-surface p-6 flex items-start gap-4">
+                        <i class="fa-solid fa-magnifying-glass-chart text-primary text-xl mt-1" aria-hidden="true"></i>
+                        <div>
+                            <h3 class="font-display font-semibold text-ink group-hover:text-primary transition-colors">SEO &amp; Analytics</h3>
+                            <p class="mt-1 text-sm text-muted-ink">Be found. Understand what works.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 6. PROCESS (NEW) ================= -->
+        <section id="process" class="py-24 bg-surface border-y border-border">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center mb-16" data-masked-reveal>
+                    <span class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block">
+                        <i class="fa-solid fa-route mr-2" aria-hidden="true"></i>How We Work
+                    </span>
+                    <h2 class="font-display text-3xl md:text-4xl font-bold text-ink">A proven 4‑step process</h2>
+                    <p class="mt-3 text-sm text-muted-ink max-w-xl mx-auto">
+                        From first conversation to final launch — here's how we take your project from idea to reality.
+                    </p>
+                </div>
+
+                <div class="relative">
+                    <div class="hidden md:block absolute top-8 left-[12%] right-[12%] h-0.5 bg-border" aria-hidden="true">
+                        <div id="process-line" class="h-full w-0 bg-primary"></div>
+                    </div>
+
+                    <div class="grid md:grid-cols-4 gap-10 md:gap-6">
+                        <div class="process-step text-center relative">
+                            <div class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10">
+                                <span class="font-display font-bold text-primary text-lg">01</span>
+                            </div>
+                            <h3 class="font-display font-semibold text-ink mb-2">Discover</h3>
+                            <p class="text-sm text-muted-ink leading-relaxed">We learn your goals, audience, and constraints through a focused kickoff conversation.</p>
+                        </div>
+
+                        <div class="process-step text-center relative">
+                            <div class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10">
+                                <span class="font-display font-bold text-primary text-lg">02</span>
+                            </div>
+                            <h3 class="font-display font-semibold text-ink mb-2">Design</h3>
+                            <p class="text-sm text-muted-ink leading-relaxed">We map the experience, then design user‑centric screens with pixel‑perfect attention to detail.</p>
+                        </div>
+
+                        <div class="process-step text-center relative">
+                            <div class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10">
+                                <span class="font-display font-bold text-primary text-lg">03</span>
+                            </div>
+                            <h3 class="font-display font-semibold text-ink mb-2">Develop</h3>
+                            <p class="text-sm text-muted-ink leading-relaxed">We build fast, scalable, animation‑rich products with clean, modern, maintainable code.</p>
+                        </div>
+
+                        <div class="process-step text-center relative">
+                            <div class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10">
+                                <span class="font-display font-bold text-primary text-lg">04</span>
+                            </div>
+                            <h3 class="font-display font-semibold text-ink mb-2">Launch</h3>
+                            <p class="text-sm text-muted-ink leading-relaxed">We test, deploy, and stay with you through launch — plus 30 days of free post‑launch support.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 7. TEAM / FOUNDER (NEW) ================= -->
+        <section id="team" class="py-24 bg-background">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center mb-14" data-masked-reveal>
+                    <span class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block">
+                        <i class="fa-solid fa-user-group mr-2" aria-hidden="true"></i>Who We Are
+                    </span>
+                    <h2 class="font-display text-3xl md:text-4xl font-bold text-ink">The people behind the work</h2>
+                    <p class="mt-3 text-sm text-muted-ink max-w-xl mx-auto">
+                        A small, focused team that cares deeply about the craft — and the clients we get to build with.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Founder card -->
+                    <div class="team-card group md:col-span-1 rounded-sm border border-border bg-surface overflow-hidden">
+                        <div class="h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?q=80&w=800&auto=format&fit=crop"
+                                 alt="Nikita — Founder and Creative Lead at Inspire Works"
+                                 class="w-full h-full object-cover grayscale-[15%] transition duration-500 group-hover:grayscale-0 group-hover:scale-105"
+                                 loading="lazy"
+                                 onerror="this.style.display='none'">
+                        </div>
+                        <div class="p-6">
+                            <span class="text-[10px] uppercase tracking-[0.18em] text-primary font-semibold">Founder &amp; Creative Lead</span>
+                            <h3 class="font-display text-xl font-bold text-ink mt-1 mb-2">Nikita</h3>
+                            <p class="text-sm text-muted-ink leading-relaxed">
+                                Leads design direction and client strategy at Inspire Works. Believes the best digital work comes from listening first, then building with intention.
+                            </p>
+                            <div class="flex items-center gap-3 mt-4">
+                                <a href="mailto:nikita.inpsireworks@gmail.com" class="text-muted-ink hover:text-primary transition-colors" aria-label="Email Nikita">
+                                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                                </a>
+                                <span class="text-xs text-muted-ink">Ahmedabad, India</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Extended team card 1 -->
+                    <div class="team-card rounded-sm border border-border bg-surface p-7 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-sm bg-primary/10 flex items-center justify-center mb-6">
+                                <i class="fa-solid fa-pen-nib text-primary text-xl" aria-hidden="true"></i>
+                            </div>
+                            <span class="text-[10px] uppercase tracking-[0.18em] text-primary font-semibold">Extended Network</span>
+                            <h3 class="font-display text-xl font-bold text-ink mt-1 mb-2">Design &amp; Brand</h3>
+                            <p class="text-sm text-muted-ink leading-relaxed">
+                                A trusted network of UI/UX designers, illustrators, and brand strategists we bring in per project — so you always get the right specialist for the brief.
+                            </p>
+                        </div>
+                        <p class="mt-6 text-xs text-muted-ink">
+                            <i class="fa-solid fa-circle-check text-primary mr-1" aria-hidden="true"></i>
+                            Handpicked for each engagement
+                        </p>
+                    </div>
+
+                    <!-- Extended team card 2 -->
+                    <div class="team-card rounded-sm border border-border bg-surface p-7 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-sm bg-primary/10 flex items-center justify-center mb-6">
+                                <i class="fa-solid fa-terminal text-primary text-xl" aria-hidden="true"></i>
+                            </div>
+                            <span class="text-[10px] uppercase tracking-[0.18em] text-primary font-semibold">Extended Network</span>
+                            <h3 class="font-display text-xl font-bold text-ink mt-1 mb-2">Development &amp; Growth</h3>
+                            <p class="text-sm text-muted-ink leading-relaxed">
+                                Developers and marketers we collaborate with on larger builds — from backend integrations to SEO, content, and paid campaigns.
+                            </p>
+                        </div>
+                        <p class="mt-6 text-xs text-muted-ink">
+                            <i class="fa-solid fa-circle-check text-primary mr-1" aria-hidden="true"></i>
+                            Assembled for scale
+                        </p>
+                    </div>
+                </div>
+
+                <p class="mt-10 text-center text-sm text-muted-ink">
+                    Want to collaborate with us?
+                    <a href="contact.html" class="text-primary hover:underline font-medium">Get in touch</a>.
+                </p>
+            </div>
+        </section>
+
+        <!-- ================= 8. TESTIMONIALS (NEW) ================= -->
+        <section id="testimonials" class="py-24 bg-surface border-y border-border">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center mb-14" data-masked-reveal>
+                    <h2 class="font-display text-3xl md:text-4xl font-bold text-ink">What Our Clients Say</h2>
+                    <p class="mt-3 text-sm text-muted-ink max-w-xl mx-auto">
+                        A few words from people we've had the pleasure of building with.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="testimonial-card bg-background border border-border rounded-sm p-7 magnetic-card">
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150&auto=format&fit=crop" alt="Priya Sharma" class="w-10 h-10 rounded-full object-cover border border-border">
+                            <div>
+                                <div class="text-sm font-semibold text-ink">Priya Sharma</div>
+                                <div class="text-xs text-muted-ink">Founder, StartupX</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-0.5 mb-3 text-primary text-xs" aria-label="5 out of 5 stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-sm text-muted-ink leading-relaxed italic">"Working with Inspire Works felt genuinely collaborative. They asked the right questions early, kept us in the loop, and shipped a site that exceeded what we thought was possible on our budget."</p>
+                    </div>
+
+                    <div class="testimonial-card bg-background border border-border rounded-sm p-7 magnetic-card">
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop" alt="Rahul Verma" class="w-10 h-10 rounded-full object-cover border border-border">
+                            <div>
+                                <div class="text-sm font-semibold text-ink">Rahul Verma</div>
+                                <div class="text-xs text-muted-ink">Marketing Head, BrandCo</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-0.5 mb-3 text-primary text-xs" aria-label="5 out of 5 stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-sm text-muted-ink leading-relaxed italic">"The team understood our users better than we did. Communication was clear throughout, and the redesign noticeably lifted engagement within the first month."</p>
+                    </div>
+
+                    <div class="testimonial-card bg-background border border-border rounded-sm p-7 magnetic-card">
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=150&auto=format&fit=crop" alt="Ananya Iyer" class="w-10 h-10 rounded-full object-cover border border-border">
+                            <div>
+                                <div class="text-sm font-semibold text-ink">Ananya Iyer</div>
+                                <div class="text-xs text-muted-ink">Co-founder, CreativeLab</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-0.5 mb-3 text-primary text-xs" aria-label="5 out of 5 stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-sm text-muted-ink leading-relaxed italic">"From branding to digital marketing, Inspire Works handled everything with incredible care. Our brand finally feels cohesive and our growth speaks for itself."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 9. STATS ================= -->
+        <section id="stats" class="py-16 border-y border-border bg-background">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div class="stat-item">
+                        <i class="fa-solid fa-diagram-project text-primary text-2xl mb-3" aria-hidden="true"></i>
+                        <div class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1" data-target="50">0</div>
+                        <div class="text-xs uppercase tracking-wider text-muted-ink">Projects Delivered</div>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fa-solid fa-face-smile text-primary text-2xl mb-3 fa-beat" aria-hidden="true"></i>
+                        <div class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1" data-target="30">0</div>
+                        <div class="text-xs uppercase tracking-wider text-muted-ink">Happy Clients</div>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fa-solid fa-calendar-check text-primary text-2xl mb-3" aria-hidden="true"></i>
+                        <div class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1" data-target="5">0</div>
+                        <div class="text-xs uppercase tracking-wider text-muted-ink">Years Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fa-solid fa-star text-primary text-2xl mb-3 fa-fade" aria-hidden="true"></i>
+                        <div class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1" data-target="4.9" data-decimal="1">0</div>
+                        <div class="text-xs uppercase tracking-wider text-muted-ink">Average Rating</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 10. CTA ================= -->
+        <section class="py-24 bg-primary relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-72 h-72 bg-background/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3" aria-hidden="true"></div>
+            <div class="absolute bottom-0 left-0 w-56 h-56 bg-background/10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/4" aria-hidden="true"></div>
+
+            <div class="max-w-3xl mx-auto px-6 text-center relative z-10" data-masked-reveal>
+                <i class="fa-solid fa-handshake-angle text-4xl text-background/60 mb-6 fa-beat" aria-hidden="true"></i>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-background mb-4">Let’s build something meaningful.</h2>
+                <p class="text-base text-background/75 mb-8 max-w-xl mx-auto">
+                    Have a project in mind? We’d love to hear about it. Tell us where you are and where you want to go — we’ll help you get there.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                    <a href="contact.html" class="magnetic inline-flex items-center justify-center px-7 py-3.5 text-sm font-semibold rounded-sm text-primary bg-background hover:bg-surface transition-all">
+                        <i class="fa-solid fa-rocket mr-2 fa-bounce" aria-hidden="true"></i>
+                        Contact Us
+                    </a>
+                    <a href="portfolio.html" class="inline-flex items-center justify-center px-7 py-3.5 text-sm font-semibold rounded-sm text-background border-2 border-background/30 hover:border-background hover:bg-background/10 transition-all">
+                        <i class="fa-solid fa-folder-open mr-2" aria-hidden="true"></i>
+                        See Our Work
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-surface border-t border-border pt-14 pb-8">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-10 mb-10">
+                <div class="md:col-span-2">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i class="fa-solid fa-star-of-life text-primary text-lg" aria-hidden="true"></i>
+                        <span class="font-display font-bold text-lg text-ink">Inspire Works</span>
+                    </div>
+                    <p class="text-sm text-muted-ink max-w-sm leading-relaxed">
+                        Your trusted partner for web and digital growth. We empower businesses, startups, and agencies with innovative, user-centric, and result-driven digital experiences. Based in India.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-xs font-semibold uppercase tracking-wider text-ink mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5">
+                        <li><a href="services.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Services</a></li>
+                        <li><a href="portfolio.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Portfolio</a></li>
+                        <li><a href="about.html" class="text-sm text-muted-ink hover:text-primary transition-colors">About Us</a></li>
+                        <li><a href="contact.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xs font-semibold uppercase tracking-wider text-ink mb-4">Contact</h4>
+                    <ul class="space-y-2.5 text-sm text-muted-ink">
+                        <li><i class="fa-solid fa-location-dot text-primary mr-2" aria-hidden="true"></i>Ahmedabad, India</li>
+                        <li><a href="mailto:nikita.inpsireworks@gmail.com" class="hover:text-primary transition-colors"><i class="fa-solid fa-envelope text-primary mr-2" aria-hidden="true"></i>nikita.inpsireworks@gmail.com</a></li>
+                        <li><a href="tel:+918051164703" class="hover:text-primary transition-colors"><i class="fa-solid fa-phone text-primary mr-2" aria-hidden="true"></i>+91 8051164703</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-border pt-6 text-center">
+                <p class="text-xs text-muted-ink">© 2025 Inspire Works. All Rights Reserved. | Empowering Ideas, Elevating Brands</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= GSAP ANIMATIONS ================= -->
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        /* ---------- Navbar scroll state ---------- */
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 40);
+        }, { passive: true });
+
+        /* ---------- Hero entrance ---------- */
+        if (!reduceMotion) {
+            const heroTl = gsap.timeline({ defaults: { ease: 'power3.out' }, delay: 0.2 });
+            gsap.set(['.hero-eyebrow', '.hero-title', '.hero-subtitle', '.hero-cta', '.hero-trust', '.hero-scroll'], { opacity: 0, y: 30 });
+
+            heroTl
+                .to('.hero-eyebrow', { opacity: 1, y: 0, duration: 0.6 })
+                .to('.hero-title', { opacity: 1, y: 0, duration: 0.9 }, '-=0.35')
+                .to('.hero-subtitle', { opacity: 1, y: 0, duration: 0.7 }, '-=0.5')
+                .to('.hero-cta', { opacity: 1, y: 0, duration: 0.6 }, '-=0.4')
+                .to('.hero-trust', { opacity: 1, y: 0, duration: 0.5 }, '-=0.3')
+                .to('.hero-scroll', { opacity: 1, y: 0, duration: 0.4 }, '-=0.2');
+
+            gsap.to('.blob-a', {
+                yPercent: 28, ease: 'none',
+                scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true }
+            });
+            gsap.to('.blob-b', {
+                yPercent: -22, ease: 'none',
+                scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true }
+            });
+        }
+
+        /* ---------- Masked word reveal ---------- */
+        function splitMaskedReveal(element) {
+            const heading = element.querySelector('h1, h2, h3');
+            if (!heading) return;
+
+            heading.setAttribute('aria-label', heading.textContent.trim());
+            const walker = document.createTreeWalker(heading, NodeFilter.SHOW_TEXT);
+            const textNodes = [];
+            while (walker.nextNode()) textNodes.push(walker.currentNode);
+
+            textNodes.forEach(textNode => {
+                const fragment = document.createDocumentFragment();
+                textNode.textContent.split(/(\s+)/).forEach(part => {
+                    if (!part.trim()) {
+                        fragment.appendChild(document.createTextNode(part));
+                        return;
+                    }
+                    const mask = document.createElement('span');
+                    mask.className = 'word-mask';
+                    mask.setAttribute('aria-hidden', 'true');
+                    const word = document.createElement('span');
+                    word.className = 'word';
+                    word.textContent = part;
+                    mask.appendChild(word);
+                    fragment.appendChild(mask);
+                });
+                textNode.parentNode.replaceChild(fragment, textNode);
+            });
+        }
+
+        document.querySelectorAll('[data-masked-reveal]').forEach(el => {
+            if (reduceMotion) return;
+            splitMaskedReveal(el);
+            const words = el.querySelectorAll('.word');
+            gsap.fromTo(words, { yPercent: 110 }, {
+                yPercent: 0,
+                duration: 0.8,
+                ease: 'power3.out',
+                stagger: 0.035,
+                scrollTrigger: { trigger: el, start: 'top 82%', once: true }
+            });
+        });
+
+        /* ---------- Story paragraphs ---------- */
+        if (!reduceMotion) {
+            gsap.fromTo('.story-content p', { opacity: 0, y: 20 }, {
+                opacity: 1, y: 0, duration: 0.6, stagger: 0.12, ease: 'power3.out',
+                scrollTrigger: { trigger: '#story', start: 'top 75%', once: true }
+            });
+        }
+
+        /* ---------- Bento tiles (values) ---------- */
+        gsap.fromTo('#values [data-bento-tile], #values .bento-tile, #mission-vision .bento-tile', { opacity: 0, y: 40 }, {
+            opacity: 1, y: 0, duration: 0.7, stagger: 0.08, ease: 'power3.out',
+            scrollTrigger: { trigger: '#values', start: 'top 75%', once: true }
+        });
+
+        /* ---------- Services snapshot ---------- */
+        gsap.fromTo('#services-snapshot .bento-tile', { opacity: 0, y: 30 }, {
+            opacity: 1, y: 0, duration: 0.6, stagger: 0.06, ease: 'power3.out',
+            scrollTrigger: { trigger: '#services-snapshot', start: 'top 80%', once: true }
+        });
+
+        /* ---------- Process: line draw + step stagger ---------- */
+        const processLine = document.getElementById('process-line');
+        if (processLine && !reduceMotion) {
+            gsap.to(processLine, {
+                width: '100%',
+                ease: 'none',
+                scrollTrigger: {
+                    trigger: '#process',
+                    start: 'top 70%',
+                    end: 'bottom 60%',
+                    scrub: 1
+                }
+            });
+        }
+        gsap.fromTo('.process-step', { opacity: 0, y: 40 }, {
+            opacity: 1, y: 0, duration: 0.7, stagger: 0.15, ease: 'power3.out',
+            scrollTrigger: { trigger: '#process', start: 'top 75%', once: true }
+        });
+
+        /* ---------- Team cards ---------- */
+        gsap.fromTo('.team-card', { opacity: 0, y: 40 }, {
+            opacity: 1, y: 0, duration: 0.7, stagger: 0.12, ease: 'power3.out',
+            scrollTrigger: { trigger: '#team', start: 'top 75%', once: true }
+        });
+
+        /* ---------- Testimonials + magnetic hover ---------- */
+        gsap.fromTo('.testimonial-card', { opacity: 0, y: 35 }, {
+            opacity: 1, y: 0, duration: 0.7, stagger: 0.12, ease: 'power3.out',
+            scrollTrigger: { trigger: '#testimonials', start: 'top 75%', once: true }
+        });
+
+        if (!reduceMotion) {
+            document.querySelectorAll('.magnetic-card').forEach(card => {
+                card.addEventListener('mousemove', e => {
+                    const rect = card.getBoundingClientRect();
+                    const x = (e.clientX - rect.left) / rect.width - 0.5;
+                    const y = (e.clientY - rect.top) / rect.height - 0.5;
+                    gsap.to(card, { rotateY: x * 6, rotateX: -y * 6, duration: 0.4, ease: 'power2.out' });
+                });
+                card.addEventListener('mouseleave', () => {
+                    gsap.to(card, { rotateY: 0, rotateX: 0, duration: 0.6, ease: 'power2.out' });
+                });
+            });
+        }
+
+        /* ---------- Stats count-up ---------- */
+        document.querySelectorAll('.stat-number').forEach(el => {
+            const target = parseFloat(el.dataset.target);
+            const decimals = parseInt(el.dataset.decimal || 0, 10);
+            gsap.fromTo(el, { textContent: 0 }, {
+                textContent: target,
+                duration: 1.8,
+                ease: 'power2.out',
+                snap: { textContent: decimals === 0 ? 1 : 0.1 },
+                scrollTrigger: { trigger: '#stats', start: 'top 85%', once: true },
+                onUpdate: function () {
+                    if (decimals > 0) el.textContent = parseFloat(el.textContent).toFixed(decimals);
+                }
+            });
+        });
+
+        /* ---------- Magnetic buttons ---------- */
+        if (!reduceMotion) {
+            document.querySelectorAll('.magnetic').forEach(btn => {
+                btn.addEventListener('mousemove', e => {
+                    const rect = btn.getBoundingClientRect();
+                    const x = e.clientX - rect.left - rect.width / 2;
+                    const y = e.clientY - rect.top - rect.height / 2;
+                    gsap.to(btn, { x: x * 0.15, y: y * 0.15, duration: 0.3, ease: 'power2.out' });
+                });
+                btn.addEventListener('mouseleave', () => {
+                    gsap.to(btn, { x: 0, y: 0, duration: 0.4, ease: 'elastic.out(1, 0.4)' });
+                });
+            });
+        }
+
+        /* ---------- Mobile menu ---------- */
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        let menuOpen = false;
+
+        mobileToggle.addEventListener('click', () => {
+            menuOpen = !menuOpen;
+            mobileToggle.setAttribute('aria-expanded', String(menuOpen));
+            mobileToggle.setAttribute('aria-label', menuOpen ? 'Close navigation menu' : 'Open navigation menu');
+
+            if (menuOpen) {
+                mobileMenu.classList.remove('hidden');
+                gsap.fromTo(mobileMenu, { height: 0, opacity: 0 }, { height: 'auto', opacity: 1, duration: 0.35, ease: 'power2.out' });
+                gsap.fromTo(mobileMenu.querySelectorAll('a'), { y: 8, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, stagger: 0.04, delay: 0.06, ease: 'power2.out' });
+            } else {
+                gsap.to(mobileMenu, {
+                    height: 0, opacity: 0, duration: 0.25, ease: 'power2.in',
+                    onComplete: () => mobileMenu.classList.add('hidden')
+                });
+            }
+        });
+
+        /* ---------- Reduced motion safety ---------- */
+        if (reduceMotion) {
+            gsap.globalTimeline.clear();
+            gsap.set(['.hero-eyebrow', '.hero-title', '.hero-subtitle', '.hero-cta', '.hero-trust', '.hero-scroll'], { opacity: 1, y: 0 });
+            gsap.set('.story-content p, [data-bento-tile], .bento-tile, .process-step, .team-card, .testimonial-card', { opacity: 1, y: 0 });
+        }
+    </script>
+</body>
+</html>
