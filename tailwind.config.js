@@ -4,6 +4,7 @@ module.exports = {
     "./pages/*.{html,js}",
     "./index.html",
     "./contact.html",
+    "./privacy.html",
     "./components/**/*.{html,js}",
     "./src/**/*.{html,js}"
   ],
