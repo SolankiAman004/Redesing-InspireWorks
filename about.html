@@ -21,7 +21,6 @@
 <body class="bg-background text-ink font-body antialiased overflow-x-hidden">
 
     <div id="navbar-container" data-active-page="about"></div>
-    <script src="js/navbar.js"></script>
 
     <main>
         <!-- ================= 1. HERO ================= -->
@@ -560,41 +559,7 @@
     </main>
 
     <!-- ================= FOOTER ================= -->
-    <footer class="bg-surface border-t border-border pt-14 pb-8">
-        <div class="max-w-7xl mx-auto px-6 lg:px-8">
-            <div class="grid md:grid-cols-4 gap-10 mb-10">
-                <div class="md:col-span-2">
-                    <div class="flex items-center space-x-2 mb-4">
-                        <i class="fa-solid fa-star-of-life text-primary text-lg" aria-hidden="true"></i>
-                        <span class="font-display font-bold text-lg text-ink">Inspire Works</span>
-                    </div>
-                    <p class="text-sm text-muted-ink max-w-sm leading-relaxed">
-                        Your trusted partner for web and digital growth. We empower businesses, startups, and agencies with innovative, user-centric, and result-driven digital experiences. Based in India.
-                    </p>
-                </div>
-                <div>
-                    <h4 class="text-xs font-semibold uppercase tracking-wider text-ink mb-4">Quick Links</h4>
-                    <ul class="space-y-2.5">
-                        <li><a href="services.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Services</a></li>
-                        <li><a href="portfolio.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Portfolio</a></li>
-                        <li><a href="about.html" class="text-sm text-muted-ink hover:text-primary transition-colors">About Us</a></li>
-                        <li><a href="contact.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Contact</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="text-xs font-semibold uppercase tracking-wider text-ink mb-4">Contact</h4>
-                    <ul class="space-y-2.5 text-sm text-muted-ink">
-                        <li><i class="fa-solid fa-location-dot text-primary mr-2" aria-hidden="true"></i>Ahmedabad, India</li>
-                        <li><a href="mailto:nikita.inpsireworks@gmail.com" class="hover:text-primary transition-colors"><i class="fa-solid fa-envelope text-primary mr-2" aria-hidden="true"></i>nikita.inpsireworks@gmail.com</a></li>
-                        <li><a href="tel:+918051164703" class="hover:text-primary transition-colors"><i class="fa-solid fa-phone text-primary mr-2" aria-hidden="true"></i>+91 8051164703</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="border-t border-border pt-6 text-center">
-                <p class="text-xs text-muted-ink">© 2025 Inspire Works. All Rights Reserved. | Empowering Ideas, Elevating Brands</p>
-            </div>
-        </div>
-    </footer>
+   <div id="footer-container"></div>
 
     <!-- ================= GSAP ANIMATIONS ================= -->
     <script>
@@ -771,5 +736,7 @@
             gsap.set('.story-content p, [data-bento-tile], .bento-tile, .process-step, .team-card, .testimonial-card', { opacity: 1, y: 0 });
         }
     </script>
+    <script src="./js/navbar.js"></script>
+    <script src="./js/footer.js"></script>
 </body>
 </html>

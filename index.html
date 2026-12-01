@@ -20,8 +20,7 @@
 <body class="bg-background text-ink font-body antialiased overflow-x-hidden">
 
     <div id="navbar-container" data-active-page="home"></div>
-    <script src="js/navbar.js"></script>
-
+    
     <!-- ===== 2. HERO ===== -->
     <section id="hero" class="relative min-h-screen flex items-center overflow-hidden">
         <div class="absolute inset-0 z-0">
@@ -599,42 +598,8 @@
         </div>
     </section>
 
-    <!-- ===== 15. FOOTER ===== -->
-    <footer class="bg-surface border-t border-border pt-14 pb-8">
-        <div class="max-w-7xl mx-auto px-6 lg:px-8">
-            <div class="grid md:grid-cols-4 gap-10 mb-10">
-                <div class="md:col-span-2">
-                    <div class="flex items-center space-x-2 mb-4">
-                        <i class="fa-solid fa-star-of-life text-primary text-lg"></i>
-                        <span class="font-display font-bold text-lg text-ink">Inspire Works Agency</span>
-                    </div>
-                    <p class="text-sm text-muted-ink max-w-sm leading-relaxed">
-                        Your trusted partner for web and digital growth. We empower businesses, startups, and agencies with innovative, user-centric, and result-driven digital experiences. Based in India.
-                    </p>
-                </div>
-                <div>
-                    <h4 class="text-xs font-semibold uppercase tracking-wider text-ink mb-4">Quick Links</h4>
-                    <ul class="space-y-2.5">
-                        <li><a href="services.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Services</a></li>
-                        <li><a href="portfolio.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Portfolio</a></li>
-                        <li><a href="about.html" class="text-sm text-muted-ink hover:text-primary transition-colors">About Us</a></li>
-                        <li><a href="contact.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Contact</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="text-xs font-semibold uppercase tracking-wider text-ink mb-4">Contact</h4>
-                    <ul class="space-y-2.5 text-sm text-muted-ink">
-                        <li><i class="fa-solid fa-location-dot text-primary mr-2"></i>India (Remote &amp; On-site)</li>
-                        <li><a href="mailto:hello@inspireworks.in" class="hover:text-primary transition-colors"><i class="fa-solid fa-envelope text-primary mr-2"></i>hello@inspireworks.in</a></li>
-                        <li><i class="fa-solid fa-clock text-primary mr-2"></i>Mon–Fri: 9AM–6PM</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="border-t border-border pt-6 text-center">
-                <p class="text-xs text-muted-ink">© 2025 Inspire Works Agency. All Rights Reserved. | Empowering Ideas, Elevating Brands</p>
-            </div>
-        </div>
-    </footer>
+    <!-- FOOTER -->
+<div id="footer-container"></div>
 
     <!-- ===== GSAP SCRIPTS ===== -->
     <script>
@@ -878,5 +843,8 @@
             gsap.set('.case-image, .case-content', { opacity: 1, x: 0 });
         }
     </script>
+    <script src="js/navbar.js"></script>
+    <script src="js/footer.js"></script>
+
 </body>
 </html>
