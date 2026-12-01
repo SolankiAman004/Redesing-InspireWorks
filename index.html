@@ -19,44 +19,8 @@
 </head>
 <body class="bg-background text-ink font-body antialiased overflow-x-hidden">
 
-    <!-- ===== 1. LIQUID GLASS NAVBAR ===== -->
-    <nav id="navbar" class="glass-nav fixed top-0 left-0 right-0 z-50">
-        <div class="max-w-7xl mx-auto px-6 lg:px-8">
-            <div class="flex justify-between items-center h-16">
-                <a href="index.html" class="flex items-center space-x-2 group">
-                    <i class="fa-solid fa-star-of-life text-primary text-xl group-hover:rotate-180 transition-transform duration-500"></i>
-                    <span class="font-display font-bold text-lg text-ink tracking-tight">Inspire Works</span>
-                </a>
-
-                <div class="hidden md:flex items-center space-x-6">
-                    <a href="index.html" class="text-sm font-medium text-ink hover:text-primary transition-colors">Home</a>
-                    <a href="services.html" class="text-sm font-medium text-muted-ink hover:text-ink transition-colors">Services</a>
-                    <a href="portfolio.html" class="text-sm font-medium text-muted-ink hover:text-ink transition-colors">Portfolio</a>
-                    <a href="about.html" class="text-sm font-medium text-muted-ink hover:text-ink transition-colors">About</a>
-                    <a href="contact.html" class="magnetic group inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold rounded-sm text-background bg-primary hover:bg-primary-500 transition-all duration-300">
-                        <i class="fa-solid fa-paper-plane mr-2 fa-bounce" style="--fa-animation-duration: 2s;"></i>
-                        Contact Us
-                    </a>
-                </div>
-
-                <button id="mobile-toggle" class="md:hidden text-ink">
-                    <i class="fa-solid fa-bars text-xl"></i>
-                </button>
-            </div>
-        </div>
-
-        <div id="mobile-menu" class="md:hidden hidden border-t border-border bg-surface">
-            <div class="px-6 py-4 space-y-3">
-                <a href="index.html" class="block text-ink text-sm font-medium">Home</a>
-                <a href="services.html" class="block text-muted-ink text-sm font-medium">Services</a>
-                <a href="portfolio.html" class="block text-muted-ink text-sm font-medium">Portfolio</a>
-                <a href="about.html" class="block text-muted-ink text-sm font-medium">About</a>
-                <a href="contact.html" class="magnetic block w-full text-center px-5 py-2.5 text-sm font-semibold rounded-sm text-background bg-primary mt-3">
-                    <i class="fa-solid fa-paper-plane mr-2"></i>Contact Us
-                </a>
-            </div>
-        </div>
-    </nav>
+    <div id="navbar-container" data-active-page="home"></div>
+    <script src="js/navbar.js"></script>
 
     <!-- ===== 2. HERO ===== -->
     <section id="hero" class="relative min-h-screen flex items-center overflow-hidden">
@@ -676,13 +640,7 @@
     <script>
         gsap.registerPlugin(ScrollTrigger);
 
-        /* ---------- 1. Navbar scroll state ---------- */
-        const navbar = document.getElementById('navbar');
-        window.addEventListener('scroll', () => {
-            navbar.classList.toggle('scrolled', window.scrollY > 40);
-        });
-
-        /* ---------- 2. Hero entrance ---------- */
+        /* ---------- 1. Hero entrance ---------- */
         const heroTl = gsap.timeline({ defaults: { ease: 'power3.out' }, delay: 0.2 });
         gsap.set(['.hero-eyebrow', '.hero-title', '.hero-subtitle', '.hero-cta', '.hero-trust', '.hero-scroll'], { opacity: 0, y: 30 });
 
@@ -912,12 +870,7 @@
             });
         }
 
-        /* ---------- 14. Mobile menu ---------- */
-        document.getElementById('mobile-toggle').addEventListener('click', () => {
-            document.getElementById('mobile-menu').classList.toggle('hidden');
-        });
-
-        /* ---------- 15. Reduced motion safety ---------- */
+        /* ---------- 14. Reduced motion safety ---------- */
         if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
             gsap.globalTimeline.clear();
             gsap.set(['.hero-eyebrow', '.hero-title', '.hero-subtitle', '.hero-cta', '.hero-trust', '.hero-scroll'], { opacity: 1, y: 0 });
