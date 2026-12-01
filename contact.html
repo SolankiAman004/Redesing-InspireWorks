@@ -14,7 +14,7 @@
 </head>
 <body class="bg-background text-ink font-body antialiased overflow-x-hidden">
     <div id="navbar-container" data-active-page="contact"></div>
-    <script src="js/navbar.js"></script>
+   
 
     <main>
         <section class="relative overflow-hidden border-b border-border pt-32 pb-20 md:pt-40 md:pb-28">
@@ -169,38 +169,7 @@
         </section>
     </main>
 
-    <footer class="bg-surface border-t border-border pt-12 pb-8">
-        <div class="max-w-7xl mx-auto px-6 lg:px-8">
-            <div class="grid gap-10 md:grid-cols-3 mb-10">
-                <div class="md:col-span-1">
-                    <a href="index.html" class="flex items-center gap-2 mb-4">
-                        <i class="fa-solid fa-star-of-life text-primary" aria-hidden="true"></i>
-                        <span class="font-display font-bold text-lg text-ink">Inspire Works</span>
-                    </a>
-                    <p class="max-w-sm text-sm leading-relaxed text-muted-ink">Dream it. Build it. Inspire others. We create innovative digital solutions in web design, branding, UI/UX, and digital marketing.</p>
-                </div>
-                <div>
-                    <h2 class="mb-4 text-xs font-semibold uppercase tracking-wider text-ink">Explore</h2>
-                    <ul class="space-y-2.5 text-sm">
-                        <li><a href="index.html" class="text-muted-ink hover:text-primary transition-colors">Home</a></li>
-                        <li><a href="about.html" class="text-muted-ink hover:text-primary transition-colors">About us</a></li>
-                        <li><a href="service.html" class="text-muted-ink hover:text-primary transition-colors">Services</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h2 class="mb-4 text-xs font-semibold uppercase tracking-wider text-ink">Get in touch</h2>
-                    <ul class="space-y-2.5 text-sm text-muted-ink">
-                        <li><a href="https://www.google.com/maps/place/Ahmedabad" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors"><i class="fa-solid fa-location-dot mr-2 text-primary" aria-hidden="true"></i>Ahmedabad, India</a></li>
-                        <li><a href="tel:+918051164703" class="hover:text-primary transition-colors"><i class="fa-solid fa-phone mr-2 text-primary" aria-hidden="true"></i>+91 8051164703</a></li>
-                        <li><a href="mailto:nikita.inpsireworks@gmail.com" class="break-all hover:text-primary transition-colors"><i class="fa-solid fa-envelope mr-2 text-primary" aria-hidden="true"></i>nikita.inpsireworks@gmail.com</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="border-t border-border pt-6 text-center">
-                <p class="text-xs text-muted-ink">&copy; <span id="current-year"></span> Inspire Works. Empowering ideas, elevating brands.</p>
-            </div>
-        </div>
-    </footer>
+    <div id="footer-container"></div>
 
     <script>
         document.getElementById('contact-form').addEventListener('submit', event => {
@@ -223,5 +192,8 @@
 
         document.getElementById('current-year').textContent = new Date().getFullYear();
     </script>
+
+    <script src="./js/navbar.js"></script>
+    <script src="./js/footer.js"></script>
 </body>
 </html>
