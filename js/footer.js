@@ -46,24 +46,24 @@ function initFooter() {
 
                 <!-- ---------- Company ---------- -->
                 <nav class="lg:col-span-2" aria-label="Footer company links">
-                    <h3 class="font-display font-semibold text-xs uppercase tracking-widest text-ink">Company</h3>
+                    <h3 class="font-display font-bold text-xl uppercase tracking-widest text-ink">Company</h3>
                     <ul class="mt-4 space-y-2.5">
                         <li><a href="index.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Home</a></li>
                         <li><a href="about.html" class="text-sm text-muted-ink hover:text-primary transition-colors">About</a></li>
+                        <li><a href="Blog.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Blog</a></li>
                         <li><a href="portfolio.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Portfolio</a></li>
-                        <li><a href="contact.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Contact</a></li>
-                        <li><a href="privacy.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Privacy Policy</a></li>
-                          <li><a href="terms.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Terms & Conditions</a></li>
+                        <li><a href="contact.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Contact Us</a></li>
+                        
                     </ul>
                 </nav>
 
                 <!-- ---------- Services ---------- -->
                 <nav class="lg:col-span-3" aria-label="Footer services">
-                    <h3 class="font-display font-semibold text-xs uppercase tracking-widest text-ink">Services</h3>
+                    <h3 class="font-display font-bold text-xl uppercase tracking-widest text-ink">Services</h3>
                     <ul class="mt-4 space-y-2.5">
                         <li><a href="services.html" class="text-sm text-muted-ink hover:text-primary transition-colors">AI Search (GEO &amp; AEO)</a></li>
-                        <li><a href="services.html" class="text-sm text-muted-ink hover:text-primary transition-colors">AI Sales Agents</a></li>
-                        <li><a href="services.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Custom Websites &amp; Web Apps</a></li>
+                        <li><a href="services.html" class="text-sm text-muted-ink hover:text-primary transition-colors">AI Development & Agents</a></li>
+                        <li><a href="services.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Custom Websites &amp; Software</a></li>
                         <li><a href="services.html" class="text-sm text-muted-ink hover:text-primary transition-colors">D2C E-Commerce</a></li>
                         <li><a href="services.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Conversion Funnels</a></li>
                         <li><a href="services.html" class="text-sm font-semibold text-primary hover:underline transition-colors">Business Automation</a></li>
@@ -74,7 +74,7 @@ function initFooter() {
 
                 <!-- ---------- Contact ---------- -->
                 <div class="lg:col-span-3">
-                    <h3 class="font-display font-semibold text-xs uppercase tracking-widest text-ink">Get in Touch</h3>
+                    <h3 class="font-display font-bold text-xl uppercase tracking-widest text-ink">Get in Touch</h3>
                     <ul class="mt-4 space-y-3">
                         <li>
                             <a href="tel:+918051164703" class="group inline-flex items-start gap-3 text-sm text-muted-ink hover:text-primary transition-colors">
@@ -104,7 +104,7 @@ function initFooter() {
 
         <!-- ============ BOTTOM BAR ============ -->
         <div class="border-t border-border bg-background">
-            <div class="max-w-7xl mx-auto px-6 lg:px-8 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="max-w-7xl mx-auto p-4 px-6 lg:px-8 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
                 <p class="text-xs text-muted-ink order-2 md:order-1">
                     © <span id="footer-year"></span> Inspire Works. All rights reserved.
                 </p>

@@ -31,8 +31,8 @@ function initNavbar(activePage) {
                         <div class="absolute top-full left-0 mt-1 w-56 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 translate-y-2 group-hover:translate-y-0">
                             <div class="bg-surface border border-border rounded-sm shadow-xl py-2 flex flex-col">
                                 <a href="services.html" class="px-5 py-2.5 text-sm text-muted-ink hover:text-primary hover:bg-background transition-colors">AI Search (GEO & AEO)</a>
-                                <a href="services.html" class="px-5 py-2.5 text-sm text-muted-ink hover:text-primary hover:bg-background transition-colors">AI Sales Agents</a>
-                                <a href="services.html" class="px-5 py-2.5 text-sm text-muted-ink hover:text-primary hover:bg-background transition-colors">Custom Websites & Web Applications</a>
+                                <a href="services.html" class="px-5 py-2.5 text-sm text-muted-ink hover:text-primary hover:bg-background transition-colors">AI Development & Agents</a>
+                                <a href="services.html" class="px-5 py-2.5 text-sm text-muted-ink hover:text-primary hover:bg-background transition-colors">Custom Websites & Software</a>
                                 <a href="services.html" class="px-5 py-2.5 text-sm text-muted-ink hover:text-primary hover:bg-background transition-colors">D2C E-Commerce</a>
                                 <a href="services.html" class="px-5 py-2.5 text-sm text-muted-ink hover:text-primary hover:bg-background transition-colors">Conversion Funnels</a>
                                 <a href="services.html" class="px-5 py-2.5 text-sm font-semibold text-primary hover:bg-background transition-colors border-t border-border mt-1 pt-3">Business Automation</a>
