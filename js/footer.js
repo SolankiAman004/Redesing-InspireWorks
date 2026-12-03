@@ -8,9 +8,9 @@ function initFooter() {
     // (if your FA version lacks fa-x-twitter, swap it for fa-twitter)
     // ------------------------------------------------------------------
     const socialLinks = [
-        { href: '#',                              label: 'LinkedIn',  icon: 'fa-linkedin-in' },
-        { href: '#',                              label: 'Instagram', icon: 'fa-instagram'   },
-        { href: '#',                              label: 'Facebook',  icon: 'fa-facebook-f'  },
+        { href: '#', label: 'LinkedIn',  icon: 'fa-linkedin-in' },
+        { href: '#', label: 'Instagram', icon: 'fa-instagram'   },
+        { href: '#', label: 'Facebook',  icon: 'fa-facebook-f'  },
     ];
 
     const socialHTML = socialLinks.map(s => `
@@ -26,11 +26,12 @@ function initFooter() {
     <footer id="footer" class="bg-surface border-t border-border" aria-label="Site footer">
 
         <!-- ============ MAIN GRID ============ -->
-        <div class="max-w-7xl mx-auto px-6 lg:px-8 py-14">
-            <div class="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-4 gap-10 lg:gap-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14">
+            <!-- 1 col (mobile) → 2 cols (sm) → 4 equal cols (lg) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 sm:gap-8 lg:gap-8">
 
                 <!-- ---------- Brand ---------- -->
-                <div class="lg:col-span-4">
+                <div class="sm:col-span-2 lg:col-span-1">
                     <a href="index.html" class="inline-flex items-center space-x-2 group" aria-label="Inspire Works home">
                         <i class="fa-solid fa-star-of-life text-primary text-xl group-hover:rotate-180 transition-transform duration-500" aria-hidden="true"></i>
                         <span class="font-display font-bold text-lg text-ink tracking-tight">Inspire Works</span>
@@ -45,36 +46,33 @@ function initFooter() {
                 </div>
 
                 <!-- ---------- Company ---------- -->
-                <nav class="lg:col-span-2" aria-label="Footer company links">
-                    <h3 class="font-display font-bold text-xl uppercase tracking-widest text-ink">Company</h3>
+                <nav class="lg:col-span-1" aria-label="Footer company links">
+                    <h3 class="font-display font-bold text-lg sm:text-xl uppercase tracking-widest text-ink">Company</h3>
                     <ul class="mt-4 space-y-2.5">
                         <li><a href="index.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Home</a></li>
                         <li><a href="about.html" class="text-sm text-muted-ink hover:text-primary transition-colors">About</a></li>
                         <li><a href="Blog.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Blog</a></li>
                         <li><a href="portfolio.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Portfolio</a></li>
                         <li><a href="contact.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Contact Us</a></li>
-                        
                     </ul>
                 </nav>
 
                 <!-- ---------- Services ---------- -->
-                <nav class="lg:col-span-3" aria-label="Footer services">
-                    <h3 class="font-display font-bold text-xl uppercase tracking-widest text-ink">Services</h3>
+                <nav class="lg:col-span-1" aria-label="Footer services">
+                    <h3 class="font-display font-bold text-lg sm:text-xl uppercase tracking-widest text-ink">Services</h3>
                     <ul class="mt-4 space-y-2.5">
-                        <li><a href="services.html" class="text-sm text-muted-ink hover:text-primary transition-colors">AI Search (GEO &amp; AEO)</a></li>
-                        <li><a href="services.html" class="text-sm text-muted-ink hover:text-primary transition-colors">AI Development & Agents</a></li>
-                        <li><a href="services.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Custom Websites &amp; Software</a></li>
-                        <li><a href="services.html" class="text-sm text-muted-ink hover:text-primary transition-colors">D2C E-Commerce</a></li>
-                        <li><a href="services.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Conversion Funnels</a></li>
-                        <li><a href="services.html" class="text-sm font-semibold text-primary hover:underline transition-colors">Business Automation</a></li>
+                        <li><a href="aisearch.html" class="text-sm text-muted-ink hover:text-primary transition-colors">AI Search (GEO &amp; AEO)</a></li>
+                        <li><a href="aidevelopment.html" class="text-sm text-muted-ink hover:text-primary transition-colors">AI Development &amp; Agents</a></li>
+                        <li><a href="web.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Custom Websites &amp; Software</a></li>
+                        <li><a href="ecommerce.html" class="text-sm text-muted-ink hover:text-primary transition-colors">D2C E-Commerce</a></li>
+                        <li><a href="funnels.html" class="text-sm text-muted-ink hover:text-primary transition-colors">Conversion Funnels</a></li>
+                        <li><a href="automation.html" class="text-sm font-semibold text-primary hover:underline transition-colors">Business Automation</a></li>
                     </ul>
                 </nav>
 
-                
-
                 <!-- ---------- Contact ---------- -->
-                <div class="lg:col-span-3">
-                    <h3 class="font-display font-bold text-xl uppercase tracking-widest text-ink">Get in Touch</h3>
+                <div class="lg:col-span-1">
+                    <h3 class="font-display font-bold text-lg sm:text-xl uppercase tracking-widest text-ink">Get in Touch</h3>
                     <ul class="mt-4 space-y-3">
                         <li>
                             <a href="tel:+918051164703" class="group inline-flex items-start gap-3 text-sm text-muted-ink hover:text-primary transition-colors">
@@ -104,11 +102,11 @@ function initFooter() {
 
         <!-- ============ BOTTOM BAR ============ -->
         <div class="border-t border-border bg-background">
-            <div class="max-w-7xl mx-auto p-4 px-6 lg:px-8 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
-                <p class="text-xs text-muted-ink order-2 md:order-1">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p class="text-xs text-muted-ink order-2 sm:order-1 text-center sm:text-left">
                     © <span id="footer-year"></span> Inspire Works. All rights reserved.
                 </p>
-                <ul class="flex items-center gap-6 order-1 md:order-2">
+                <ul class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 order-1 sm:order-2">
                     <li><a href="privacy.html" class="text-xs text-muted-ink hover:text-primary transition-colors">Privacy Policy</a></li>
                     <li><a href="terms.html" class="text-xs text-muted-ink hover:text-primary transition-colors">Terms of Service</a></li>
                     <li><a href="sitemap.xml" class="text-xs text-muted-ink hover:text-primary transition-colors">Sitemap</a></li>

@@ -1,0 +1,1798 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Development &amp; AI Agents — Inspire Works</title>
+    <meta
+      name="description"
+      content="Inspire Works builds custom AI products and autonomous agents — from LLM applications and RAG pipelines to multi-agent orchestration and production MLOps."
+    />
+
+    <link rel="stylesheet" href="css/main.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  </head>
+
+  <body class="bg-background text-ink font-body antialiased overflow-x-hidden">
+    <div id="navbar-container" data-active-page="services"></div>
+
+    <main>
+      <!-- ================= 1. HERO ================= -->
+      <section
+        id="hero"
+        class="relative flex items-center overflow-hidden pt-28 pb-16 lg:min-h-screen"
+      >
+        <!-- Ambient glows -->
+        <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+          <div
+            class="absolute -top-32 right-[-6rem] h-[26rem] w-[26rem] rounded-full bg-primary/10 blur-3xl"
+          ></div>
+          <div
+            class="absolute bottom-0 left-[-8rem] h-72 w-72 rounded-full bg-primary/5 blur-3xl"
+          ></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
+          <div
+            class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center"
+          >
+            <!-- ============ LEFT COLUMN — Copy ============ -->
+            <div class="lg:pr-12 xl:pr-16 lg:border-r lg:border-border">
+              <span
+                class="hero-eyebrow inline-flex items-center gap-2 text-xs font-medium tracking-[0.2em] uppercase text-primary mb-6 border-l-2 border-primary pl-4"
+              >
+                <i
+                  class="fa-solid fa-microchip fa-beat-fade"
+                  aria-hidden="true"
+                ></i>
+                AI Development &amp; AI Agents
+              </span>
+
+              <h1
+                class="hero-title font-display text-5xl md:text-6xl lg:text-7xl font-bold text-ink leading-[1.05] mb-6"
+              >
+                Build AI that<br />
+                actually <span class="text-primary">ships.</span>
+              </h1>
+
+              <p
+                class="hero-subtitle text-base md:text-lg text-muted-ink max-w-lg leading-relaxed mb-8"
+              >
+                We design, build, and deploy AI products and autonomous agents —
+                from LLM applications and RAG pipelines to multi-agent systems
+                that take real actions. Not demos. Not prototypes. Production
+                systems your team can trust.
+              </p>
+
+              <div class="hero-cta flex flex-col sm:flex-row gap-3 mb-8">
+                <a
+                  href="contact.html"
+                  class="magnetic inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-background bg-primary hover:bg-primary-500 transition-colors duration-300"
+                >
+                  <i
+                    class="fa-solid fa-rocket fa-bounce"
+                    aria-hidden="true"
+                  ></i>
+                  Scope your AI project
+                </a>
+                <a
+                  href="#tracks"
+                  class="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-ink border border-border hover:border-primary hover:text-primary transition-colors duration-300"
+                >
+                  <i class="fa-solid fa-compass fa-beat" aria-hidden="true"></i>
+                  See what we build
+                </a>
+              </div>
+
+              <div
+                class="hero-trust flex flex-wrap gap-x-6 gap-y-2 text-xs text-muted-ink"
+              >
+                <span class="flex items-center gap-1.5">
+                  <i
+                    class="fa-solid fa-location-dot text-primary fa-beat"
+                    aria-hidden="true"
+                  ></i>
+                  Ahmedabad, India
+                </span>
+                <span class="flex items-center gap-1.5">
+                  <i
+                    class="fa-solid fa-shield-halved text-primary fa-fade"
+                    aria-hidden="true"
+                  ></i>
+                  Guardrails by default
+                </span>
+              </div>
+            </div>
+
+            <!-- ============ RIGHT COLUMN — Pipeline ============ -->
+            <div class="lg:pl-12 xl:pl-16">
+              <div class="hero-panel relative mx-auto w-full max-w-md">
+                <div
+                  class="absolute -inset-4 rounded-sm bg-primary/5 blur-2xl"
+                  aria-hidden="true"
+                ></div>
+
+                <div
+                  class="relative rounded-md border border-border bg-surface shadow-warm-lg overflow-hidden"
+                >
+                  <!-- Chrome bar -->
+                  <div
+                    class="flex items-center gap-2 px-4 py-3 border-b border-border bg-surface-raised"
+                  >
+                    <span
+                      class="h-2.5 w-2.5 rounded-full bg-error/70"
+                      aria-hidden="true"
+                    ></span>
+                    <span
+                      class="h-2.5 w-2.5 rounded-full bg-warning/70"
+                      aria-hidden="true"
+                    ></span>
+                    <span
+                      class="h-2.5 w-2.5 rounded-full bg-success/70"
+                      aria-hidden="true"
+                    ></span>
+                    <span class="ml-3 text-[10px] text-muted-ink"
+                      >pipeline.yml</span
+                    >
+                    <span
+                      class="ml-auto text-[9px] uppercase tracking-wider text-primary flex items-center gap-1.5"
+                    >
+                      <i
+                        class="fa-solid fa-circle text-[5px] fa-beat"
+                        aria-hidden="true"
+                      ></i>
+                      Running
+                    </span>
+                  </div>
+
+                  <!-- Stage rows -->
+                  <div class="divide-y divide-border">
+                    <div class="pipeline-row flex items-center gap-3 px-4 py-3">
+                      <span
+                        class="flex h-8 w-8 shrink-0 items-center justify-center rounded-sm bg-success-50 text-success"
+                      >
+                        <i
+                          class="fa-solid fa-check text-[10px]"
+                          aria-hidden="true"
+                        ></i>
+                      </span>
+                      <div class="flex-1 min-w-0">
+                        <p class="text-xs font-semibold text-ink">Plan</p>
+                        <p class="text-[10px] text-muted-ink truncate">
+                          Requirements mapped
+                        </p>
+                      </div>
+                      <span
+                        class="text-[9px] uppercase tracking-wider font-semibold text-success shrink-0"
+                        >Done</span
+                      >
+                    </div>
+
+                    <div class="pipeline-row flex items-center gap-3 px-4 py-3">
+                      <span
+                        class="flex h-8 w-8 shrink-0 items-center justify-center rounded-sm bg-success-50 text-success"
+                      >
+                        <i
+                          class="fa-solid fa-check text-[10px]"
+                          aria-hidden="true"
+                        ></i>
+                      </span>
+                      <div class="flex-1 min-w-0">
+                        <p class="text-xs font-semibold text-ink">Build</p>
+                        <p class="text-[10px] text-muted-ink truncate">
+                          Code generated &amp; tested
+                        </p>
+                      </div>
+                      <span
+                        class="text-[9px] uppercase tracking-wider font-semibold text-success shrink-0"
+                        >Done</span
+                      >
+                    </div>
+
+                    <div
+                      class="pipeline-row flex items-center gap-3 px-4 py-3 bg-primary/[0.03]"
+                    >
+                      <span
+                        class="flex h-8 w-8 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                      >
+                        <i
+                          class="fa-solid fa-spinner fa-spin text-[10px]"
+                          aria-hidden="true"
+                        ></i>
+                      </span>
+                      <div class="flex-1 min-w-0">
+                        <p class="text-xs font-semibold text-ink">Evaluate</p>
+                        <p class="text-[10px] text-muted-ink truncate">
+                          342 / 500 test cases passing
+                        </p>
+                      </div>
+                      <span
+                        class="text-[9px] uppercase tracking-wider font-semibold text-primary shrink-0"
+                        >Run</span
+                      >
+                    </div>
+
+                    <div class="pipeline-row flex items-center gap-3 px-4 py-3">
+                      <span
+                        class="flex h-8 w-8 shrink-0 items-center justify-center rounded-sm bg-secondary-50 text-muted-ink"
+                      >
+                        <i
+                          class="fa-solid fa-circle text-[8px]"
+                          aria-hidden="true"
+                        ></i>
+                      </span>
+                      <div class="flex-1 min-w-0">
+                        <p class="text-xs font-semibold text-ink">Deploy</p>
+                        <p class="text-[10px] text-muted-ink truncate">
+                          Awaiting evaluation
+                        </p>
+                      </div>
+                      <span
+                        class="text-[9px] uppercase tracking-wider font-semibold text-muted-ink shrink-0"
+                        >Wait</span
+                      >
+                    </div>
+                  </div>
+
+                  <!-- Footer metrics -->
+                  <div
+                    class="flex items-center justify-between gap-2 px-4 py-3 border-t border-border bg-surface-raised"
+                  >
+                    <span
+                      class="text-[10px] text-muted-ink flex items-center gap-1.5"
+                    >
+                      <i
+                        class="fa-solid fa-bolt text-primary fa-fade"
+                        aria-hidden="true"
+                      ></i>
+                      1.2s avg
+                    </span>
+                    <span
+                      class="text-[10px] text-muted-ink flex items-center gap-1.5"
+                    >
+                      <i
+                        class="fa-solid fa-coins text-primary"
+                        aria-hidden="true"
+                      ></i>
+                      $0.003/run
+                    </span>
+                    <span
+                      class="text-[10px] text-success flex items-center gap-1.5"
+                    >
+                      <i
+                        class="fa-solid fa-circle-check fa-fade"
+                        aria-hidden="true"
+                      ></i>
+                      Healthy
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="hero-scroll absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
+        >
+          <span class="text-[10px] uppercase tracking-[0.2em] text-muted-ink"
+            >Scroll</span
+          >
+          <i
+            class="fa-solid fa-arrow-down text-muted-ink fa-bounce"
+            aria-hidden="true"
+          ></i>
+        </div>
+      </section>
+      <!-- ================= 2. STATS STRIP ================= -->
+      <section
+        id="stats"
+        class="my-8 lg:my-12 py-16 lg:py-20 border-y border-border bg-surface"
+      >
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-rocket text-primary text-xl mb-3 fa-beat-fade"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="40"
+                data-suffix="+"
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                AI products shipped
+              </div>
+            </div>
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-building text-primary text-xl mb-3 fa-fade"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="12"
+                data-suffix=""
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                enterprise deployments
+              </div>
+            </div>
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-bolt text-primary text-xl mb-3 fa-bounce"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="3.2"
+                data-decimal="1"
+                data-suffix="M"
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                monthly agent calls
+              </div>
+            </div>
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-gauge-high text-primary text-xl mb-3 fa-beat"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="99.9"
+                data-decimal="1"
+                data-suffix="%"
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                uptime SLA
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 3. TWO TRACKS ================= -->
+      <section id="tracks" class="py-20 lg:py-28 bg-background">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div
+            class="text-center max-w-2xl mx-auto mb-12 lg:mb-16"
+            data-masked-reveal
+          >
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i
+                class="fa-solid fa-arrows-split-up-and-left mr-2 fa-beat"
+                aria-hidden="true"
+              ></i>
+              Two tracks, one team
+            </span>
+            <h2
+              class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight"
+            >
+              Whether you need a product<br />
+              <span class="text-primary">or an autonomous agent.</span>
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink leading-relaxed">
+              Most engagements blend both. But the disciplines, delivery model,
+              and success criteria differ — so we treat them as distinct tracks.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-6">
+            <!-- Track 1 -->
+            <div
+              class="track-card relative rounded-sm border border-border bg-surface p-6 md:p-8 overflow-hidden"
+            >
+              <div
+                class="absolute -top-16 -right-16 h-40 w-40 rounded-full bg-primary/5 blur-2xl"
+                aria-hidden="true"
+              ></div>
+              <div class="relative">
+                <div class="flex items-start justify-between mb-6">
+                  <span
+                    class="flex h-12 w-12 items-center justify-center rounded-sm bg-primary/10 text-primary text-xl"
+                  >
+                    <i
+                      class="fa-solid fa-code fa-beat-fade"
+                      aria-hidden="true"
+                    ></i>
+                  </span>
+                  <span
+                    class="text-[10px] uppercase tracking-[0.2em] text-muted-ink"
+                    >Track 01</span
+                  >
+                </div>
+                <h3 class="font-display text-2xl font-bold text-ink mb-3">
+                  AI Development
+                </h3>
+                <p class="text-sm text-muted-ink leading-relaxed mb-6">
+                  Custom AI products built on foundation models — from prototype
+                  to production. We handle architecture, data, evaluation, and
+                  deployment so you get a working product, not a research
+                  project.
+                </p>
+                <ul class="space-y-3 mb-6">
+                  <li class="flex items-start gap-3 text-sm">
+                    <i
+                      class="fa-solid fa-check text-primary mt-0.5 shrink-0 fa-fade"
+                      aria-hidden="true"
+                    ></i>
+                    <span class="text-ink"
+                      >Custom LLM applications &amp; copilots</span
+                    >
+                  </li>
+                  <li class="flex items-start gap-3 text-sm">
+                    <i
+                      class="fa-solid fa-check text-primary mt-0.5 shrink-0 fa-fade"
+                      aria-hidden="true"
+                    ></i>
+                    <span class="text-ink"
+                      >RAG pipelines &amp; vector search</span
+                    >
+                  </li>
+                  <li class="flex items-start gap-3 text-sm">
+                    <i
+                      class="fa-solid fa-check text-primary mt-0.5 shrink-0 fa-fade"
+                      aria-hidden="true"
+                    ></i>
+                    <span class="text-ink"
+                      >Fine-tuning &amp; model evaluation</span
+                    >
+                  </li>
+                  <li class="flex items-start gap-3 text-sm">
+                    <i
+                      class="fa-solid fa-check text-primary mt-0.5 shrink-0 fa-fade"
+                      aria-hidden="true"
+                    ></i>
+                    <span class="text-ink"
+                      >Production APIs, UIs &amp; integrations</span
+                    >
+                  </li>
+                </ul>
+                <a
+                  href="contact.html"
+                  class="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:gap-3 transition-all"
+                >
+                  Explore development
+                  <i
+                    class="fa-solid fa-arrow-right text-xs"
+                    aria-hidden="true"
+                  ></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Track 2 -->
+            <div
+              class="track-card relative rounded-sm bg-primary p-6 md:p-8 overflow-hidden"
+            >
+              <div
+                class="absolute -top-16 -right-16 h-40 w-40 rounded-full bg-background/10 blur-2xl"
+                aria-hidden="true"
+              ></div>
+              <div class="relative">
+                <div class="flex items-start justify-between mb-6">
+                  <span
+                    class="flex h-12 w-12 items-center justify-center rounded-sm bg-background/10 text-background text-xl"
+                  >
+                    <i
+                      class="fa-solid fa-robot fa-bounce"
+                      aria-hidden="true"
+                    ></i>
+                  </span>
+                  <span
+                    class="text-[10px] uppercase tracking-[0.2em] text-background/60"
+                    >Track 02</span
+                  >
+                </div>
+                <h3
+                  class="font-display text-2xl font-bold text-background mb-3"
+                >
+                  AI Agents
+                </h3>
+                <p class="text-sm text-background leading-relaxed mb-6">
+                  Autonomous systems that reason, call tools, and take real
+                  actions — inside your workflows, products, and customer
+                  touchpoints. Built for outcomes, with guardrails that keep
+                  them honest.
+                </p>
+                <ul class="space-y-3 mb-6">
+                  <li class="flex items-start gap-3 text-sm">
+                    <i
+                      class="fa-solid fa-check text-background mt-0.5 shrink-0 fa-fade"
+                      aria-hidden="true"
+                    ></i>
+                    <span class="text-background"
+                      >Multi-step reasoning agents</span
+                    >
+                  </li>
+                  <li class="flex items-start gap-3 text-sm">
+                    <i
+                      class="fa-solid fa-check text-background mt-0.5 shrink-0 fa-fade"
+                      aria-hidden="true"
+                    ></i>
+                    <span class="text-background"
+                      >Tool use &amp; API orchestration</span
+                    >
+                  </li>
+                  <li class="flex items-start gap-3 text-sm">
+                    <i
+                      class="fa-solid fa-check text-background mt-0.5 shrink-0 fa-fade"
+                      aria-hidden="true"
+                    ></i>
+                    <span class="text-background"
+                      >Multi-agent collaboration</span
+                    >
+                  </li>
+                  <li class="flex items-start gap-3 text-sm">
+                    <i
+                      class="fa-solid fa-check text-background mt-0.5 shrink-0 fa-fade"
+                      aria-hidden="true"
+                    ></i>
+                    <span class="text-background"
+                      >Memory, state &amp; guardrails</span
+                    >
+                  </li>
+                </ul>
+                <a
+                  href="contact.html"
+                  class="inline-flex items-center gap-2 text-sm font-semibold text-background hover:gap-3 transition-all"
+                >
+                  Explore agents
+                  <i
+                    class="fa-solid fa-arrow-right text-xs"
+                    aria-hidden="true"
+                  ></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 4. AGENT ARCHITECTURE ================= -->
+      <section
+        id="architecture"
+        class="py-20 lg:py-28 bg-surface border-y border-border"
+      >
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div
+            class="grid lg:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-16 items-center"
+          >
+            <!-- Left copy -->
+            <div data-masked-reveal>
+              <span
+                class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+              >
+                <i
+                  class="fa-solid fa-diagram-project mr-2 fa-beat-fade"
+                  aria-hidden="true"
+                ></i>
+                Inside an agent
+              </span>
+              <h2
+                class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight mb-4"
+              >
+                Five layers.<br />
+                <span class="text-primary">One working agent.</span>
+              </h2>
+              <p class="text-sm text-muted-ink leading-relaxed mb-8">
+                Agents aren&rsquo;t magic. They plan, call tools, evaluate
+                results, and decide when to stop. We build all five layers as a
+                unit — so the agent behaves predictably in production.
+              </p>
+
+              <div class="space-y-4">
+                <div class="flex gap-3">
+                  <span
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i
+                      class="fa-solid fa-brain fa-beat-fade text-xs"
+                      aria-hidden="true"
+                    ></i>
+                  </span>
+                  <div>
+                    <p class="text-sm font-semibold text-ink mb-1">
+                      Reasoning first
+                    </p>
+                    <p class="text-xs text-muted-ink leading-relaxed">
+                      Every agent decomposes goals before acting — no blind tool
+                      calls.
+                    </p>
+                  </div>
+                </div>
+                <div class="flex gap-3">
+                  <span
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i
+                      class="fa-solid fa-bolt fa-beat text-xs"
+                      aria-hidden="true"
+                    ></i>
+                  </span>
+                  <div>
+                    <p class="text-sm font-semibold text-ink mb-1">
+                      Action with verification
+                    </p>
+                    <p class="text-xs text-muted-ink leading-relaxed">
+                      Tool results are cross-checked before they influence the
+                      answer.
+                    </p>
+                  </div>
+                </div>
+                <div class="flex gap-3">
+                  <span
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i
+                      class="fa-solid fa-shield-halved fa-fade text-xs"
+                      aria-hidden="true"
+                    ></i>
+                  </span>
+                  <div>
+                    <p class="text-sm font-semibold text-ink mb-1">
+                      Guardrails at every layer
+                    </p>
+                    <p class="text-xs text-muted-ink leading-relaxed">
+                      Input, output, and tool execution are all filtered by
+                      policy.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: layer stack -->
+            <div class="trace-console relative">
+              <div class="space-y-3">
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-primary/40 bg-primary/[0.06] p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary text-background"
+                  >
+                    <i
+                      class="fa-solid fa-diagram-project text-sm"
+                      aria-hidden="true"
+                    ></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">
+                        Orchestration
+                      </p>
+                      <span class="text-[10px] text-primary font-semibold"
+                        >01</span
+                      >
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      Plans, delegates, decides when to stop
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-border bg-background p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i
+                      class="fa-solid fa-microchip text-sm"
+                      aria-hidden="true"
+                    ></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">Model</p>
+                      <span class="text-[10px] text-muted-ink font-semibold"
+                        >02</span
+                      >
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      Reasons over context &amp; instructions
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-border bg-background p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-plug text-sm" aria-hidden="true"></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">Tools</p>
+                      <span class="text-[10px] text-muted-ink font-semibold"
+                        >03</span
+                      >
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      APIs, databases, search, internal systems
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-border bg-background p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i
+                      class="fa-solid fa-database text-sm"
+                      aria-hidden="true"
+                    ></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">Memory</p>
+                      <span class="text-[10px] text-muted-ink font-semibold"
+                        >04</span
+                      >
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      Recalls past runs, preferences, and state
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-border bg-background p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i
+                      class="fa-solid fa-shield-halved text-sm"
+                      aria-hidden="true"
+                    ></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">Guardrails</p>
+                      <span class="text-[10px] text-muted-ink font-semibold"
+                        >05</span
+                      >
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      Validates every input, output, and action
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 5. SERVICES BENTO ================= -->
+      <section id="services" class="py-20 lg:py-28 bg-background">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div
+            class="text-center max-w-2xl mx-auto mb-12 lg:mb-16"
+            data-masked-reveal
+          >
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i
+                class="fa-solid fa-cubes-stacked mr-2 fa-beat"
+                aria-hidden="true"
+              ></i>
+              What we build
+            </span>
+            <h2
+              class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight"
+            >
+              Everything you need to ship AI
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink leading-relaxed">
+              From the first prototype to production monitoring — we cover the
+              full stack so you don&rsquo;t stitch together five vendors.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-5">
+            <div
+              class="bento-tile md:col-span-2 rounded-sm border border-border bg-surface p-6 md:p-8"
+            >
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i
+                    class="fa-solid fa-code fa-beat-fade"
+                    aria-hidden="true"
+                  ></i>
+                </span>
+                <i
+                  class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs"
+                  aria-hidden="true"
+                ></i>
+              </div>
+              <h3 class="font-display text-xl font-bold text-ink mb-2">
+                Custom LLM applications
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Chat interfaces, copilots, and embedded AI — built on top of
+                OpenAI, Anthropic, or open-source models, with your data and
+                your guardrails.
+              </p>
+            </div>
+
+            <div
+              class="bento-tile rounded-sm border border-border bg-surface p-6 md:p-8"
+            >
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i
+                    class="fa-solid fa-layer-group fa-fade"
+                    aria-hidden="true"
+                  ></i>
+                </span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink mb-2">
+                RAG pipelines
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Retrieval-augmented generation over your docs, wikis, and
+                databases — with vector search that actually finds the right
+                passage.
+              </p>
+            </div>
+
+            <div
+              class="bento-tile rounded-sm border border-border bg-surface p-6 md:p-8"
+            >
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i
+                    class="fa-solid fa-sliders fa-shake"
+                    aria-hidden="true"
+                  ></i>
+                </span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink mb-2">
+                Fine-tuning &amp; evals
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Domain-specific models tuned on your data, with eval suites that
+                catch regressions before they ship.
+              </p>
+            </div>
+
+            <div
+              class="bento-tile md:col-span-2 rounded-sm border border-border bg-surface p-6 md:p-8"
+            >
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i
+                    class="fa-solid fa-network-wired fa-beat"
+                    aria-hidden="true"
+                  ></i>
+                </span>
+              </div>
+              <h3 class="font-display text-xl font-bold text-ink mb-2">
+                Multi-agent systems
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Orchestrated agents that collaborate — a researcher, a writer, a
+                reviewer — each with clear roles, tools, and handoff protocols.
+                Built for workflows that need more than one brain.
+              </p>
+            </div>
+
+            <div
+              class="bento-tile rounded-sm border border-border bg-surface p-6 md:p-8"
+            >
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i
+                    class="fa-solid fa-shield-halved fa-fade"
+                    aria-hidden="true"
+                  ></i>
+                </span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink mb-2">
+                Guardrails &amp; safety
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Input validation, output filtering, PII redaction, and policy
+                enforcement — so your agent never says the wrong thing.
+              </p>
+            </div>
+
+            <div
+              class="bento-tile md:col-span-2 rounded-sm border border-border bg-surface-raised p-6 md:p-8"
+            >
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/20 text-primary"
+                >
+                  <i
+                    class="fa-solid fa-gauge-high fa-beat-fade"
+                    aria-hidden="true"
+                  ></i>
+                </span>
+              </div>
+              <h3 class="font-display text-xl font-bold text-ink mb-2">
+                MLOps, monitoring &amp; cost control
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Observability dashboards, drift detection, and token-cost
+                tracking — because AI in production needs the same discipline as
+                any other service.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 6. TECH MARQUEE ================= -->
+      <div
+        class="border-y border-border bg-surface py-6 overflow-hidden"
+        aria-label="Technologies we work with"
+      >
+        <div class="marquee-track flex w-max">
+          <div class="marquee-copy flex items-center gap-10 pr-10 p-2">
+            <div class="flex items-center gap-4">
+              <i
+                class="fa-brands fa-python text-primary text-xl"
+                aria-hidden="true"
+              ></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >Python</span
+              >
+            </div>
+            <div class="flex items-center gap-4">
+              <i
+                class="fa-solid fa-code text-primary text-xl"
+                aria-hidden="true"
+              ></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >TypeScript</span
+              >
+            </div>
+            <div class="flex items-center gap-4">
+              <i
+                class="fa-brands fa-react text-primary text-xl"
+                aria-hidden="true"
+              ></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >React</span
+              >
+            </div>
+            <div class="flex items-center gap-4">
+              <i
+                class="fa-brands fa-node-js text-primary text-xl"
+                aria-hidden="true"
+              ></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >Node.js</span
+              >
+            </div>
+            <div class="flex items-center gap-4">
+              <i
+                class="fa-brands fa-aws text-primary text-xl"
+                aria-hidden="true"
+              ></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >AWS</span
+              >
+            </div>
+            <div class="flex items-center gap-4">
+              <i
+                class="fa-brands fa-docker text-primary text-xl"
+                aria-hidden="true"
+              ></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >Docker</span
+              >
+            </div>
+            <div class="flex items-center gap-4">
+              <i
+                class="fa-solid fa-database text-primary text-xl"
+                aria-hidden="true"
+              ></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >PostgreSQL</span
+              >
+            </div>
+            <div class="flex items-center gap-4">
+              <i
+                class="fa-solid fa-brain text-primary text-xl"
+                aria-hidden="true"
+              ></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >LangChain</span
+              >
+            </div>
+            <div class="flex items-center gap-4">
+              <i
+                class="fa-solid fa-robot text-primary text-xl"
+                aria-hidden="true"
+              ></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >OpenAI</span
+              >
+            </div>
+            <div class="flex items-center gap-4">
+              <i
+                class="fa-solid fa-link text-primary text-xl"
+                aria-hidden="true"
+              ></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >Pinecone</span
+              >
+            </div>
+          </div>
+          <div
+            class="marquee-copy flex items-center gap-10 pr-10"
+            aria-hidden="true"
+          >
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-python text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >Python</span
+              >
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-code text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >TypeScript</span
+              >
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-react text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >React</span
+              >
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-node-js text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >Node.js</span
+              >
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-aws text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >AWS</span
+              >
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-docker text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >Docker</span
+              >
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-database text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >PostgreSQL</span
+              >
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-brain text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >LangChain</span
+              >
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-robot text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >OpenAI</span
+              >
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-link text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap"
+                >Pinecone</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= 7. USE CASES ================= -->
+      <section id="use-cases" class="py-20 lg:py-28 bg-background">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div
+            class="text-center max-w-2xl mx-auto mb-12 lg:mb-16"
+            data-masked-reveal
+          >
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i
+                class="fa-solid fa-bullseye mr-2 fa-beat"
+                aria-hidden="true"
+              ></i>
+              Where agents earn their keep
+            </span>
+            <h2
+              class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight"
+            >
+              What teams ship with us
+            </h2>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div
+              class="use-case flex items-start gap-4 rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+              >
+                <i
+                  class="fa-solid fa-headset fa-beat-fade"
+                  aria-hidden="true"
+                ></i>
+              </span>
+              <div class="min-w-0">
+                <h3
+                  class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors"
+                >
+                  Customer support
+                </h3>
+                <p class="text-xs text-muted-ink leading-relaxed">
+                  Agents that resolve tickets end-to-end, with human handoff
+                  when needed.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="use-case flex items-start gap-4 rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+              >
+                <i class="fa-solid fa-bullseye fa-fade" aria-hidden="true"></i>
+              </span>
+              <div class="min-w-0">
+                <h3
+                  class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors"
+                >
+                  Sales copilots
+                </h3>
+                <p class="text-xs text-muted-ink leading-relaxed">
+                  Research prospects, draft outreach, and follow up
+                  automatically.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="use-case flex items-start gap-4 rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+              >
+                <i
+                  class="fa-solid fa-file-lines fa-shake"
+                  aria-hidden="true"
+                ></i>
+              </span>
+              <div class="min-w-0">
+                <h3
+                  class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors"
+                >
+                  Document Q&amp;A
+                </h3>
+                <p class="text-xs text-muted-ink leading-relaxed">
+                  Ask questions across wikis, contracts, and internal docs.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="use-case flex items-start gap-4 rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+              >
+                <i class="fa-solid fa-flask fa-beat" aria-hidden="true"></i>
+              </span>
+              <div class="min-w-0">
+                <h3
+                  class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors"
+                >
+                  Research assistants
+                </h3>
+                <p class="text-xs text-muted-ink leading-relaxed">
+                  Gather, synthesise, and cite sources at scale.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="use-case flex items-start gap-4 rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+              >
+                <i class="fa-solid fa-gears fa-spin" aria-hidden="true"></i>
+              </span>
+              <div class="min-w-0">
+                <h3
+                  class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors"
+                >
+                  Workflow automation
+                </h3>
+                <p class="text-xs text-muted-ink leading-relaxed">
+                  Multi-step operational tasks with approvals baked in.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="use-case flex items-start gap-4 rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+              >
+                <i class="fa-solid fa-pen-nib fa-bounce" aria-hidden="true"></i>
+              </span>
+              <div class="min-w-0">
+                <h3
+                  class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors"
+                >
+                  Content operations
+                </h3>
+                <p class="text-xs text-muted-ink leading-relaxed">
+                  Draft, review, and publish with consistent brand voice.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 8. PROCESS ================= -->
+      <section
+        id="process"
+        class="py-20 lg:py-28 bg-surface border-y border-border"
+      >
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div
+            class="text-center max-w-2xl mx-auto mb-12 lg:mb-16"
+            data-masked-reveal
+          >
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i
+                class="fa-solid fa-route mr-2 fa-beat-fade"
+                aria-hidden="true"
+              ></i>
+              How we work
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink">
+              From idea to production
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink">
+              A four-phase engagement designed to ship, not stall.
+            </p>
+          </div>
+
+          <div class="relative">
+            <div
+              class="hidden md:block absolute top-8 left-[12%] right-[12%] h-0.5 bg-border"
+              aria-hidden="true"
+            >
+              <div id="process-line" class="h-full w-0 bg-primary"></div>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-10 md:gap-6">
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i
+                    class="fa-solid fa-compass text-primary text-lg fa-beat-fade"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">
+                  01 · Scope
+                </h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  We define the outcome, map data sources, and pressure-test
+                  feasibility before writing code.
+                </p>
+              </div>
+
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i
+                    class="fa-solid fa-flask text-primary text-lg fa-fade"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">
+                  02 · Prototype
+                </h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  We build the smallest version that proves value — a working
+                  demo in 2–4 weeks.
+                </p>
+              </div>
+
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i
+                    class="fa-solid fa-hammer text-primary text-lg fa-beat"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">
+                  03 · Build
+                </h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  We harden the prototype into production: evals, guardrails,
+                  cost controls, and monitoring.
+                </p>
+              </div>
+
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i
+                    class="fa-solid fa-rocket text-primary text-lg fa-shake"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">
+                  04 · Ship
+                </h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  We deploy, hand over runbooks, and stay on call through the
+                  first 30 days of real usage.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 9. TESTIMONIAL ================= -->
+      <section id="proof" class="py-16 lg:py-20 bg-background">
+        <div
+          class="max-w-4xl mx-auto px-6 lg:px-8 text-center"
+          data-masked-reveal
+        >
+          <i
+            class="fa-solid fa-quote-left text-2xl text-primary/40 mb-6 fa-beat-fade"
+            aria-hidden="true"
+          ></i>
+          <blockquote
+            class="font-display text-xl md:text-2xl font-semibold text-ink leading-snug mb-6"
+          >
+            &ldquo;We&rsquo;d tried three agencies and two internal builds.
+            Inspire Works was the first team that shipped an agent we could
+            actually put in front of customers — and defend in a board
+            meeting.&rdquo;
+          </blockquote>
+          <div class="flex items-center justify-center gap-3">
+            <div
+              class="h-10 w-10 rounded-full bg-primary text-background flex items-center justify-center text-xs font-semibold"
+            >
+              AK
+            </div>
+            <div class="text-left">
+              <p class="text-sm font-semibold text-ink">Arjun Kapoor</p>
+              <p class="text-xs text-muted-ink">
+                VP Engineering, Fintech Scale-up
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 10. CTA ================= -->
+      <section class="py-20 lg:py-28 bg-primary relative overflow-hidden">
+        <div
+          class="absolute top-0 right-0 w-72 h-72 bg-background/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="absolute bottom-0 left-0 w-56 h-56 bg-background/10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/4"
+          aria-hidden="true"
+        ></div>
+
+        <div
+          class="max-w-3xl mx-auto px-6 text-center relative z-10"
+          data-masked-reveal
+        >
+          <i
+            class="fa-solid fa-rocket text-4xl text-background/60 mb-6 fa-bounce"
+            aria-hidden="true"
+          ></i>
+          <h2
+            class="font-display text-3xl md:text-4xl font-bold text-background mb-4"
+          >
+            Let&rsquo;s build something that ships.
+          </h2>
+          <p class="text-base text-background/75 mb-8 max-w-xl mx-auto">
+            Have an AI idea, a stalled prototype, or a workflow that needs
+            automating? Tell us the outcome — we&rsquo;ll tell you the fastest
+            honest path to it.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-3 justify-center">
+            <a
+              href="contact.html"
+              class="magnetic inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-primary bg-background hover:bg-surface transition-colors"
+            >
+              <i class="fa-solid fa-rocket fa-bounce" aria-hidden="true"></i>
+              Book a scoping call
+            </a>
+            <a
+              href="services.html"
+              class="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-background border-2 border-background/30 hover:border-background hover:bg-background/10 transition-colors"
+            >
+              <i class="fa-solid fa-layer-group fa-beat" aria-hidden="true"></i>
+              Explore services
+            </a>
+          </div>
+          <p class="mt-6 text-[10px] text-background/60">
+            <i
+              class="fa-solid fa-circle-check mr-1 fa-fade"
+              aria-hidden="true"
+            ></i>
+            No lock-in. Prototype in 2–4 weeks. Decision after you see it work.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <!-- ================= GSAP ANIMATIONS ================= -->
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+
+      const reduceMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
+
+      /* ---------- Hero entrance ---------- */
+      if (!reduceMotion) {
+        const heroTl = gsap.timeline({
+          defaults: { ease: "power3.out" },
+          delay: 0.15,
+        });
+        gsap.set(
+          [
+            ".hero-eyebrow",
+            ".hero-title",
+            ".hero-subtitle",
+            ".hero-cta",
+            ".hero-trust",
+            ".hero-scroll",
+          ],
+          { opacity: 0, y: 24 },
+        );
+
+        heroTl
+          .to(".hero-eyebrow", { opacity: 1, y: 0, duration: 0.5 })
+          .to(".hero-title", { opacity: 1, y: 0, duration: 0.8 }, "-=0.3")
+          .to(".hero-subtitle", { opacity: 1, y: 0, duration: 0.6 }, "-=0.4")
+          .to(".hero-cta", { opacity: 1, y: 0, duration: 0.5 }, "-=0.3")
+          .to(".hero-trust", { opacity: 1, y: 0, duration: 0.4 }, "-=0.2")
+          .to(".hero-scroll", { opacity: 1, y: 0, duration: 0.4 }, "-=0.1");
+      }
+
+      /* ---------- Pipeline rows sequential reveal ---------- */
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".pipeline-row",
+          { opacity: 0, x: -12 },
+          {
+            opacity: 1,
+            x: 0,
+            duration: 0.4,
+            stagger: 0.12,
+            delay: 0.7,
+            ease: "power2.out",
+          },
+        );
+      }
+
+      /* ---------- Architecture layers ---------- */
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".arch-layer",
+          { opacity: 0, y: 20, scale: 0.98 },
+          {
+            opacity: 1,
+            y: 0,
+            scale: 1,
+            duration: 0.5,
+            stagger: 0.1,
+            ease: "power2.out",
+            scrollTrigger: {
+              trigger: "#architecture",
+              start: "top 72%",
+              once: true,
+            },
+          },
+        );
+      }
+
+      /* ---------- Masked word reveal ---------- */
+      function splitMaskedReveal(element) {
+        const heading = element.querySelector("h1, h2, h3");
+        if (!heading) return;
+
+        heading.setAttribute("aria-label", heading.textContent.trim());
+        const walker = document.createTreeWalker(heading, NodeFilter.SHOW_TEXT);
+        const textNodes = [];
+        while (walker.nextNode()) textNodes.push(walker.currentNode);
+
+        textNodes.forEach((textNode) => {
+          const fragment = document.createDocumentFragment();
+          textNode.textContent.split(/(\s+)/).forEach((part) => {
+            if (!part.trim()) {
+              fragment.appendChild(document.createTextNode(part));
+              return;
+            }
+            const mask = document.createElement("span");
+            mask.className = "inline-block overflow-hidden align-bottom";
+            mask.setAttribute("aria-hidden", "true");
+            const word = document.createElement("span");
+            word.className = "inline-block";
+            word.setAttribute("data-word", "");
+            word.textContent = part;
+            mask.appendChild(word);
+            fragment.appendChild(mask);
+          });
+          textNode.parentNode.replaceChild(fragment, textNode);
+        });
+      }
+
+      document.querySelectorAll("[data-masked-reveal]").forEach((el) => {
+        if (reduceMotion) return;
+        splitMaskedReveal(el);
+        const words = el.querySelectorAll("[data-word]");
+        if (!words.length) return;
+        gsap.fromTo(
+          words,
+          { yPercent: 110 },
+          {
+            yPercent: 0,
+            duration: 0.7,
+            ease: "power3.out",
+            stagger: 0.03,
+            scrollTrigger: { trigger: el, start: "top 82%", once: true },
+          },
+        );
+      });
+
+      /* ---------- Track cards ---------- */
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".track-card",
+          { opacity: 0, y: 40 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.7,
+            stagger: 0.15,
+            ease: "power3.out",
+            scrollTrigger: { trigger: "#tracks", start: "top 75%", once: true },
+          },
+        );
+      }
+
+      /* ---------- Bento tiles ---------- */
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".bento-tile",
+          { opacity: 0, y: 30 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.6,
+            stagger: 0.08,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: "#services",
+              start: "top 78%",
+              once: true,
+            },
+          },
+        );
+      }
+
+      /* ---------- Use cases ---------- */
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".use-case",
+          { opacity: 0, y: 20 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.5,
+            stagger: 0.06,
+            ease: "power2.out",
+            scrollTrigger: {
+              trigger: "#use-cases",
+              start: "top 80%",
+              once: true,
+            },
+          },
+        );
+      }
+
+      /* ---------- Process: line draw + step stagger ---------- */
+      const processLine = document.getElementById("process-line");
+      if (processLine && !reduceMotion) {
+        gsap.to(processLine, {
+          width: "100%",
+          ease: "none",
+          scrollTrigger: {
+            trigger: "#process",
+            start: "top 70%",
+            end: "bottom 60%",
+            scrub: 1,
+          },
+        });
+      }
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".process-step",
+          { opacity: 0, y: 40 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.7,
+            stagger: 0.15,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: "#process",
+              start: "top 75%",
+              once: true,
+            },
+          },
+        );
+      }
+
+      /* ---------- Tech marquee ---------- */
+      const marqueeTrack = document.querySelector(".marquee-track");
+      if (marqueeTrack && !reduceMotion) {
+        const tween = gsap.to(marqueeTrack, {
+          xPercent: -50,
+          duration: 45,
+          ease: "none",
+          repeat: -1,
+        });
+        const wrapper = marqueeTrack.parentElement;
+        wrapper.addEventListener("mouseenter", () => tween.pause());
+        wrapper.addEventListener("mouseleave", () => tween.resume());
+      }
+
+      /* ---------- Stats count-up ---------- */
+      document.querySelectorAll(".stat-number").forEach((el) => {
+        const target = parseFloat(el.dataset.target);
+        const decimals = parseInt(el.dataset.decimal || 0, 10);
+        const suffix = el.dataset.suffix || "";
+        const counter = { val: 0 };
+
+        if (reduceMotion) {
+          el.textContent =
+            (decimals > 0 ? target.toFixed(decimals) : Math.round(target)) +
+            suffix;
+          return;
+        }
+
+        gsap.to(counter, {
+          val: target,
+          duration: 1.8,
+          ease: "power2.out",
+          scrollTrigger: { trigger: "#stats", start: "top 85%", once: true },
+          onUpdate: () => {
+            const display =
+              decimals > 0
+                ? counter.val.toFixed(decimals)
+                : Math.round(counter.val);
+            el.textContent = display + suffix;
+          },
+        });
+      });
+
+      /* ---------- Magnetic buttons ---------- */
+      if (!reduceMotion) {
+        document.querySelectorAll(".magnetic").forEach((btn) => {
+          btn.addEventListener("mousemove", (e) => {
+            const rect = btn.getBoundingClientRect();
+            const x = e.clientX - rect.left - rect.width / 2;
+            const y = e.clientY - rect.top - rect.height / 2;
+            gsap.to(btn, {
+              x: x * 0.15,
+              y: y * 0.15,
+              duration: 0.3,
+              ease: "power2.out",
+            });
+          });
+          btn.addEventListener("mouseleave", () => {
+            gsap.to(btn, {
+              x: 0,
+              y: 0,
+              duration: 0.4,
+              ease: "elastic.out(1, 0.4)",
+            });
+          });
+        });
+      }
+
+      /* ---------- Reduced motion safety ---------- */
+      if (reduceMotion) {
+        gsap.globalTimeline.clear();
+        gsap.set(
+          [
+            ".hero-eyebrow",
+            ".hero-title",
+            ".hero-subtitle",
+            ".hero-cta",
+            ".hero-trust",
+            ".hero-scroll",
+            ".pipeline-row",
+            ".arch-layer",
+            ".track-card",
+            ".bento-tile",
+            ".use-case",
+            ".process-step",
+            "[data-masked-reveal]",
+            "[data-word]",
+          ],
+          { opacity: 1, y: 0, x: 0, scale: 1 },
+        );
+      }
+    </script>
+    <script src="./js/navbar.js"></script>
+    <script src="./js/footer.js"></script>
+  </body>
+</html>

@@ -3,6 +3,7 @@ module.exports = {
   content: [
     "./pages/*.{html,js}",
     "./index.html",
+    "./*.html",
     "./contact.html",
     "./privacy.html",
     "./about.html",
