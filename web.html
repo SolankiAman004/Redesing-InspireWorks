@@ -1,0 +1,1672 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Custom Website &amp; Software Development — Inspire Works</title>
+    <meta
+      name="description"
+      content="Inspire Works designs and builds custom websites and web applications — fast, secure, SEO-ready builds on modern stacks. From marketing sites to internal tools and SaaS platforms."
+    />
+
+    <link rel="stylesheet" href="css/main.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  </head>
+
+  <body class="bg-background text-ink font-body antialiased overflow-x-hidden">
+    <div id="navbar-container" data-active-page="services"></div>
+
+    <main>
+      <!-- ================= 1. HERO ================= -->
+      <section
+        id="hero"
+        class="relative flex items-center overflow-hidden pt-28 pb-16 lg:min-h-screen"
+      >
+        <!-- Ambient glows -->
+        <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+          <div
+            class="absolute -top-32 right-[-6rem] h-[26rem] w-[26rem] rounded-full bg-primary/10 blur-3xl"
+          ></div>
+          <div
+            class="absolute bottom-0 left-[-8rem] h-72 w-72 rounded-full bg-primary/5 blur-3xl"
+          ></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
+          <div
+            class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center"
+          >
+            <!-- ============ LEFT COLUMN — Copy ============ -->
+            <div class="lg:pr-12 xl:pr-16 lg:border-r lg:border-border">
+              <span
+                class="hero-eyebrow inline-flex items-center gap-2 text-xs font-medium tracking-[0.2em] uppercase text-primary mb-6 border-l-2 border-primary pl-4"
+              >
+                <i class="fa-solid fa-code fa-beat-fade" aria-hidden="true"></i>
+                Custom Websites &amp; Software
+              </span>
+
+              <h1
+                class="hero-title font-display text-5xl md:text-6xl lg:text-7xl font-bold text-ink leading-[1.05] mb-6"
+              >
+                Websites built to<br />
+                <span class="text-primary">perform.</span>
+              </h1>
+
+              <p
+                class="hero-subtitle text-base md:text-lg text-muted-ink max-w-lg leading-relaxed mb-8"
+              >
+                We design and build custom websites, web apps, and internal
+                tools — fast, secure, and SEO-ready from day one. No bloated
+                templates. No page-builder lock-in. Just clean, maintainable
+                software your team can actually own.
+              </p>
+
+              <div class="hero-cta flex flex-col sm:flex-row gap-3 mb-8">
+                <a
+                  href="contact.html"
+                  class="magnetic inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-background bg-primary hover:bg-primary-500 transition-colors duration-300"
+                >
+                  <i class="fa-solid fa-rocket fa-bounce" aria-hidden="true"></i>
+                  Scope your project
+                </a>
+                <a
+                  href="#services"
+                  class="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-ink border border-border hover:border-primary hover:text-primary transition-colors duration-300"
+                >
+                  <i class="fa-solid fa-compass fa-beat" aria-hidden="true"></i>
+                  See what we build
+                </a>
+              </div>
+
+              <div
+                class="hero-trust flex flex-wrap gap-x-6 gap-y-2 text-xs text-muted-ink"
+              >
+                <span class="flex items-center gap-1.5">
+                  <i
+                    class="fa-solid fa-location-dot text-primary fa-beat"
+                    aria-hidden="true"
+                  ></i>
+                  Ahmedabad, India
+                </span>
+                <span class="flex items-center gap-1.5">
+                  <i
+                    class="fa-solid fa-gauge-high text-primary fa-fade"
+                    aria-hidden="true"
+                  ></i>
+                  98+ Lighthouse average
+                </span>
+              </div>
+            </div>
+
+            <!-- ============ RIGHT COLUMN — Build Pipeline ============ -->
+            <div class="lg:pl-12 xl:pl-16">
+              <div class="hero-panel relative mx-auto w-full max-w-md">
+                <div
+                  class="absolute -inset-4 rounded-sm bg-primary/5 blur-2xl"
+                  aria-hidden="true"
+                ></div>
+
+                <div
+                  class="relative rounded-md border border-border bg-surface shadow-warm-lg overflow-hidden"
+                >
+                  <!-- Chrome bar -->
+                  <div
+                    class="flex items-center gap-2 px-4 py-3 border-b border-border bg-surface-raised"
+                  >
+                    <span
+                      class="h-2.5 w-2.5 rounded-full bg-error/70"
+                      aria-hidden="true"
+                    ></span>
+                    <span
+                      class="h-2.5 w-2.5 rounded-full bg-warning/70"
+                      aria-hidden="true"
+                    ></span>
+                    <span
+                      class="h-2.5 w-2.5 rounded-full bg-success/70"
+                      aria-hidden="true"
+                    ></span>
+                    <span class="ml-3 text-[10px] text-muted-ink">build.yml</span>
+                    <span
+                      class="ml-auto text-[9px] uppercase tracking-wider text-primary flex items-center gap-1.5"
+                    >
+                      <i
+                        class="fa-solid fa-circle text-[5px] fa-beat"
+                        aria-hidden="true"
+                      ></i>
+                      Deploying
+                    </span>
+                  </div>
+
+                  <!-- Stage rows -->
+                  <div class="divide-y divide-border">
+                    <div class="pipeline-row flex items-center gap-3 px-4 py-3">
+                      <span
+                        class="flex h-8 w-8 shrink-0 items-center justify-center rounded-sm bg-success-50 text-success"
+                      >
+                        <i class="fa-solid fa-check text-[10px]" aria-hidden="true"></i>
+                      </span>
+                      <div class="flex-1 min-w-0">
+                        <p class="text-xs font-semibold text-ink">Discover</p>
+                        <p class="text-[10px] text-muted-ink truncate">
+                          Goals, users &amp; scope locked
+                        </p>
+                      </div>
+                      <span
+                        class="text-[9px] uppercase tracking-wider font-semibold text-success shrink-0"
+                        >Done</span
+                      >
+                    </div>
+
+                    <div class="pipeline-row flex items-center gap-3 px-4 py-3">
+                      <span
+                        class="flex h-8 w-8 shrink-0 items-center justify-center rounded-sm bg-success-50 text-success"
+                      >
+                        <i class="fa-solid fa-check text-[10px]" aria-hidden="true"></i>
+                      </span>
+                      <div class="flex-1 min-w-0">
+                        <p class="text-xs font-semibold text-ink">Design</p>
+                        <p class="text-[10px] text-muted-ink truncate">
+                          Wireframes &amp; UI approved
+                        </p>
+                      </div>
+                      <span
+                        class="text-[9px] uppercase tracking-wider font-semibold text-success shrink-0"
+                        >Done</span
+                      >
+                    </div>
+
+                    <div
+                      class="pipeline-row flex items-center gap-3 px-4 py-3 bg-primary/[0.03]"
+                    >
+                      <span
+                        class="flex h-8 w-8 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                      >
+                        <i
+                          class="fa-solid fa-spinner fa-spin text-[10px]"
+                          aria-hidden="true"
+                        ></i>
+                      </span>
+                      <div class="flex-1 min-w-0">
+                        <p class="text-xs font-semibold text-ink">Build &amp; QA</p>
+                        <p class="text-[10px] text-muted-ink truncate">
+                          Lighthouse 98 · 24 / 26 checks passing
+                        </p>
+                      </div>
+                      <span
+                        class="text-[9px] uppercase tracking-wider font-semibold text-primary shrink-0"
+                        >Run</span
+                      >
+                    </div>
+
+                    <div class="pipeline-row flex items-center gap-3 px-4 py-3">
+                      <span
+                        class="flex h-8 w-8 shrink-0 items-center justify-center rounded-sm bg-secondary-50 text-muted-ink"
+                      >
+                        <i class="fa-solid fa-circle text-[8px]" aria-hidden="true"></i>
+                      </span>
+                      <div class="flex-1 min-w-0">
+                        <p class="text-xs font-semibold text-ink">Launch</p>
+                        <p class="text-[10px] text-muted-ink truncate">
+                          Awaiting sign-off
+                        </p>
+                      </div>
+                      <span
+                        class="text-[9px] uppercase tracking-wider font-semibold text-muted-ink shrink-0"
+                        >Wait</span
+                      >
+                    </div>
+                  </div>
+
+                  <!-- Footer metrics -->
+                  <div
+                    class="flex items-center justify-between gap-2 px-4 py-3 border-t border-border bg-surface-raised"
+                  >
+                    <span class="text-[10px] text-muted-ink flex items-center gap-1.5">
+                      <i class="fa-solid fa-bolt text-primary fa-fade" aria-hidden="true"></i>
+                      0.9s LCP
+                    </span>
+                    <span class="text-[10px] text-muted-ink flex items-center gap-1.5">
+                      <i class="fa-solid fa-mobile-screen text-primary" aria-hidden="true"></i>
+                      100% responsive
+                    </span>
+                    <span class="text-[10px] text-success flex items-center gap-1.5">
+                      <i class="fa-solid fa-circle-check fa-fade" aria-hidden="true"></i>
+                      Healthy
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="hero-scroll absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
+        >
+          <span class="text-[10px] uppercase tracking-[0.2em] text-muted-ink">Scroll</span>
+          <i class="fa-solid fa-arrow-down text-muted-ink fa-bounce" aria-hidden="true"></i>
+        </div>
+      </section>
+
+      <!-- ================= 2. STATS STRIP ================= -->
+      <section
+        id="stats"
+        class="my-8 lg:my-12 py-16 lg:py-20 border-y border-border bg-surface"
+      >
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-globe text-primary text-xl mb-3 fa-beat-fade"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="120"
+                data-suffix="+"
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                websites shipped
+              </div>
+            </div>
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-window-maximize text-primary text-xl mb-3 fa-fade"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="45"
+                data-suffix="+"
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                web apps &amp; dashboards
+              </div>
+            </div>
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-gauge-high text-primary text-xl mb-3 fa-bounce"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="98"
+                data-suffix=""
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                average Lighthouse score
+              </div>
+            </div>
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-handshake text-primary text-xl mb-3 fa-beat"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="92"
+                data-suffix="%"
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                clients who rehire us
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 3. WHAT IS CUSTOM WEB DEVELOPMENT ================= -->
+      <section
+        id="what-is"
+        class="py-20 lg:py-28 bg-surface border-y border-border"
+      >
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="grid lg:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-16 items-center">
+            <!-- Left copy -->
+            <div data-masked-reveal>
+              <span
+                class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+              >
+                <i
+                  class="fa-solid fa-circle-question mr-2 fa-beat-fade"
+                  aria-hidden="true"
+                ></i>
+                The short answer
+              </span>
+              <h2
+                class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight mb-4"
+              >
+                What is custom<br />
+                <span class="text-primary">web development?</span>
+              </h2>
+              <p class="text-sm text-muted-ink leading-relaxed mb-8">
+                Custom web development means building a website or web
+                application from scratch for your specific business goals —
+                instead of forcing your business into a bought template.
+                You get exactly the pages, features, and integrations you
+                need, code you own, and speed and SEO you control.
+              </p>
+
+              <div class="space-y-4">
+                <div class="flex gap-3">
+                  <span
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-bullseye fa-beat-fade text-xs" aria-hidden="true"></i>
+                  </span>
+                  <div>
+                    <p class="text-sm font-semibold text-ink mb-1">
+                      Built around your funnel
+                    </p>
+                    <p class="text-xs text-muted-ink leading-relaxed">
+                      Every page has one job. Structure, copy hierarchy, and CTAs
+                      are designed to convert — not to fill a template grid.
+                    </p>
+                  </div>
+                </div>
+                <div class="flex gap-3">
+                  <span
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-bolt fa-beat text-xs" aria-hidden="true"></i>
+                  </span>
+                  <div>
+                    <p class="text-sm font-semibold text-ink mb-1">
+                      Fast, because code is clean
+                    </p>
+                    <p class="text-xs text-muted-ink leading-relaxed">
+                      No 40-plugin bloat. We ship lean front-ends that hit green
+                      Core Web Vitals — which Google and users both reward.
+                    </p>
+                  </div>
+                </div>
+                <div class="flex gap-3">
+                  <span
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-key fa-fade text-xs" aria-hidden="true"></i>
+                  </span>
+                  <div>
+                    <p class="text-sm font-semibold text-ink mb-1">
+                      You own everything
+                    </p>
+                    <p class="text-xs text-muted-ink leading-relaxed">
+                      Code, database, domains, and accounts are yours. No
+                      proprietary builder holding your business hostage.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: layer stack -->
+            <div class="trace-console relative">
+              <div class="space-y-3">
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-primary/40 bg-primary/[0.06] p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary text-background"
+                  >
+                    <i class="fa-solid fa-compass text-sm" aria-hidden="true"></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">Strategy &amp; IA</p>
+                      <span class="text-[10px] text-primary font-semibold">01</span>
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      Goals, user journeys, sitemap, keyword map
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-border bg-background p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-pen-ruler text-sm" aria-hidden="true"></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">UI / UX design</p>
+                      <span class="text-[10px] text-muted-ink font-semibold">02</span>
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      Wireframes, design system, responsive layouts
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-border bg-background p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-code text-sm" aria-hidden="true"></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">Front-end build</p>
+                      <span class="text-[10px] text-muted-ink font-semibold">03</span>
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      Semantic HTML, accessibility, animations, Core Web Vitals
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-border bg-background p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-server text-sm" aria-hidden="true"></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">Back-end &amp; APIs</p>
+                      <span class="text-[10px] text-muted-ink font-semibold">04</span>
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      Auth, databases, payments, CRM &amp; third-party integrations
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-border bg-background p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-cloud-arrow-up text-sm" aria-hidden="true"></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">Hosting &amp; DevOps</p>
+                      <span class="text-[10px] text-muted-ink font-semibold">05</span>
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      CI/CD, SSL, backups, monitoring, analytics
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 4. WHAT PEOPLE SEARCH ================= -->
+      <section id="search-intent" class="py-20 lg:py-28 bg-background">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-magnifying-glass mr-2 fa-beat" aria-hidden="true"></i>
+              Straight answers
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight">
+              What people actually search<br />
+              <span class="text-primary">before hiring a web developer.</span>
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink leading-relaxed">
+              These are the real questions behind the search queries. Here are
+              our honest answers — no sales fluff.
+            </p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div
+              class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-magnifying-glass text-primary text-xs" aria-hidden="true"></i>
+                <span class="text-[10px] uppercase tracking-wider text-muted-ink"
+                  >“custom website development company”</span
+                >
+              </div>
+              <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                What does a custom developer actually do?
+              </h3>
+              <p class="text-xs text-muted-ink leading-relaxed">
+                We plan the structure, design the UI, write the code, connect
+                your tools, and deploy — then stay on for fixes and improvements.
+              </p>
+            </div>
+
+            <div
+              class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-magnifying-glass text-primary text-xs" aria-hidden="true"></i>
+                <span class="text-[10px] uppercase tracking-wider text-muted-ink"
+                  >“how much does a website cost”</span
+                >
+              </div>
+              <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                How much will my project cost?
+              </h3>
+              <p class="text-xs text-muted-ink leading-relaxed">
+                A focused 5-page site and a full web app are very different
+                budgets. We quote after a free scoping call — not before.
+              </p>
+            </div>
+
+            <div
+              class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-magnifying-glass text-primary text-xs" aria-hidden="true"></i>
+                <span class="text-[10px] uppercase tracking-wider text-muted-ink"
+                  >“WordPress vs custom website”</span
+                >
+              </div>
+              <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                Should I use WordPress or custom code?
+              </h3>
+              <p class="text-xs text-muted-ink leading-relaxed">
+                WordPress is fine for simple blogs. For speed, security, and
+                anything app-like, a custom stack wins — and costs less to
+                maintain over time.
+              </p>
+            </div>
+
+            <div
+              class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-magnifying-glass text-primary text-xs" aria-hidden="true"></i>
+                <span class="text-[10px] uppercase tracking-wider text-muted-ink"
+                  >“how long does it take to build a website”</span
+                >
+              </div>
+              <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                How long does it take?
+              </h3>
+              <p class="text-xs text-muted-ink leading-relaxed">
+                A marketing site: 3–5 weeks. A web app or portal: 8–14 weeks.
+                You see a working preview every week — no black-box delays.
+              </p>
+            </div>
+
+            <div
+              class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-magnifying-glass text-primary text-xs" aria-hidden="true"></i>
+                <span class="text-[10px] uppercase tracking-wider text-muted-ink"
+                  >“do I own my website code”</span
+                >
+              </div>
+              <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                Who owns the code and accounts?
+              </h3>
+              <p class="text-xs text-muted-ink leading-relaxed">
+                You do — 100%. Repository, domains, hosting, and analytics are
+                all transferred to your name at launch.
+              </p>
+            </div>
+
+            <div
+              class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-magnifying-glass text-primary text-xs" aria-hidden="true"></i>
+                <span class="text-[10px] uppercase tracking-wider text-muted-ink"
+                  >“website development near me”</span
+                >
+              </div>
+              <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                Do you work with clients remotely?
+              </h3>
+              <p class="text-xs text-muted-ink leading-relaxed">
+                We're based in Ahmedabad but work with teams across India, the
+                US, UK, and UAE — async by default, calls when they help.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 5. SERVICES BENTO ================= -->
+      <section
+        id="services"
+        class="py-20 lg:py-28 bg-surface border-y border-border"
+      >
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-cubes-stacked mr-2 fa-beat" aria-hidden="true"></i>
+              What we build
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight">
+              Everything you need to launch
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink leading-relaxed">
+              From a five-page marketing site to a multi-role SaaS dashboard —
+              one team, one stack, no hand-offs between vendors.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-5">
+            <div class="bento-tile md:col-span-2 rounded-sm border border-border bg-surface p-6 md:p-8">
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-window-maximize fa-beat-fade" aria-hidden="true"></i>
+                </span>
+                <i
+                  class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs"
+                  aria-hidden="true"
+                ></i>
+              </div>
+              <h3 class="font-display text-xl font-bold text-ink mb-2">
+                Marketing websites that convert
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Fast, SEO-ready, and designed around your funnel. Copy
+                hierarchy, social proof, and CTAs placed where they actually
+                move people — with a CMS your team can edit without a developer.
+              </p>
+            </div>
+
+            <div class="bento-tile rounded-sm border border-border bg-surface p-6 md:p-8">
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-window-restore fa-fade" aria-hidden="true"></i>
+                </span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink mb-2">
+                Web apps &amp; dashboards
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Auth, roles, data tables, reports, and real-time views — built
+                for the people who use them all day.
+              </p>
+            </div>
+
+            <div class="bento-tile rounded-sm border border-border bg-surface p-6 md:p-8">
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-cart-shopping fa-shake" aria-hidden="true"></i>
+                </span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink mb-2">
+                E-commerce &amp; D2C
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Storefronts engineered for checkout completion — payments,
+                shipping, inventory, and abandoned-cart recovery.
+              </p>
+            </div>
+
+            <div class="bento-tile md:col-span-2 rounded-sm border border-border bg-surface p-6 md:p-8">
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-plug-circle-check fa-beat" aria-hidden="true"></i>
+                </span>
+              </div>
+              <h3 class="font-display text-xl font-bold text-ink mb-2">
+                Integrations &amp; business automation
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Your site connected to the tools you already run — CRM, ERP,
+                payments, WhatsApp, email, and internal APIs. Manual copy-paste
+                between systems becomes a background job, not a person's job.
+              </p>
+            </div>
+
+            <div class="bento-tile rounded-sm border border-border bg-surface p-6 md:p-8">
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-magnifying-glass-chart fa-fade" aria-hidden="true"></i>
+                </span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink mb-2">
+                Technical SEO &amp; speed
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Schema markup, clean URLs, sitemaps, image pipelines, and Core
+                Web Vitals fixed at the code level.
+              </p>
+            </div>
+
+            <div class="bento-tile md:col-span-2 rounded-sm border border-border bg-surface-raised p-6 md:p-8">
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/20 text-primary"
+                >
+                  <i class="fa-solid fa-screwdriver-wrench fa-beat-fade" aria-hidden="true"></i>
+                </span>
+              </div>
+              <h3 class="font-display text-xl font-bold text-ink mb-2">
+                Care, maintenance &amp; monitoring
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Uptime monitoring, security patches, backups, and a monthly
+                improvement sprint — so the site keeps getting better after
+                launch instead of quietly rotting.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 6. TECH MARQUEE ================= -->
+      <div
+        class="border-b border-border bg-background py-6 overflow-hidden"
+        aria-label="Technologies we work with"
+      >
+        <div class="marquee-track flex w-max">
+          <div class="marquee-copy flex items-center gap-10 pr-10 p-2">
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-react text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Next.js</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-react text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">React</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-code text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">TypeScript</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-node-js text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Node.js</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-wind text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Tailwind CSS</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-database text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">PostgreSQL</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-shopify text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Shopify</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-wordpress text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">WordPress</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-aws text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">AWS</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-triangle-exclamation text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Vercel</span>
+            </div>
+          </div>
+          <div class="marquee-copy flex items-center gap-10 pr-10" aria-hidden="true">
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-react text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Next.js</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-react text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">React</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-code text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">TypeScript</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-node-js text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Node.js</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-wind text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Tailwind CSS</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-database text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">PostgreSQL</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-shopify text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Shopify</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-wordpress text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">WordPress</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-aws text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">AWS</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-triangle-exclamation text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Vercel</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= 7. PROBLEMS WE SOLVE ================= -->
+      <section id="problems" class="py-20 lg:py-28 bg-background">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-wrench mr-2 fa-beat" aria-hidden="true"></i>
+              Problems we fix
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight">
+              If your site has a problem,<br />
+              <span class="text-primary">it has a fix.</span>
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink leading-relaxed">
+              Most of the work we do is unglamorous and high-impact. Here's what
+              clients bring us — and what we do about it.
+            </p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <div class="flex items-start gap-4">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-gauge-high fa-beat-fade" aria-hidden="true"></i>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                    “The site is painfully slow.”
+                  </h3>
+                  <p class="text-xs text-muted-ink leading-relaxed">
+                    We audit what's blocking render — oversized images, render-
+                    blocking scripts, plugin bloat — then cut LCP under 2s.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <div class="flex items-start gap-4">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-mobile-screen fa-fade" aria-hidden="true"></i>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                    “It breaks on mobile.”
+                  </h3>
+                  <p class="text-xs text-muted-ink leading-relaxed">
+                    We rebuild the layout mobile-first, fix tap targets and
+                    overflow, then test on real devices — not just a resized
+                    browser.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <div class="flex items-start gap-4">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-pen-to-square fa-shake" aria-hidden="true"></i>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                    “We can't edit our own content.”
+                  </h3>
+                  <p class="text-xs text-muted-ink leading-relaxed">
+                    We add a clean CMS for the pages you update often — with
+                    guardrails so edits can't break the layout.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <div class="flex items-start gap-4">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-shield-halved fa-beat" aria-hidden="true"></i>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                    “We got hacked / we're worried.”
+                  </h3>
+                  <p class="text-xs text-muted-ink leading-relaxed">
+                    Outdated plugins and unpatched dependencies are the usual
+                    culprits. We harden, patch, add backups, and set up
+                    monitoring.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <div class="flex items-start gap-4">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-arrow-trend-down fa-fade" aria-hidden="true"></i>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                    “Traffic arrives but nobody converts.”
+                  </h3>
+                  <p class="text-xs text-muted-ink leading-relaxed">
+                    We restructure the page around one action, fix the offer
+                    hierarchy, and instrument analytics so you can see where
+                    people drop off.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <div class="flex items-start gap-4">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-puzzle-piece fa-spin" aria-hidden="true"></i>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                    “Our tools don't talk to each other.”
+                  </h3>
+                  <p class="text-xs text-muted-ink leading-relaxed">
+                    We wire the CRM, payments, and internal systems together
+                    with clean APIs — and automate the steps your team does by
+                    hand today.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 8. PROCESS ================= -->
+      <section id="process" class="py-20 lg:py-28 bg-surface border-y border-border">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-route mr-2 fa-beat-fade" aria-hidden="true"></i>
+              How we work
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink">
+              From brief to launch
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink">
+              A four-phase process designed to ship, not stall.
+            </p>
+          </div>
+
+          <div class="relative">
+            <div
+              class="hidden md:block absolute top-8 left-[12%] right-[12%] h-0.5 bg-border"
+              aria-hidden="true"
+            >
+              <div id="process-line" class="h-full w-0 bg-primary"></div>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-10 md:gap-6">
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i class="fa-solid fa-compass text-primary text-lg fa-beat-fade" aria-hidden="true"></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">01 · Discover</h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  We map your goals, audience, and competitors — and agree on
+                  what “success” means in numbers before anything is designed.
+                </p>
+              </div>
+
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i class="fa-solid fa-pen-ruler text-primary text-lg fa-fade" aria-hidden="true"></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">02 · Design</h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  Wireframes first, then high-fidelity UI — reviewed with you
+                  page by page before a single line of production code.
+                </p>
+              </div>
+
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i class="fa-solid fa-hammer text-primary text-lg fa-beat" aria-hidden="true"></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">03 · Build</h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  Weekly staging builds you can click through. Performance,
+                  accessibility, SEO, and QA checks run as we go — not at the end.
+                </p>
+              </div>
+
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i class="fa-solid fa-rocket text-primary text-lg fa-shake" aria-hidden="true"></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">04 · Launch</h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  We deploy, migrate content, hand over docs and credentials, and
+                  stay on call through the first 30 days.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 9. FAQ ================= -->
+      <section id="faq" class="py-20 lg:py-28 bg-background">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-comments mr-2 fa-beat" aria-hidden="true"></i>
+              Questions, answered
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight">
+              Frequently asked
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink leading-relaxed">
+              Still unsure about something? Ask us directly — we answer honestly,
+              even when the answer is “you don't need this yet.”
+            </p>
+          </div>
+
+          <div class="space-y-3" id="faq-list">
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >How much does a custom website cost?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                It depends on scope. A focused marketing site typically starts
+                around ₹60,000–₹1,50,000; a custom web app or portal is a
+                different engagement entirely. We give a fixed quote after a free
+                30-minute scoping call — never a vague estimate before we
+                understand the work.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >How long does a project take?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                Marketing websites usually take 3–5 weeks. Web applications and
+                dashboards run 8–14 weeks depending on integrations. You see a
+                clickable staging build every week, so you always know exactly
+                where the project stands.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >Do you use WordPress or write custom code?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                Both, where each makes sense. WordPress is fine for content-heavy
+                blogs. For speed, security, and anything interactive, we build on
+                modern stacks like Next.js, React, and Node. We recommend based
+                on your needs — not on what's easiest for us.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >Who owns the code and accounts after launch?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                You do — completely. The code repository, domain, hosting,
+                analytics, and every third-party account are transferred to your
+                ownership at launch. There's no proprietary builder and no exit
+                fee.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >Can you redesign or fix my existing site instead of rebuilding?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                Often, yes. We start with an audit of speed, SEO, security, and
+                UX. If the foundation is sound, we improve it in place. If the
+                platform is the bottleneck, we'll say so — and show you the cost
+                of each path.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >Is SEO included in the build?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                Technical SEO is always included — semantic HTML, metadata,
+                schema markup, sitemaps, clean URLs, and Core Web Vitals.
+                Ongoing content and keyword strategy is a separate engagement if
+                you want it.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >Do you handle hosting and maintenance?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                Yes. We can set up and manage hosting, SSL, backups, uptime
+                monitoring, and security patches on a monthly plan — or hand it
+                all over to your in-house team with documentation.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >Can you build web apps, not just websites?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                Absolutely. A large share of our work is internal tools, client
+                portals, booking systems, and dashboards — complete with
+                authentication, roles, permissions, and reporting.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 10. TESTIMONIAL ================= -->
+      <section id="proof" class="py-16 lg:py-20 bg-surface border-y border-border">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center" data-masked-reveal>
+          <i
+            class="fa-solid fa-quote-left text-2xl text-primary/40 mb-6 fa-beat-fade"
+            aria-hidden="true"
+          ></i>
+          <blockquote
+            class="font-display text-xl md:text-2xl font-semibold text-ink leading-snug mb-6"
+          >
+            &ldquo;Our old site took nine seconds to load and we thought that was
+            normal. The new build loads in under two, ranks for the terms we
+            care about, and our team can finally update pages without opening a
+            ticket.&rdquo;
+          </blockquote>
+          <div class="flex items-center justify-center gap-3">
+            <div
+              class="h-10 w-10 rounded-full bg-primary text-background flex items-center justify-center text-xs font-semibold"
+            >
+              MS
+            </div>
+            <div class="text-left">
+              <p class="text-sm font-semibold text-ink">Meera Shah</p>
+              <p class="text-xs text-muted-ink">Founder, D2C Skincare Brand</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 11. CTA ================= -->
+      <section class="py-20 lg:py-28 bg-primary relative overflow-hidden">
+        <div
+          class="absolute top-0 right-0 w-72 h-72 bg-background/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="absolute bottom-0 left-0 w-56 h-56 bg-background/10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/4"
+          aria-hidden="true"
+        ></div>
+
+        <div class="max-w-3xl mx-auto px-6 text-center relative z-10" data-masked-reveal>
+          <i
+            class="fa-solid fa-code text-4xl text-background/60 mb-6 fa-bounce"
+            aria-hidden="true"
+          ></i>
+          <h2 class="font-display text-3xl md:text-4xl font-bold text-background mb-4">
+            Let's build something fast and solid.
+          </h2>
+          <p class="text-base text-background/75 mb-8 max-w-xl mx-auto">
+            Need a new site, a rescue job on an old one, or a web app that
+            actually does what your spreadsheet can't? Tell us the outcome — we'll
+            map the honest fastest path to it.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-3 justify-center">
+            <a
+              href="contact.html"
+              class="magnetic inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-primary bg-background hover:bg-surface transition-colors"
+            >
+              <i class="fa-solid fa-rocket fa-bounce" aria-hidden="true"></i>
+              Book a scoping call
+            </a>
+            <a
+              href="services.html"
+              class="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-background border-2 border-background/30 hover:border-background hover:bg-background/10 transition-colors"
+            >
+              <i class="fa-solid fa-layer-group fa-beat" aria-hidden="true"></i>
+              Explore services
+            </a>
+          </div>
+          <p class="mt-6 text-[10px] text-background/60">
+            <i class="fa-solid fa-circle-check mr-1 fa-fade" aria-hidden="true"></i>
+            Free scoping call. Fixed quote. You own the code.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <!-- ================= GSAP ANIMATIONS ================= -->
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+
+      const reduceMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
+
+      /* ---------- Hero entrance ---------- */
+      if (!reduceMotion) {
+        const heroTl = gsap.timeline({
+          defaults: { ease: "power3.out" },
+          delay: 0.15,
+        });
+        gsap.set(
+          [
+            ".hero-eyebrow",
+            ".hero-title",
+            ".hero-subtitle",
+            ".hero-cta",
+            ".hero-trust",
+            ".hero-scroll",
+          ],
+          { opacity: 0, y: 24 },
+        );
+
+        heroTl
+          .to(".hero-eyebrow", { opacity: 1, y: 0, duration: 0.5 })
+          .to(".hero-title", { opacity: 1, y: 0, duration: 0.8 }, "-=0.3")
+          .to(".hero-subtitle", { opacity: 1, y: 0, duration: 0.6 }, "-=0.4")
+          .to(".hero-cta", { opacity: 1, y: 0, duration: 0.5 }, "-=0.3")
+          .to(".hero-trust", { opacity: 1, y: 0, duration: 0.4 }, "-=0.2")
+          .to(".hero-scroll", { opacity: 1, y: 0, duration: 0.4 }, "-=0.1");
+      }
+
+      /* ---------- Pipeline rows sequential reveal ---------- */
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".pipeline-row",
+          { opacity: 0, x: -12 },
+          {
+            opacity: 1,
+            x: 0,
+            duration: 0.4,
+            stagger: 0.12,
+            delay: 0.7,
+            ease: "power2.out",
+          },
+        );
+      }
+
+      /* ---------- Architecture layers ---------- */
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".arch-layer",
+          { opacity: 0, y: 20, scale: 0.98 },
+          {
+            opacity: 1,
+            y: 0,
+            scale: 1,
+            duration: 0.5,
+            stagger: 0.1,
+            ease: "power2.out",
+            scrollTrigger: {
+              trigger: "#what-is",
+              start: "top 72%",
+              once: true,
+            },
+          },
+        );
+      }
+
+      /* ---------- Masked word reveal ---------- */
+      function splitMaskedReveal(element) {
+        const heading = element.querySelector("h1, h2, h3");
+        if (!heading) return;
+
+        heading.setAttribute("aria-label", heading.textContent.trim());
+        const walker = document.createTreeWalker(heading, NodeFilter.SHOW_TEXT);
+        const textNodes = [];
+        while (walker.nextNode()) textNodes.push(walker.currentNode);
+
+        textNodes.forEach((textNode) => {
+          const fragment = document.createDocumentFragment();
+          textNode.textContent.split(/(\s+)/).forEach((part) => {
+            if (!part.trim()) {
+              fragment.appendChild(document.createTextNode(part));
+              return;
+            }
+            const mask = document.createElement("span");
+            mask.className = "inline-block overflow-hidden align-bottom";
+            mask.setAttribute("aria-hidden", "true");
+            const word = document.createElement("span");
+            word.className = "inline-block";
+            word.setAttribute("data-word", "");
+            word.textContent = part;
+            mask.appendChild(word);
+            fragment.appendChild(mask);
+          });
+          textNode.parentNode.replaceChild(fragment, textNode);
+        });
+      }
+
+      document.querySelectorAll("[data-masked-reveal]").forEach((el) => {
+        if (reduceMotion) return;
+        splitMaskedReveal(el);
+        const words = el.querySelectorAll("[data-word]");
+        if (!words.length) return;
+        gsap.fromTo(
+          words,
+          { yPercent: 110 },
+          {
+            yPercent: 0,
+            duration: 0.7,
+            ease: "power3.out",
+            stagger: 0.03,
+            scrollTrigger: { trigger: el, start: "top 82%", once: true },
+          },
+        );
+      });
+
+      /* ---------- Bento tiles ---------- */
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".bento-tile",
+          { opacity: 0, y: 30 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.6,
+            stagger: 0.08,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: "#services",
+              start: "top 78%",
+              once: true,
+            },
+          },
+        );
+      }
+
+      /* ---------- Use cases / search intent / problems ---------- */
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".use-case",
+          { opacity: 0, y: 20 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.5,
+            stagger: 0.06,
+            ease: "power2.out",
+            scrollTrigger: {
+              trigger: "#search-intent",
+              start: "top 80%",
+              once: true,
+            },
+          },
+        );
+      }
+
+      /* ---------- Process: line draw + step stagger ---------- */
+      const processLine = document.getElementById("process-line");
+      if (processLine && !reduceMotion) {
+        gsap.to(processLine, {
+          width: "100%",
+          ease: "none",
+          scrollTrigger: {
+            trigger: "#process",
+            start: "top 70%",
+            end: "bottom 60%",
+            scrub: 1,
+          },
+        });
+      }
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".process-step",
+          { opacity: 0, y: 40 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.7,
+            stagger: 0.15,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: "#process",
+              start: "top 75%",
+              once: true,
+            },
+          },
+        );
+      }
+
+      /* ---------- Tech marquee ---------- */
+      const marqueeTrack = document.querySelector(".marquee-track");
+      if (marqueeTrack && !reduceMotion) {
+        const tween = gsap.to(marqueeTrack, {
+          xPercent: -50,
+          duration: 45,
+          ease: "none",
+          repeat: -1,
+        });
+        const wrapper = marqueeTrack.parentElement;
+        wrapper.addEventListener("mouseenter", () => tween.pause());
+        wrapper.addEventListener("mouseleave", () => tween.resume());
+      }
+
+      /* ---------- Stats count-up ---------- */
+      document.querySelectorAll(".stat-number").forEach((el) => {
+        const target = parseFloat(el.dataset.target);
+        const decimals = parseInt(el.dataset.decimal || 0, 10);
+        const suffix = el.dataset.suffix || "";
+        const counter = { val: 0 };
+
+        if (reduceMotion) {
+          el.textContent =
+            (decimals > 0 ? target.toFixed(decimals) : Math.round(target)) +
+            suffix;
+          return;
+        }
+
+        gsap.to(counter, {
+          val: target,
+          duration: 1.8,
+          ease: "power2.out",
+          scrollTrigger: { trigger: "#stats", start: "top 85%", once: true },
+          onUpdate: () => {
+            const display =
+              decimals > 0
+                ? counter.val.toFixed(decimals)
+                : Math.round(counter.val);
+            el.textContent = display + suffix;
+          },
+        });
+      });
+
+      /* ---------- Magnetic buttons ---------- */
+      if (!reduceMotion) {
+        document.querySelectorAll(".magnetic").forEach((btn) => {
+          btn.addEventListener("mousemove", (e) => {
+            const rect = btn.getBoundingClientRect();
+            const x = e.clientX - rect.left - rect.width / 2;
+            const y = e.clientY - rect.top - rect.height / 2;
+            gsap.to(btn, {
+              x: x * 0.15,
+              y: y * 0.15,
+              duration: 0.3,
+              ease: "power2.out",
+            });
+          });
+          btn.addEventListener("mouseleave", () => {
+            gsap.to(btn, {
+              x: 0,
+              y: 0,
+              duration: 0.4,
+              ease: "elastic.out(1, 0.4)",
+            });
+          });
+        });
+      }
+
+      /* ---------- FAQ: one open at a time ---------- */
+      const faqItems = document.querySelectorAll("#faq-list details");
+      faqItems.forEach((item) => {
+        item.addEventListener("toggle", () => {
+          if (!item.open) return;
+          faqItems.forEach((other) => {
+            if (other !== item) other.open = false;
+          });
+        });
+      });
+
+      /* ---------- Reduced motion safety ---------- */
+      if (reduceMotion) {
+        gsap.globalTimeline.clear();
+        gsap.set(
+          [
+            ".hero-eyebrow",
+            ".hero-title",
+            ".hero-subtitle",
+            ".hero-cta",
+            ".hero-trust",
+            ".hero-scroll",
+            ".pipeline-row",
+            ".arch-layer",
+            ".bento-tile",
+            ".use-case",
+            ".process-step",
+            "[data-masked-reveal]",
+            "[data-word]",
+          ],
+          { opacity: 1, y: 0, x: 0, scale: 1 },
+        );
+      }
+    </script>
+    <script src="./js/navbar.js"></script>
+    <script src="./js/footer.js"></script>
+  </body>
+</html>
