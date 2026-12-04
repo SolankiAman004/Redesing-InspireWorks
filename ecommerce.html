@@ -1,0 +1,1951 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>D2C E-Commerce Development — Inspire Works</title>
+    <meta
+      name="description"
+      content="Inspire Works builds high-converting D2C storefronts and headless commerce — fast checkouts, payment integrations, subscriptions, and retention systems that grow revenue, not just traffic."
+    />
+
+    <link rel="stylesheet" href="css/main.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  </head>
+
+  <body class="bg-background text-ink font-body antialiased overflow-x-hidden">
+    <div id="navbar-container" data-active-page="services"></div>
+
+    <main>
+      <!-- ================= 1. HERO ================= -->
+      <section
+        id="hero"
+        class="relative flex items-center overflow-hidden pt-28 pb-16 lg:min-h-screen"
+      >
+        <!-- Ambient glows -->
+        <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+          <div
+            class="absolute -top-32 right-[-6rem] h-[26rem] w-[26rem] rounded-full bg-primary/10 blur-3xl"
+          ></div>
+          <div
+            class="absolute bottom-0 left-[-8rem] h-72 w-72 rounded-full bg-primary/5 blur-3xl"
+          ></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
+          <div
+            class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center"
+          >
+            <!-- ============ LEFT COLUMN — Copy ============ -->
+            <div class="lg:pr-12 xl:pr-16 lg:border-r lg:border-border">
+              <span
+                class="hero-eyebrow inline-flex items-center gap-2 text-xs font-medium tracking-[0.2em] uppercase text-primary mb-6 border-l-2 border-primary pl-4"
+              >
+                <i class="fa-solid fa-bag-shopping fa-beat-fade" aria-hidden="true"></i>
+                D2C E-Commerce
+              </span>
+
+              <h1
+                class="hero-title font-display text-5xl md:text-6xl lg:text-7xl font-bold text-ink leading-[1.05] mb-6"
+              >
+                Stores built to<br />
+                <span class="text-primary">convert.</span>
+              </h1>
+
+              <p
+                class="hero-subtitle text-base md:text-lg text-muted-ink max-w-lg leading-relaxed mb-8"
+              >
+                We build high-converting D2C storefronts — from product page to
+                checkout to repeat purchase. Fast loading, clean payments, and
+                retention built in. Not just a pretty homepage.
+              </p>
+
+              <div class="hero-cta flex flex-col sm:flex-row gap-3 mb-8">
+                <a
+                  href="contact.html"
+                  class="magnetic inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-background bg-primary hover:bg-primary-500 transition-colors duration-300"
+                >
+                  <i class="fa-solid fa-rocket fa-bounce" aria-hidden="true"></i>
+                  Scope your store
+                </a>
+                <a
+                  href="#services"
+                  class="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-ink border border-border hover:border-primary hover:text-primary transition-colors duration-300"
+                >
+                  <i class="fa-solid fa-compass fa-beat" aria-hidden="true"></i>
+                  See what we build
+                </a>
+              </div>
+
+              <div
+                class="hero-trust flex flex-wrap gap-x-6 gap-y-2 text-xs text-muted-ink"
+              >
+                <span class="flex items-center gap-1.5">
+                  <i
+                    class="fa-solid fa-location-dot text-primary fa-beat"
+                    aria-hidden="true"
+                  ></i>
+                  Ahmedabad, India
+                </span>
+                <span class="flex items-center gap-1.5">
+                  <i
+                    class="fa-solid fa-shield-halved text-primary fa-fade"
+                    aria-hidden="true"
+                  ></i>
+                  PCI-DSS aligned checkouts
+                </span>
+              </div>
+            </div>
+
+            <!-- ============ RIGHT COLUMN — Checkout Mockup ============ -->
+            <div class="lg:pl-12 xl:pl-16">
+              <div class="hero-panel relative mx-auto w-full max-w-md">
+                <div
+                  class="absolute -inset-4 rounded-sm bg-primary/5 blur-2xl"
+                  aria-hidden="true"
+                ></div>
+
+                <!-- Floating metric cards -->
+                <div
+                  class="hero-float-card hidden sm:flex absolute -top-3 -right-2 z-20 items-center gap-2 rounded-sm border border-border bg-surface px-3 py-2 shadow-warm-lg"
+                >
+                  <span
+                    class="flex h-7 w-7 items-center justify-center rounded-sm bg-success-50 text-success"
+                  >
+                    <i class="fa-solid fa-arrow-trend-up text-[10px]" aria-hidden="true"></i>
+                  </span>
+                  <div>
+                    <p class="text-[10px] font-semibold text-ink leading-none mb-0.5">
+                      +38% conversion
+                    </p>
+                    <p class="text-[9px] text-muted-ink leading-none">after rebuild</p>
+                  </div>
+                </div>
+
+                <div
+                  class="hero-float-card hidden sm:flex absolute -bottom-3 -left-2 z-20 items-center gap-2 rounded-sm border border-border bg-surface px-3 py-2 shadow-warm-lg"
+                >
+                  <span
+                    class="flex h-7 w-7 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-cart-shopping text-[10px] fa-fade" aria-hidden="true"></i>
+                  </span>
+                  <div>
+                    <p class="text-[10px] font-semibold text-ink leading-none mb-0.5">
+                      22% cart recovery
+                    </p>
+                    <p class="text-[9px] text-muted-ink leading-none">automated flows</p>
+                  </div>
+                </div>
+
+                <div
+                  class="relative rounded-md border border-border bg-surface shadow-warm-lg overflow-hidden"
+                >
+                  <!-- Chrome bar -->
+                  <div
+                    class="flex items-center gap-2 px-4 py-3 border-b border-border bg-surface-raised"
+                  >
+                    <span class="h-2.5 w-2.5 rounded-full bg-error/70" aria-hidden="true"></span>
+                    <span class="h-2.5 w-2.5 rounded-full bg-warning/70" aria-hidden="true"></span>
+                    <span class="h-2.5 w-2.5 rounded-full bg-success/70" aria-hidden="true"></span>
+                    <span class="ml-3 text-[10px] text-muted-ink truncate">checkout · inspire-store.com</span>
+                    <span
+                      class="ml-auto text-[9px] uppercase tracking-wider text-success flex items-center gap-1.5 shrink-0"
+                    >
+                      <i class="fa-solid fa-lock text-[8px]" aria-hidden="true"></i>
+                      Secure
+                    </span>
+                  </div>
+
+                  <!-- Step indicator -->
+                  <div class="flex items-center gap-1 px-4 py-3 border-b border-border">
+                    <div class="flex items-center gap-1.5">
+                      <span
+                        class="flex h-5 w-5 items-center justify-center rounded-full bg-success text-background text-[8px]"
+                      >
+                        <i class="fa-solid fa-check" aria-hidden="true"></i>
+                      </span>
+                      <span class="text-[10px] font-medium text-ink">Cart</span>
+                    </div>
+                    <span class="flex-1 h-px bg-success/40 mx-1" aria-hidden="true"></span>
+                    <div class="flex items-center gap-1.5">
+                      <span
+                        class="flex h-5 w-5 items-center justify-center rounded-full bg-success text-background text-[8px]"
+                      >
+                        <i class="fa-solid fa-check" aria-hidden="true"></i>
+                      </span>
+                      <span class="text-[10px] font-medium text-ink">Shipping</span>
+                    </div>
+                    <span class="flex-1 h-px bg-border mx-1" aria-hidden="true"></span>
+                    <div class="flex items-center gap-1.5">
+                      <span
+                        class="flex h-5 w-5 px-2 py-2 items-center justify-center rounded-full text-ink text-[10px] font-semibold"
+                        >3</span
+                      >
+                      <span class="text-[10px] font-semibold text-primary">Payment</span>
+                    </div>
+                  </div>
+
+                  <!-- Order items -->
+                  <div class="divide-y divide-border">
+                    <div class="order-row flex items-center gap-3 px-4 py-3">
+                      <span
+                        class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                      >
+                        <i class="fa-solid fa-shirt text-sm" aria-hidden="true"></i>
+                      </span>
+                      <div class="flex-1 min-w-0">
+                        <p class="text-xs font-semibold text-ink truncate">Everyday Tee · Navy</p>
+                        <p class="text-[10px] text-muted-ink">Qty 1 · Size M</p>
+                      </div>
+                      <span class="text-xs font-semibold text-ink shrink-0">₹1,499</span>
+                    </div>
+
+                    <div class="order-row flex items-center gap-3 px-4 py-3">
+                      <span
+                        class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                      >
+                        <i class="fa-solid fa-mug-hot text-sm" aria-hidden="true"></i>
+                      </span>
+                      <div class="flex-1 min-w-0">
+                        <p class="text-xs font-semibold text-ink truncate">Ceramic Mug · Sand</p>
+                        <p class="text-[10px] text-muted-ink">Qty 2 · 350ml</p>
+                      </div>
+                      <span class="text-xs font-semibold text-ink shrink-0">₹998</span>
+                    </div>
+
+                    <div class="order-row flex items-center gap-3 px-4 py-3">
+                      <span
+                        class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                      >
+                        <i class="fa-solid fa-gift text-sm" aria-hidden="true"></i>
+                      </span>
+                      <div class="flex-1 min-w-0">
+                        <p class="text-xs font-semibold text-ink truncate">Sticker Pack</p>
+                        <p class="text-[10px] text-muted-ink">Qty 1 · Free gift</p>
+                      </div>
+                      <span class="text-xs font-semibold text-success shrink-0">Free</span>
+                    </div>
+                  </div>
+
+                  <!-- Totals -->
+                  <div class="px-4 py-3 border-t border-border space-y-1.5">
+                    <div class="flex items-center justify-between text-[10px]">
+                      <span class="text-muted-ink">Subtotal</span>
+                      <span class="text-ink font-medium">₹2,497</span>
+                    </div>
+                    <div class="flex items-center justify-between text-[10px]">
+                      <span class="text-muted-ink">Shipping</span>
+                      <span class="text-success font-medium">Free</span>
+                    </div>
+                    <div class="flex items-center justify-between text-[10px]">
+                      <span class="text-muted-ink">GST (18%)</span>
+                      <span class="text-ink font-medium">₹449</span>
+                    </div>
+                    <div
+                      class="flex items-center justify-between pt-2 mt-1 border-t border-border"
+                    >
+                      <span class="text-xs font-semibold text-ink">Total</span>
+                      <span class="text-sm font-bold text-ink">₹2,946</span>
+                    </div>
+                  </div>
+
+                  <!-- Pay button -->
+                  <div class="px-4 pb-4 pt-1">
+                    <div
+                      class="w-full flex items-center justify-center gap-2 rounded-sm bg-primary py-2.5 text-[11px] font-semibold text-background"
+                    >
+                      <i class="fa-solid fa-lock text-[9px]" aria-hidden="true"></i>
+                      Pay ₹2,946
+                    </div>
+                    <div class="mt-6 flex items-center justify-center gap-6 opacity-70">
+                      <i class="fa-brands fa-cc-visa text-muted-ink text-sm" aria-hidden="true"></i>
+                      <i class="fa-brands fa-cc-mastercard text-muted-ink text-sm" aria-hidden="true"></i>
+                      <i class="fa-brands fa-cc-amex text-muted-ink text-sm" aria-hidden="true"></i>
+                      <span class="text-[8px] text-muted-ink border border-border rounded-sm px-1 py-0.5">UPI</span>
+                      <span class="text-[8px] text-muted-ink border border-border rounded-sm px-1 py-0.5">COD</span>
+                    </div>
+                  </div>
+
+                  <!-- Footer metrics -->
+                  <div
+                    class="flex items-center justify-between gap-2 px-4 py-2.5 border-t border-border bg-surface-raised"
+                  >
+                    <span class="text-[9px] text-muted-ink flex items-center gap-1.5">
+                      <i class="fa-solid fa-bolt text-primary fa-fade" aria-hidden="true"></i>
+                      0.8s checkout
+                    </span>
+                    <span class="text-[9px] text-muted-ink flex items-center gap-1.5">
+                      <i class="fa-solid fa-mobile-screen text-primary" aria-hidden="true"></i>
+                      Mobile-first
+                    </span>
+                    <span class="text-[9px] text-success flex items-center gap-1.5">
+                      <i class="fa-solid fa-circle-check fa-fade" aria-hidden="true"></i>
+                      Healthy
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="hero-scroll absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
+        >
+          <span class="text-[10px] uppercase tracking-[0.2em] text-muted-ink">Scroll</span>
+          <i class="fa-solid fa-arrow-down text-muted-ink fa-bounce" aria-hidden="true"></i>
+        </div>
+      </section>
+
+      <!-- ================= 2. STATS STRIP ================= -->
+      <section
+        id="stats"
+        class="my-8 lg:my-12 py-16 lg:py-20 border-y border-border bg-surface"
+      >
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-store text-primary text-xl mb-3 fa-beat-fade"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="60"
+                data-suffix="+"
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                D2C stores launched
+              </div>
+            </div>
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-arrow-trend-up text-primary text-xl mb-3 fa-fade"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="38"
+                data-suffix="%"
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                avg. conversion lift
+              </div>
+            </div>
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-indian-rupee-sign text-primary text-xl mb-3 fa-bounce"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="120"
+                data-suffix="Cr+"
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                GMV processed
+              </div>
+            </div>
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-gauge-high text-primary text-xl mb-3 fa-beat"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="99.9"
+                data-decimal="1"
+                data-suffix="%"
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                checkout uptime
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 3. WHAT IS D2C E-COMMERCE DEVELOPMENT ================= -->
+      <section
+        id="what-is"
+        class="py-20 lg:py-28 bg-surface border-y border-border"
+      >
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="grid lg:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-16 items-center">
+            <!-- Left copy -->
+            <div data-masked-reveal>
+              <span
+                class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+              >
+                <i
+                  class="fa-solid fa-circle-question mr-2 fa-beat-fade"
+                  aria-hidden="true"
+                ></i>
+                The short answer
+              </span>
+              <h2
+                class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight mb-4"
+              >
+                What is D2C<br />
+                <span class="text-primary">e-commerce development?</span>
+              </h2>
+              <p class="text-sm text-muted-ink leading-relaxed mb-8">
+                D2C (direct-to-consumer) e-commerce development is building
+                your own online store — one that owns the customer relationship
+                and the data, instead of renting shelf space on a marketplace.
+                It covers the storefront, cart, checkout, payments, fulfilment,
+                and the retention systems that bring buyers back.
+              </p>
+
+              <div class="space-y-4">
+                <div class="flex gap-3">
+                  <span
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-bullseye fa-beat-fade text-xs" aria-hidden="true"></i>
+                  </span>
+                  <div>
+                    <p class="text-sm font-semibold text-ink mb-1">
+                      Conversion is the product
+                    </p>
+                    <p class="text-xs text-muted-ink leading-relaxed">
+                      Every page exists to move a shopper one step closer to
+                      checkout. We design the funnel, not just the homepage.
+                    </p>
+                  </div>
+                </div>
+                <div class="flex gap-3">
+                  <span
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-database fa-beat text-xs" aria-hidden="true"></i>
+                  </span>
+                  <div>
+                    <p class="text-sm font-semibold text-ink mb-1">
+                      You own the customer data
+                    </p>
+                    <p class="text-xs text-muted-ink leading-relaxed">
+                      Emails, order history, and behaviour are yours — so you
+                      can re-market, re-target, and grow LTV instead of paying
+                      for every sale twice.
+                    </p>
+                  </div>
+                </div>
+                <div class="flex gap-3">
+                  <span
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-gauge-high fa-fade text-xs" aria-hidden="true"></i>
+                  </span>
+                  <div>
+                    <p class="text-sm font-semibold text-ink mb-1">
+                      Speed is revenue
+                    </p>
+                    <p class="text-xs text-muted-ink leading-relaxed">
+                      A 1-second delay can cost roughly 7% of conversions. We
+                      build lean, cache-friendly stores that load in under 2s
+                      on mobile data.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: layer stack -->
+            <div class="trace-console relative">
+              <div class="space-y-3">
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-primary/40 bg-primary/[0.06] p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary text-background"
+                  >
+                    <i class="fa-solid fa-images text-sm" aria-hidden="true"></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">Catalog &amp; merchandising</p>
+                      <span class="text-[10px] text-primary font-semibold">01</span>
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      Products, variants, collections, search, filters
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-border bg-background p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-cart-shopping text-sm" aria-hidden="true"></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">Cart &amp; checkout</p>
+                      <span class="text-[10px] text-muted-ink font-semibold">02</span>
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      One-page checkout, guest flow, upsells
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-border bg-background p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-credit-card text-sm" aria-hidden="true"></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">Payments &amp; tax</p>
+                      <span class="text-[10px] text-muted-ink font-semibold">03</span>
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      UPI, cards, COD, wallets, GST invoicing
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-border bg-background p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-truck-fast text-sm" aria-hidden="true"></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">Fulfilment &amp; inventory</p>
+                      <span class="text-[10px] text-muted-ink font-semibold">04</span>
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      Shipping partners, stock sync, returns, order status
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-border bg-background p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-heart-pulse text-sm" aria-hidden="true"></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">Retention &amp; lifecycle</p>
+                      <span class="text-[10px] text-muted-ink font-semibold">05</span>
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      Email flows, subscriptions, loyalty, win-back
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 4. WHAT PEOPLE SEARCH ================= -->
+      <section id="search-intent" class="py-20 lg:py-28 bg-background">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-magnifying-glass mr-2 fa-beat" aria-hidden="true"></i>
+              Straight answers
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight">
+              What people actually search<br />
+              <span class="text-primary">before hiring an e-commerce team.</span>
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink leading-relaxed">
+              These are the real queries behind e-commerce briefs. Here are our
+              honest answers — no sales fluff.
+            </p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div
+              class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-magnifying-glass text-primary text-xs" aria-hidden="true"></i>
+                <span class="text-[10px] uppercase tracking-wider text-muted-ink"
+                  >“ecommerce website development company”</span
+                >
+              </div>
+              <h3 class="text-lg font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                What do you actually build?
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Storefronts, checkout, payments, subscriptions, and the
+                retention flows behind them — either on Shopify, WooCommerce,
+                or a headless stack.
+              </p>
+            </div>
+
+            <div
+              class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-magnifying-glass text-primary text-xs" aria-hidden="true"></i>
+                <span class="text-[10px] uppercase tracking-wider text-muted-ink"
+                  >“how to reduce cart abandonment”</span
+                >
+              </div>
+              <h3 class="text-lg font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                How do you cut cart abandonment?
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Fewer form fields, visible shipping costs early, guest checkout,
+                trust badges, and automated recovery emails and WhatsApp flows.
+              </p>
+            </div>
+
+            <div
+              class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-magnifying-glass text-primary text-xs" aria-hidden="true"></i>
+                <span class="text-[10px] uppercase tracking-wider text-muted-ink"
+                  >“Shopify vs custom ecommerce”</span
+                >
+              </div>
+              <h3 class="text-lg font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                Shopify or custom code?
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Shopify is great to start and scale. Headless is worth it when
+                you need speed, custom UX, or complex catalog logic. We build
+                both.
+              </p>
+            </div>
+
+            <div
+              class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-magnifying-glass text-primary text-xs" aria-hidden="true"></i>
+                <span class="text-[10px] uppercase tracking-wider text-muted-ink"
+                  >“how much does an ecommerce website cost”</span
+                >
+              </div>
+              <h3 class="text-lg font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                How much will my store cost?
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                A polished Shopify storefront typically starts around
+                ₹1,50,000–₹4,00,000; headless or marketplace builds are
+                custom-quoted after a scoping call.
+              </p>
+            </div>
+
+            <div
+              class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-magnifying-glass text-primary text-xs" aria-hidden="true"></i>
+                <span class="text-[10px] uppercase tracking-wider text-muted-ink"
+                  >“ecommerce site speed optimization”</span
+                >
+              </div>
+              <h3 class="text-lg font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                Why is my store so slow?
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Usually unoptimised images, too many apps, and bloated themes.
+                We audit, strip, and rebuild the critical path so mobile
+                loads in under 2s.
+              </p>
+            </div>
+
+            <div
+              class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-magnifying-glass text-primary text-xs" aria-hidden="true"></i>
+                <span class="text-[10px] uppercase tracking-wider text-muted-ink"
+                  >“migrate store without losing SEO”</span
+                >
+              </div>
+              <h3 class="text-lg font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                Can you migrate without losing rankings?
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Yes — with 301 redirects, preserved URL structures, schema,
+                sitemaps, and a pre-launch crawl. We've migrated stores
+                without traffic dips.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 5. SERVICES BENTO ================= -->
+      <section
+        id="services"
+        class="py-20 lg:py-28 bg-surface border-y border-border"
+      >
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-cubes-stacked mr-2 fa-beat" aria-hidden="true"></i>
+              What we build
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight">
+              Everything you need to sell online
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink leading-relaxed">
+              From the product page to the post-purchase flow — one team owns
+              the full commerce stack so nothing falls between vendors.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-5">
+            <div class="bento-tile md:col-span-2 rounded-sm border border-border bg-surface p-6 md:p-8">
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-store fa-beat-fade" aria-hidden="true"></i>
+                </span>
+                <i
+                  class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs"
+                  aria-hidden="true"
+                ></i>
+              </div>
+              <h3 class="font-display text-xl font-bold text-ink mb-2">
+                Storefront design &amp; build
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Product pages, collections, search, filters, and mobile-first
+                layouts built around your funnel — not just a homepage. Fast,
+                accessible, and optimised for a real conversion path.
+              </p>
+            </div>
+
+            <div class="bento-tile rounded-sm border border-border bg-surface p-6 md:p-8">
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-cart-shopping fa-fade" aria-hidden="true"></i>
+                </span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink mb-2">
+                Checkout &amp; CRO
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                One-page checkouts, guest flow, upsells, and A/B-tested layouts
+                that reduce drop-off.
+              </p>
+            </div>
+
+            <div class="bento-tile rounded-sm border border-border bg-surface p-6 md:p-8">
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-credit-card fa-shake" aria-hidden="true"></i>
+                </span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink mb-2">
+                Payments &amp; tax
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Razorpay, Stripe, Cashfree, UPI, COD, and GST-compliant
+                invoicing — wired correctly.
+              </p>
+            </div>
+
+            <div class="bento-tile md:col-span-2 rounded-sm border border-border bg-surface p-6 md:p-8">
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-arrows-rotate fa-beat" aria-hidden="true"></i>
+                </span>
+              </div>
+              <h3 class="font-display text-xl font-bold text-ink mb-2">
+                Migrations &amp; replatforming
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Moving from WooCommerce to Shopify, or Shopify to headless —
+                with catalog, orders, customers, and SEO preserved. 301 maps,
+                schema, and sitemaps included as standard.
+              </p>
+            </div>
+
+            <div class="bento-tile rounded-sm border border-border bg-surface p-6 md:p-8">
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-repeat fa-fade" aria-hidden="true"></i>
+                </span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink mb-2">
+                Subscriptions &amp; retention
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Subscribe &amp; save, loyalty, win-back flows, and email/WhatsApp
+                automation.
+              </p>
+            </div>
+
+            <div class="bento-tile md:col-span-2 rounded-sm border border-border bg-surface-raised p-6 md:p-8">
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/20 text-primary"
+                >
+                  <i class="fa-solid fa-chart-line fa-beat-fade" aria-hidden="true"></i>
+                </span>
+              </div>
+              <h3 class="font-display text-xl font-bold text-ink mb-2">
+                Analytics, CRO &amp; growth
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                GA4, server-side events, Meta CAPI, funnel dashboards, and a
+                monthly CRO sprint — because a store launch is the start of the
+                work, not the end.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 6. PLATFORMS WE BUILD ON ================= -->
+      <section id="platforms" class="py-20 lg:py-28 bg-background">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-layer-group mr-2 fa-beat" aria-hidden="true"></i>
+              Platforms
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight">
+              We build on what fits —<br />
+              <span class="text-primary">not what's easiest for us.</span>
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink leading-relaxed">
+              Each platform has a real trade-off. Here's an honest read on
+              where each one earns its place.
+            </p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors">
+              <div class="flex items-center gap-3 mb-4">
+                <span
+                  class="flex h-10 w-10 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-brands fa-shopify text-base" aria-hidden="true"></i>
+                </span>
+                <h3 class="text-sm font-semibold text-ink">Shopify / Plus</h3>
+              </div>
+              <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                Fastest path to launch. Great app ecosystem, reliable hosting,
+                and strong payment support.
+              </p>
+              <p class="text-[10px] text-primary font-medium">
+                Best for: 0 → ₹10Cr D2C brands
+              </p>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors">
+              <div class="flex items-center gap-3 mb-4">
+                <span
+                  class="flex h-10 w-10 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-brands fa-wordpress text-base" aria-hidden="true"></i>
+                </span>
+                <h3 class="text-sm font-semibold text-ink">WooCommerce</h3>
+              </div>
+              <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                Full control on WordPress. Flexible catalog and pricing logic,
+                though you own the hosting and maintenance.
+              </p>
+              <p class="text-[10px] text-primary font-medium">
+                Best for: content + commerce hybrids
+              </p>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors">
+              <div class="flex items-center gap-3 mb-4">
+                <span
+                  class="flex h-10 w-10 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-brands fa-react text-base" aria-hidden="true"></i>
+                </span>
+                <h3 class="text-sm font-semibold text-ink">Headless</h3>
+              </div>
+              <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                Next.js front-end + Shopify or custom back-end. Fastest
+                possible storefront with total UX control.
+              </p>
+              <p class="text-[10px] text-primary font-medium">
+                Best for: scaling brands &amp; custom UX
+              </p>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors">
+              <div class="flex items-center gap-3 mb-4">
+                <span
+                  class="flex h-10 w-10 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-cubes text-base" aria-hidden="true"></i>
+                </span>
+                <h3 class="text-sm font-semibold text-ink">Custom build</h3>
+              </div>
+              <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                Full-stack custom commerce for marketplaces, B2B wholesale, or
+                complex pricing, inventory, and approval workflows.
+              </p>
+              <p class="text-[10px] text-primary font-medium">
+                Best for: B2B, marketplaces, unique models
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 7. TECH MARQUEE ================= -->
+      <div
+        class="border-y border-border bg-surface py-6 overflow-hidden"
+        aria-label="Technologies we work with"
+      >
+        <div class="marquee-track flex w-max">
+          <div class="marquee-copy flex items-center gap-10 pr-10 p-2">
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-shopify text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Shopify</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-wordpress text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">WooCommerce</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-react text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Next.js</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-code text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">TypeScript</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-node-js text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Node.js</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-credit-card text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Razorpay</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-stripe text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Stripe</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-database text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">PostgreSQL</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-aws text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">AWS</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-chart-line text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">GA4</span>
+            </div>
+          </div>
+          <div class="marquee-copy flex items-center gap-10 pr-10" aria-hidden="true">
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-shopify text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Shopify</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-wordpress text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">WooCommerce</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-react text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Next.js</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-code text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">TypeScript</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-node-js text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Node.js</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-credit-card text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Razorpay</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-stripe text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Stripe</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-database text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">PostgreSQL</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-aws text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">AWS</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-chart-line text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">GA4</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= 8. PROBLEMS WE SOLVE ================= -->
+      <section id="problems" class="py-20 lg:py-28 bg-background">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-wrench mr-2 fa-beat" aria-hidden="true"></i>
+              Problems we fix
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight">
+              Where most stores<br />
+              <span class="text-primary">quietly lose money.</span>
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink leading-relaxed">
+              If your store has any of these, there's usually a fix — and it's
+              rarely a redesign.
+            </p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <div class="flex items-start gap-4">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-cart-arrow-down fa-beat-fade" aria-hidden="true"></i>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                    “People add to cart, then leave.”
+                  </h3>
+                  <p class="text-xs text-muted-ink leading-relaxed">
+                    We cut friction in the checkout: fewer fields, guest
+                    checkout, early shipping visibility, and automated
+                    recovery emails.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <div class="flex items-start gap-4">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-gauge-high fa-fade" aria-hidden="true"></i>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                    “The store is slow on mobile.”
+                  </h3>
+                  <p class="text-xs text-muted-ink leading-relaxed">
+                    We audit images, themes, and app scripts — then rebuild
+                    the critical path so LCP lands under 2s on 4G.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <div class="flex items-start gap-4">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-credit-card fa-shake" aria-hidden="true"></i>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                    “Payments fail for some customers.”
+                  </h3>
+                  <p class="text-xs text-muted-ink leading-relaxed">
+                    Usually an integration issue — wrong gateway config, missing
+                    webhooks, or no fallback. We add UPI, cards, wallets, and COD
+                    with proper retries.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <div class="flex items-start gap-4">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-boxes-stacked fa-beat" aria-hidden="true"></i>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                    “Inventory is out of sync.”
+                  </h3>
+                  <p class="text-xs text-muted-ink leading-relaxed">
+                    We sync stock across your store, warehouse, and marketplace
+                    listings — so you stop selling what you can't ship.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <div class="flex items-start gap-4">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-user-slash fa-fade" aria-hidden="true"></i>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                    “No repeat purchases.”
+                  </h3>
+                  <p class="text-xs text-muted-ink leading-relaxed">
+                    We add post-purchase email flows, WhatsApp journeys,
+                    subscription options, and loyalty — so you make more per
+                    customer.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <div class="flex items-start gap-4">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-puzzle-piece fa-spin" aria-hidden="true"></i>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                    “Our ERP doesn't talk to the store.”
+                  </h3>
+                  <p class="text-xs text-muted-ink leading-relaxed">
+                    We wire up ERP, CRM, warehouse, and accounting systems with
+                    clean APIs and sync jobs — so orders land where they should.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 9. USE CASES ================= -->
+      <section id="use-cases" class="py-20 lg:py-28 bg-surface border-y border-border">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-bullseye mr-2 fa-beat" aria-hidden="true"></i>
+              Where we help most
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight">
+              What teams build with us
+            </h2>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="use-case flex items-start gap-4 rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+              >
+                <i class="fa-solid fa-shirt fa-beat-fade" aria-hidden="true"></i>
+              </span>
+              <div class="min-w-0">
+                <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                  D2C brands
+                </h3>
+                <p class="text-xs text-muted-ink leading-relaxed">
+                  Apparel, beauty, food, and lifestyle stores that want their
+                  own channel.
+                </p>
+              </div>
+            </div>
+
+            <div class="use-case flex items-start gap-4 rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+              >
+                <i class="fa-solid fa-repeat fa-fade" aria-hidden="true"></i>
+              </span>
+              <div class="min-w-0">
+                <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                  Subscription boxes
+                </h3>
+                <p class="text-xs text-muted-ink leading-relaxed">
+                  Recurring billing, skip/pause, and retention flows built in
+                  from day one.
+                </p>
+              </div>
+            </div>
+
+            <div class="use-case flex items-start gap-4 rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+              >
+                <i class="fa-solid fa-building fa-beat" aria-hidden="true"></i>
+              </span>
+              <div class="min-w-0">
+                <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                  B2B wholesale
+                </h3>
+                <p class="text-xs text-muted-ink leading-relaxed">
+                  Tiered pricing, MOQs, approvals, and quote-to-order flows.
+                </p>
+              </div>
+            </div>
+
+            <div class="use-case flex items-start gap-4 rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+              >
+                <i class="fa-solid fa-arrows-rotate fa-spin" aria-hidden="true"></i>
+              </span>
+              <div class="min-w-0">
+                <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                  Migrations
+                </h3>
+                <p class="text-xs text-muted-ink leading-relaxed">
+                  Move off a slow, broken, or expensive platform without losing
+                  rankings or orders.
+                </p>
+              </div>
+            </div>
+
+            <div class="use-case flex items-start gap-4 rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+              >
+                <i class="fa-solid fa-globe fa-beat-fade" aria-hidden="true"></i>
+              </span>
+              <div class="min-w-0">
+                <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                  Cross-border &amp; multi-currency
+                </h3>
+                <p class="text-xs text-muted-ink leading-relaxed">
+                  Multi-currency pricing, international shipping, and localized
+                  checkout.
+                </p>
+              </div>
+            </div>
+
+            <div class="use-case flex items-start gap-4 rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+              >
+                <i class="fa-solid fa-chart-line fa-fade" aria-hidden="true"></i>
+              </span>
+              <div class="min-w-0">
+                <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                  Growth-stage CRO
+                </h3>
+                <p class="text-xs text-muted-ink leading-relaxed">
+                  A/B-tested improvements to product pages, checkout, and
+                  retention flows.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 10. PROCESS ================= -->
+      <section id="process" class="py-20 lg:py-28 bg-background">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-route mr-2 fa-beat-fade" aria-hidden="true"></i>
+              How we work
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink">
+              From brief to first sale
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink">
+              A four-phase engagement designed to launch fast — and keep
+              improving after.
+            </p>
+          </div>
+
+          <div class="relative">
+            <div
+              class="hidden md:block absolute top-8 left-[12%] right-[12%] h-0.5 bg-border"
+              aria-hidden="true"
+            >
+              <div id="process-line" class="h-full w-0 bg-primary"></div>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-10 md:gap-6">
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i class="fa-solid fa-magnifying-glass-chart text-primary text-lg fa-beat-fade" aria-hidden="true"></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">01 · Audit</h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  We map the funnel, audit the current store (if any), and pin
+                  the single metric that matters for this build.
+                </p>
+              </div>
+
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i class="fa-solid fa-pen-ruler text-primary text-lg fa-fade" aria-hidden="true"></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">02 · Design</h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  Product page, cart, and checkout are designed first — because
+                  that's where revenue lives — then everything else follows.
+                </p>
+              </div>
+
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i class="fa-solid fa-hammer text-primary text-lg fa-beat" aria-hidden="true"></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">03 · Build</h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  Weekly staging builds with real products and live payments in
+                  test mode. QA covers mobile, load, and edge cases.
+                </p>
+              </div>
+
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i class="fa-solid fa-rocket text-primary text-lg fa-shake" aria-hidden="true"></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">04 · Launch &amp; grow</h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  We deploy, set up analytics, and run a 30-day CRO sprint to
+                  catch issues real shoppers find on day one.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 11. FAQ ================= -->
+      <section id="faq" class="py-20 lg:py-28 bg-surface border-y border-border">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-comments mr-2 fa-beat" aria-hidden="true"></i>
+              Questions, answered
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight">
+              Frequently asked
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink leading-relaxed">
+              Still unsure about something? Ask us directly — we answer honestly,
+              even when the answer is “you don't need this yet.”
+            </p>
+          </div>
+
+          <div class="space-y-3" id="faq-list">
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >How much does an e-commerce site cost?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                A polished Shopify storefront typically starts around
+                ₹1,50,000–₹4,00,000 depending on catalog size and customisation.
+                Headless builds, marketplaces, and B2B storefronts are quoted
+                separately after a scoping call. We always give a fixed quote
+                before work begins.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >Should I use Shopify or a custom/headless build?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                Shopify is usually the right call for most D2C brands up to a
+                certain scale — fast to launch, reliable, and a huge app
+                ecosystem. Headless (Next.js + Shopify or a custom back-end) is
+                worth it when you need custom UX, sub-2s storefronts, or complex
+                catalog logic. We'll recommend the honest choice, not the
+                expensive one.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >Can you migrate my store without losing SEO or orders?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                Yes. Migration includes a full URL map, 301 redirects, preserved
+                product and collection schema, sitemaps, and a pre-launch crawl
+                to catch gaps. We've migrated stores with zero traffic loss —
+                and we'll tell you upfront if the risk isn't worth it.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >How do you improve conversion rate?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                We audit the funnel, then fix the highest-leverage issues first
+                — usually product page clarity, checkout friction, page speed,
+                trust signals, and mobile UX. We instrument analytics first so
+                every change is measured, not guessed.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >Which payment gateways do you integrate?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                Razorpay, Stripe, Cashfree, PayU, and Paytm are standard. We
+                also integrate UPI, wallets, net banking, COD, EMI, and
+                international cards. Tax handling includes GST-compliant
+                invoicing and support for cross-border currency.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >How long does a store launch take?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                A focused Shopify storefront usually launches in 4–6 weeks from
+                kickoff. Headless builds and migrations typically run 8–12
+                weeks. You'll see a clickable staging build within the first
+                two weeks.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >Do you handle subscriptions and repeat purchases?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                Yes. We implement subscribe-and-save, skip/pause, loyalty
+                programmes, win-back flows, and email/WhatsApp lifecycle
+                automation — either as part of the build or as a follow-up
+                growth sprint.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >Do you integrate with ERP, inventory, and shipping tools?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                Yes. We regularly integrate with Tally, Zoho, Unicommerce,
+                Shiprocket, Delhivery, and custom warehouse or accounting
+                systems. If it has an API, we can connect it — and if not, we
+                automate the sync another way.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 12. TESTIMONIAL ================= -->
+      <section id="proof" class="py-16 lg:py-20 bg-background">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center" data-masked-reveal>
+          <i
+            class="fa-solid fa-quote-left text-2xl text-primary/40 mb-6 fa-beat-fade"
+            aria-hidden="true"
+          ></i>
+          <blockquote
+            class="font-display text-xl md:text-2xl font-semibold text-ink leading-snug mb-6"
+          >
+            &ldquo;We were bleeding money on ads because the store couldn't keep
+            up. The rebuild took our mobile checkout from nine steps to three,
+            and our conversion rate nearly doubled in the first quarter.&rdquo;
+          </blockquote>
+          <div class="flex items-center justify-center gap-3">
+            <div
+              class="h-10 w-10 rounded-full bg-primary text-background flex items-center justify-center text-xs font-semibold"
+            >
+              RV
+            </div>
+            <div class="text-left">
+              <p class="text-sm font-semibold text-ink">Rohit Verma</p>
+              <p class="text-xs text-muted-ink">Co-founder, D2C Apparel Brand</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 13. CTA ================= -->
+      <section class="py-20 lg:py-28 bg-primary relative overflow-hidden">
+        <div
+          class="absolute top-0 right-0 w-72 h-72 bg-background/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="absolute bottom-0 left-0 w-56 h-56 bg-background/10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/4"
+          aria-hidden="true"
+        ></div>
+
+        <div class="max-w-3xl mx-auto px-6 text-center relative z-10" data-masked-reveal>
+          <i
+            class="fa-solid fa-bag-shopping text-4xl text-background/60 mb-6 fa-bounce"
+            aria-hidden="true"
+          ></i>
+          <h2 class="font-display text-3xl md:text-4xl font-bold text-background mb-4">
+            Let's build a store that actually sells.
+          </h2>
+          <p class="text-base text-background/75 mb-8 max-w-xl mx-auto">
+            Launching a brand, rescuing a slow store, or replatforming before
+            peak season? Tell us the goal — we'll map the honest fastest path
+            to it.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-3 justify-center">
+            <a
+              href="contact.html"
+              class="magnetic inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-primary bg-background hover:bg-surface transition-colors"
+            >
+              <i class="fa-solid fa-rocket fa-bounce" aria-hidden="true"></i>
+              Book a scoping call
+            </a>
+            <a
+              href="services.html"
+              class="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-background border-2 border-background/30 hover:border-background hover:bg-background/10 transition-colors"
+            >
+              <i class="fa-solid fa-layer-group fa-beat" aria-hidden="true"></i>
+              Explore services
+            </a>
+          </div>
+          <p class="mt-6 text-[10px] text-background/60">
+            <i class="fa-solid fa-circle-check mr-1 fa-fade" aria-hidden="true"></i>
+            Free scoping call. Fixed quote. You own the store.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <!-- ================= GSAP ANIMATIONS ================= -->
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+
+      const reduceMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
+
+      /* ---------- Hero entrance ---------- */
+      if (!reduceMotion) {
+        const heroTl = gsap.timeline({
+          defaults: { ease: "power3.out" },
+          delay: 0.15,
+        });
+        gsap.set(
+          [
+            ".hero-eyebrow",
+            ".hero-title",
+            ".hero-subtitle",
+            ".hero-cta",
+            ".hero-trust",
+            ".hero-scroll",
+            ".hero-panel",
+          ],
+          { opacity: 0, y: 24 },
+        );
+        gsap.set(".hero-float-card", { opacity: 0, y: 12 });
+
+        heroTl
+          .to(".hero-eyebrow", { opacity: 1, y: 0, duration: 0.5 })
+          .to(".hero-title", { opacity: 1, y: 0, duration: 0.8 }, "-=0.3")
+          .to(".hero-subtitle", { opacity: 1, y: 0, duration: 0.6 }, "-=0.4")
+          .to(".hero-cta", { opacity: 1, y: 0, duration: 0.5 }, "-=0.3")
+          .to(".hero-trust", { opacity: 1, y: 0, duration: 0.4 }, "-=0.2")
+          .to(".hero-panel", { opacity: 1, y: 0, duration: 0.6 }, "-=0.3")
+          .to(".hero-float-card", { opacity: 1, y: 0, duration: 0.5, stagger: 0.12 }, "-=0.4")
+          .to(".hero-scroll", { opacity: 1, y: 0, duration: 0.4 }, "-=0.2");
+
+        gsap.fromTo(
+          ".order-row",
+          { opacity: 0, x: -12 },
+          {
+            opacity: 1,
+            x: 0,
+            duration: 0.4,
+            stagger: 0.12,
+            delay: 0.7,
+            ease: "power2.out",
+          },
+        );
+      }
+
+      /* ---------- Architecture layers ---------- */
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".arch-layer",
+          { opacity: 0, y: 20, scale: 0.98 },
+          {
+            opacity: 1,
+            y: 0,
+            scale: 1,
+            duration: 0.5,
+            stagger: 0.1,
+            ease: "power2.out",
+            scrollTrigger: {
+              trigger: "#what-is",
+              start: "top 72%",
+              once: true,
+            },
+          },
+        );
+      }
+
+      /* ---------- Masked word reveal ---------- */
+      function splitMaskedReveal(element) {
+        const heading = element.querySelector("h1, h2, h3");
+        if (!heading) return;
+
+        heading.setAttribute("aria-label", heading.textContent.trim());
+        const walker = document.createTreeWalker(heading, NodeFilter.SHOW_TEXT);
+        const textNodes = [];
+        while (walker.nextNode()) textNodes.push(walker.currentNode);
+
+        textNodes.forEach((textNode) => {
+          const fragment = document.createDocumentFragment();
+          textNode.textContent.split(/(\s+)/).forEach((part) => {
+            if (!part.trim()) {
+              fragment.appendChild(document.createTextNode(part));
+              return;
+            }
+            const mask = document.createElement("span");
+            mask.className = "inline-block overflow-hidden align-bottom";
+            mask.setAttribute("aria-hidden", "true");
+            const word = document.createElement("span");
+            word.className = "inline-block";
+            word.setAttribute("data-word", "");
+            word.textContent = part;
+            mask.appendChild(word);
+            fragment.appendChild(mask);
+          });
+          textNode.parentNode.replaceChild(fragment, textNode);
+        });
+      }
+
+      document.querySelectorAll("[data-masked-reveal]").forEach((el) => {
+        if (reduceMotion) return;
+        splitMaskedReveal(el);
+        const words = el.querySelectorAll("[data-word]");
+        if (!words.length) return;
+        gsap.fromTo(
+          words,
+          { yPercent: 110 },
+          {
+            yPercent: 0,
+            duration: 0.7,
+            ease: "power3.out",
+            stagger: 0.03,
+            scrollTrigger: { trigger: el, start: "top 82%", once: true },
+          },
+        );
+      });
+
+      /* ---------- Bento tiles ---------- */
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".bento-tile",
+          { opacity: 0, y: 30 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.6,
+            stagger: 0.08,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: "#services",
+              start: "top 78%",
+              once: true,
+            },
+          },
+        );
+      }
+
+      /* ---------- Use cases / search intent / problems / platforms ---------- */
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".use-case",
+          { opacity: 0, y: 20 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.5,
+            stagger: 0.05,
+            ease: "power2.out",
+            scrollTrigger: {
+              trigger: "#search-intent",
+              start: "top 80%",
+              once: true,
+            },
+          },
+        );
+      }
+
+      /* ---------- Process: line draw + step stagger ---------- */
+      const processLine = document.getElementById("process-line");
+      if (processLine && !reduceMotion) {
+        gsap.to(processLine, {
+          width: "100%",
+          ease: "none",
+          scrollTrigger: {
+            trigger: "#process",
+            start: "top 70%",
+            end: "bottom 60%",
+            scrub: 1,
+          },
+        });
+      }
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".process-step",
+          { opacity: 0, y: 40 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.7,
+            stagger: 0.15,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: "#process",
+              start: "top 75%",
+              once: true,
+            },
+          },
+        );
+      }
+
+      /* ---------- Tech marquee ---------- */
+      const marqueeTrack = document.querySelector(".marquee-track");
+      if (marqueeTrack && !reduceMotion) {
+        const tween = gsap.to(marqueeTrack, {
+          xPercent: -50,
+          duration: 45,
+          ease: "none",
+          repeat: -1,
+        });
+        const wrapper = marqueeTrack.parentElement;
+        wrapper.addEventListener("mouseenter", () => tween.pause());
+        wrapper.addEventListener("mouseleave", () => tween.resume());
+      }
+
+      /* ---------- Stats count-up ---------- */
+      document.querySelectorAll(".stat-number").forEach((el) => {
+        const target = parseFloat(el.dataset.target);
+        const decimals = parseInt(el.dataset.decimal || 0, 10);
+        const suffix = el.dataset.suffix || "";
+        const counter = { val: 0 };
+
+        if (reduceMotion) {
+          el.textContent =
+            (decimals > 0 ? target.toFixed(decimals) : Math.round(target)) +
+            suffix;
+          return;
+        }
+
+        gsap.to(counter, {
+          val: target,
+          duration: 1.8,
+          ease: "power2.out",
+          scrollTrigger: { trigger: "#stats", start: "top 85%", once: true },
+          onUpdate: () => {
+            const display =
+              decimals > 0
+                ? counter.val.toFixed(decimals)
+                : Math.round(counter.val);
+            el.textContent = display + suffix;
+          },
+        });
+      });
+
+      /* ---------- Magnetic buttons ---------- */
+      if (!reduceMotion) {
+        document.querySelectorAll(".magnetic").forEach((btn) => {
+          btn.addEventListener("mousemove", (e) => {
+            const rect = btn.getBoundingClientRect();
+            const x = e.clientX - rect.left - rect.width / 2;
+            const y = e.clientY - rect.top - rect.height / 2;
+            gsap.to(btn, {
+              x: x * 0.15,
+              y: y * 0.15,
+              duration: 0.3,
+              ease: "power2.out",
+            });
+          });
+          btn.addEventListener("mouseleave", () => {
+            gsap.to(btn, {
+              x: 0,
+              y: 0,
+              duration: 0.4,
+              ease: "elastic.out(1, 0.4)",
+            });
+          });
+        });
+      }
+
+      /* ---------- FAQ: one open at a time ---------- */
+      const faqItems = document.querySelectorAll("#faq-list details");
+      faqItems.forEach((item) => {
+        item.addEventListener("toggle", () => {
+          if (!item.open) return;
+          faqItems.forEach((other) => {
+            if (other !== item) other.open = false;
+          });
+        });
+      });
+
+      /* ---------- Reduced motion safety ---------- */
+      if (reduceMotion) {
+        gsap.globalTimeline.clear();
+        gsap.set(
+          [
+            ".hero-eyebrow",
+            ".hero-title",
+            ".hero-subtitle",
+            ".hero-cta",
+            ".hero-trust",
+            ".hero-scroll",
+            ".hero-panel",
+            ".hero-float-card",
+            ".order-row",
+            ".arch-layer",
+            ".bento-tile",
+            ".use-case",
+            ".process-step",
+            "[data-masked-reveal]",
+            "[data-word]",
+          ],
+          { opacity: 1, y: 0, x: 0, scale: 1 },
+        );
+      }
+    </script>
+    <script src="./js/navbar.js"></script>
+    <script src="./js/footer.js"></script>
+  </body>
+</html>

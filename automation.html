@@ -1,0 +1,1977 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Business Automation — Inspire Works</title>
+    <meta
+      name="description"
+      content="Inspire Works automates the repetitive work that eats your team's week — lead intake, invoices, support triage, reporting, onboarding. We map the manual steps, build the workflows, and monitor them 24/7."
+    />
+
+    <link rel="stylesheet" href="css/main.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  </head>
+
+  <body class="bg-background text-ink font-body antialiased overflow-x-hidden">
+    <div id="navbar-container" data-active-page="services"></div>
+
+    <main>
+      <!-- ================= 1. HERO ================= -->
+      <section
+        id="hero"
+        class="relative flex items-center overflow-hidden pt-28 pb-16 lg:min-h-screen"
+      >
+        <!-- Ambient glows -->
+        <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+          <div
+            class="absolute -top-32 right-[-6rem] h-[26rem] w-[26rem] rounded-full bg-primary/10 blur-3xl"
+          ></div>
+          <div
+            class="absolute bottom-0 left-[-8rem] h-72 w-72 rounded-full bg-primary/5 blur-3xl"
+          ></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
+          <div
+            class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center"
+          >
+            <!-- ============ LEFT COLUMN — Copy ============ -->
+            <div class="lg:pr-12 xl:pr-16 lg:border-r lg:border-border">
+              <span
+                class="hero-eyebrow inline-flex items-center gap-2 text-xs font-medium tracking-[0.2em] uppercase text-primary mb-6 border-l-2 border-primary pl-4"
+              >
+                <i class="fa-solid fa-gears fa-spin" aria-hidden="true"></i>
+                Business Automation
+              </span>
+
+              <h1
+                class="hero-title font-display text-5xl md:text-6xl lg:text-7xl font-bold text-ink leading-[1.05] mb-6"
+              >
+                Manual work doesn't scale.<br />
+                <span class="text-primary">Systems do.</span>
+              </h1>
+
+              <p
+                class="hero-subtitle text-base md:text-lg text-muted-ink max-w-lg leading-relaxed mb-8"
+              >
+                We automate the repetitive work that quietly eats your team's
+                week — lead intake, invoices, support triage, reporting,
+                onboarding. Your people stop copy-pasting and start doing work
+                that actually needs a human.
+              </p>
+
+              <div class="hero-cta flex flex-col sm:flex-row gap-3 mb-8">
+                <a
+                  href="contact.html"
+                  class="magnetic inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-background bg-primary hover:bg-primary-500 transition-colors duration-300"
+                >
+                  <i class="fa-solid fa-rocket fa-bounce" aria-hidden="true"></i>
+                  Map your first workflow
+                </a>
+                <a
+                  href="#services"
+                  class="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-ink border border-border hover:border-primary hover:text-primary transition-colors duration-300"
+                >
+                  <i class="fa-solid fa-compass fa-beat" aria-hidden="true"></i>
+                  See what we automate
+                </a>
+              </div>
+
+              <div
+                class="hero-trust flex flex-wrap gap-x-6 gap-y-2 text-xs text-muted-ink"
+              >
+                <span class="flex items-center gap-1.5">
+                  <i
+                    class="fa-solid fa-location-dot text-primary fa-beat"
+                    aria-hidden="true"
+                  ></i>
+                  Ahmedabad, India
+                </span>
+                <span class="flex items-center gap-1.5">
+                  <i
+                    class="fa-solid fa-shield-halved text-primary fa-fade"
+                    aria-hidden="true"
+                  ></i>
+                  Guardrails by default
+                </span>
+              </div>
+            </div>
+
+            <!-- ============ RIGHT COLUMN — Workflow Run Mockup ============ -->
+            <div class="lg:pl-12 xl:pl-16">
+              <div class="hero-panel relative mx-auto w-full max-w-md">
+                <div
+                  class="absolute -inset-4 rounded-sm bg-primary/5 blur-2xl"
+                  aria-hidden="true"
+                ></div>
+
+                <!-- Floating metric cards -->
+                <div
+                  class="hero-float-card hidden sm:flex absolute -top-3 -right-2 z-20 items-center gap-2 rounded-sm border border-border bg-surface px-3 py-2 shadow-warm-lg"
+                >
+                  <span
+                    class="flex h-7 w-7 items-center justify-center rounded-sm bg-success-50 text-success"
+                  >
+                    <i class="fa-solid fa-clock text-[10px]" aria-hidden="true"></i>
+                  </span>
+                  <div>
+                    <p class="text-[10px] font-semibold text-ink leading-none mb-0.5">
+                      47 hrs saved
+                    </p>
+                    <p class="text-[9px] text-muted-ink leading-none">this month</p>
+                  </div>
+                </div>
+
+                <div
+                  class="hero-float-card hidden sm:flex absolute -bottom-3 -left-2 z-20 items-center gap-2 rounded-sm border border-border bg-surface px-3 py-2 shadow-warm-lg"
+                >
+                  <span
+                    class="flex h-7 w-7 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-shield-halved text-[10px] fa-fade" aria-hidden="true"></i>
+                  </span>
+                  <div>
+                    <p class="text-[10px] font-semibold text-ink leading-none mb-0.5">
+                      94% fewer errors
+                    </p>
+                    <p class="text-[9px] text-muted-ink leading-none">vs manual process</p>
+                  </div>
+                </div>
+
+                <div
+                  class="relative rounded-md border border-border bg-surface shadow-warm-lg overflow-hidden"
+                >
+                  <!-- Chrome bar -->
+                  <div
+                    class="flex items-center gap-2 px-4 py-3 border-b border-border bg-surface-raised"
+                  >
+                    <span class="h-2.5 w-2.5 rounded-full bg-error/70" aria-hidden="true"></span>
+                    <span class="h-2.5 w-2.5 rounded-full bg-warning/70" aria-hidden="true"></span>
+                    <span class="h-2.5 w-2.5 rounded-full bg-success/70" aria-hidden="true"></span>
+                    <span class="ml-3 text-[10px] text-muted-ink truncate">workflow · lead-routing</span>
+                    <span
+                      class="ml-auto text-[9px] uppercase tracking-wider text-success flex items-center gap-1.5 shrink-0"
+                    >
+                      <i class="fa-solid fa-circle text-[6px] fa-beat" aria-hidden="true"></i>
+                      Running
+                    </span>
+                  </div>
+
+                  <!-- Step indicator -->
+                  <div class="flex items-center gap-1 px-4 py-3 border-b border-border">
+                    <div class="flex items-center gap-1.5">
+                      <span
+                        class="flex h-5 w-5 items-center justify-center rounded-full bg-success text-background text-[8px]"
+                      >
+                        <i class="fa-solid fa-check" aria-hidden="true"></i>
+                      </span>
+                      <span class="text-[10px] font-medium text-ink">Trigger</span>
+                    </div>
+                    <span class="flex-1 h-px bg-success/40 mx-1" aria-hidden="true"></span>
+                    <div class="flex items-center gap-1.5">
+                      <span
+                        class="flex h-5 w-5 items-center justify-center rounded-full bg-success text-background text-[8px]"
+                      >
+                        <i class="fa-solid fa-check" aria-hidden="true"></i>
+                      </span>
+                      <span class="text-[10px] font-medium text-ink">Enrich</span>
+                    </div>
+                    <span class="flex-1 h-px bg-border mx-1" aria-hidden="true"></span>
+                    <div class="flex items-center gap-1.5">
+                      <span
+                        class="flex h-5 w-5 px-2 py-2 items-center justify-center rounded-full text-ink text-[10px] font-semibold"
+                        >3</span
+                      >
+                      <span class="text-[10px] font-semibold text-primary">Route</span>
+                    </div>
+                  </div>
+
+                  <!-- Workflow step rows -->
+                  <div class="divide-y divide-border">
+                    <div class="order-row flex items-center gap-3 px-4 py-3">
+                      <span
+                        class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                      >
+                        <i class="fa-solid fa-bolt text-sm" aria-hidden="true"></i>
+                      </span>
+                      <div class="flex-1 min-w-0">
+                        <p class="text-xs font-semibold text-ink truncate">New lead from form</p>
+                        <p class="text-[10px] text-muted-ink">Webhook · 12:04:03</p>
+                      </div>
+                      <span class="text-xs font-semibold text-success shrink-0">Done</span>
+                    </div>
+
+                    <div class="order-row flex items-center gap-3 px-4 py-3">
+                      <span
+                        class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                      >
+                        <i class="fa-solid fa-magnifying-glass-chart text-sm" aria-hidden="true"></i>
+                      </span>
+                      <div class="flex-1 min-w-0">
+                        <p class="text-xs font-semibold text-ink truncate">Company data enriched</p>
+                        <p class="text-[10px] text-muted-ink">18 fields · verified</p>
+                      </div>
+                      <span class="text-xs font-semibold text-success shrink-0">Done</span>
+                    </div>
+
+                    <div class="order-row flex items-center gap-3 px-4 py-3">
+                      <span
+                        class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                      >
+                        <i class="fa-solid fa-bell text-sm" aria-hidden="true"></i>
+                      </span>
+                      <div class="flex-1 min-w-0">
+                        <p class="text-xs font-semibold text-ink truncate">Routed to sales</p>
+                        <p class="text-[10px] text-muted-ink">Slack #new-leads · 1.2s</p>
+                      </div>
+                      <span class="text-xs font-semibold text-primary shrink-0">Running</span>
+                    </div>
+                  </div>
+
+                  <!-- Run summary -->
+                  <div class="px-4 py-3 border-t border-border space-y-1.5">
+                    <div class="flex items-center justify-between text-[10px]">
+                      <span class="text-muted-ink">Runs today</span>
+                      <span class="text-ink font-medium">847</span>
+                    </div>
+                    <div class="flex items-center justify-between text-[10px]">
+                      <span class="text-muted-ink">Errors</span>
+                      <span class="text-success font-medium">0</span>
+                    </div>
+                    <div class="flex items-center justify-between text-[10px]">
+                      <span class="text-muted-ink">Avg run time</span>
+                      <span class="text-ink font-medium">1.2s</span>
+                    </div>
+                    <div
+                      class="flex items-center justify-between pt-2 mt-1 border-t border-border"
+                    >
+                      <span class="text-xs font-semibold text-ink">Total this month</span>
+                      <span class="text-sm font-bold text-ink">24,518</span>
+                    </div>
+                  </div>
+
+                  <!-- Action button -->
+                  <div class="px-4 pb-4 pt-1">
+                    <div
+                      class="w-full flex items-center justify-center gap-2 rounded-sm bg-primary py-2.5 text-[11px] font-semibold text-background"
+                    >
+                      <i class="fa-solid fa-arrow-up-right-from-square text-[9px]" aria-hidden="true"></i>
+                      View run log
+                    </div>
+                    <div class="mt-6 flex items-center justify-center gap-6 opacity-70">
+                      <i class="fa-brands fa-hubspot text-muted-ink text-sm" aria-hidden="true"></i>
+                      <i class="fa-brands fa-slack text-muted-ink text-sm" aria-hidden="true"></i>
+                      <i class="fa-brands fa-google text-muted-ink text-sm" aria-hidden="true"></i>
+                      <span class="text-[8px] text-muted-ink border border-border rounded-sm px-1 py-0.5">Make</span>
+                      <span class="text-[8px] text-muted-ink border border-border rounded-sm px-1 py-0.5">n8n</span>
+                    </div>
+                  </div>
+
+                  <!-- Footer metrics -->
+                  <div
+                    class="flex items-center justify-between gap-2 px-4 py-2.5 border-t border-border bg-surface-raised"
+                  >
+                    <span class="text-[9px] text-muted-ink flex items-center gap-1.5">
+                      <i class="fa-solid fa-bolt text-primary fa-fade" aria-hidden="true"></i>
+                      1.2s per run
+                    </span>
+                    <span class="text-[9px] text-muted-ink flex items-center gap-1.5">
+                      <i class="fa-solid fa-clock text-primary" aria-hidden="true"></i>
+                      24/7 uptime
+                    </span>
+                    <span class="text-[9px] text-success flex items-center gap-1.5">
+                      <i class="fa-solid fa-circle-check fa-fade" aria-hidden="true"></i>
+                      Healthy
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="hero-scroll absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
+        >
+          <span class="text-[10px] uppercase tracking-[0.2em] text-muted-ink">Scroll</span>
+          <i class="fa-solid fa-arrow-down text-muted-ink fa-bounce" aria-hidden="true"></i>
+        </div>
+      </section>
+
+      <!-- ================= 2. STATS STRIP ================= -->
+      <section
+        id="stats"
+        class="my-8 lg:my-12 py-16 lg:py-20 border-y border-border bg-surface"
+      >
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-clock text-primary text-xl mb-3 fa-beat-fade"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="2400"
+                data-suffix="+"
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                hours saved per month
+              </div>
+            </div>
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-diagram-project text-primary text-xl mb-3 fa-fade"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="180"
+                data-suffix="+"
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                workflows in production
+              </div>
+            </div>
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-shield-halved text-primary text-xl mb-3 fa-bounce"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="94"
+                data-suffix="%"
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                fewer manual errors
+              </div>
+            </div>
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-arrow-trend-up text-primary text-xl mb-3 fa-beat"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="8.3"
+                data-decimal="1"
+                data-suffix="x"
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                avg. first-year ROI
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 3. WHAT IS BUSINESS AUTOMATION ================= -->
+      <section
+        id="what-is"
+        class="py-20 lg:py-28 bg-surface border-y border-border"
+      >
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="grid lg:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-16 items-center">
+            <!-- Left copy -->
+            <div data-masked-reveal>
+              <span
+                class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+              >
+                <i
+                  class="fa-solid fa-circle-question mr-2 fa-beat-fade"
+                  aria-hidden="true"
+                ></i>
+                The short answer
+              </span>
+              <h2
+                class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight mb-4"
+              >
+                Automation doesn't replace people.<br />
+                <span class="text-primary">It replaces the busywork.</span>
+              </h2>
+              <p class="text-sm text-muted-ink leading-relaxed mb-8">
+                Business automation is the practice of teaching software to
+                handle the repetitive steps inside your operations — so your
+                team doesn't have to. It's not about headcount. It's about
+                taking the copy-paste, the "did you update the CRM?", the 3am
+                invoice entry, and giving it to a system that never forgets and
+                never gets tired.
+              </p>
+
+              <div class="space-y-4">
+                <div class="flex gap-3">
+                  <span
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-clock fa-beat-fade text-xs" aria-hidden="true"></i>
+                  </span>
+                  <div>
+                    <p class="text-sm font-semibold text-ink mb-1">
+                      Time back, not headcount cut
+                    </p>
+                    <p class="text-xs text-muted-ink leading-relaxed">
+                      Automation frees your team to do higher-value work —
+                      sales, strategy, support that needs a human. Not layoffs.
+                      The point is to make the people you have do more of what
+                      actually moves the business.
+                    </p>
+                  </div>
+                </div>
+                <div class="flex gap-3">
+                  <span
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-shield-halved fa-beat text-xs" aria-hidden="true"></i>
+                  </span>
+                  <div>
+                    <p class="text-sm font-semibold text-ink mb-1">
+                      Fewer errors, not more risk
+                    </p>
+                    <p class="text-xs text-muted-ink leading-relaxed">
+                      Systems don't fat-finger a price or forget to log a call.
+                      With guardrails, retries, and alerts, reliability goes
+                      up — and the errors that used to reach customers get
+                      caught before they ship.
+                    </p>
+                  </div>
+                </div>
+                <div class="flex gap-3">
+                  <span
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-chart-line fa-fade text-xs" aria-hidden="true"></i>
+                  </span>
+                  <div>
+                    <p class="text-sm font-semibold text-ink mb-1">
+                      Compounds over time
+                    </p>
+                    <p class="text-xs text-muted-ink leading-relaxed">
+                      Every workflow you add frees more hours — and the hours
+                      freed go into growing the business, not just surviving
+                      it. Six months in, the system does more than it did on
+                      day one. That's the compounding.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: layer stack -->
+            <div class="trace-console relative">
+              <div class="space-y-3">
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-primary/40 bg-primary/[0.06] p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary text-background"
+                  >
+                    <i class="fa-solid fa-bolt text-sm" aria-hidden="true"></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">Trigger</p>
+                      <span class="text-[10px] text-primary font-semibold">01</span>
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      Event, webhook, schedule, or manual kick-off
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-border bg-background p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-database text-sm" aria-hidden="true"></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">Data</p>
+                      <span class="text-[10px] text-muted-ink font-semibold">02</span>
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      APIs, databases, documents, email, files
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-border bg-background p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-brain text-sm" aria-hidden="true"></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">Logic</p>
+                      <span class="text-[10px] text-muted-ink font-semibold">03</span>
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      Rules, conditions, AI scoring, human approval
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-border bg-background p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-play text-sm" aria-hidden="true"></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">Action</p>
+                      <span class="text-[10px] text-muted-ink font-semibold">04</span>
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      Create, update, notify, send, execute
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="arch-layer flex items-center gap-4 rounded-sm border border-border bg-background p-4"
+                >
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                  >
+                    <i class="fa-solid fa-chart-simple text-sm" aria-hidden="true"></i>
+                  </span>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-baseline justify-between gap-2">
+                      <p class="text-sm font-semibold text-ink">Monitor</p>
+                      <span class="text-[10px] text-muted-ink font-semibold">05</span>
+                    </div>
+                    <p class="text-xs text-muted-ink mt-0.5 truncate">
+                      Logs, alerts, retries, dashboards
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 4. WHAT PEOPLE SEARCH ================= -->
+      <section id="search-intent" class="py-20 lg:py-28 bg-background">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-magnifying-glass mr-2 fa-beat" aria-hidden="true"></i>
+              Straight answers
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight">
+              What people actually search<br />
+              <span class="text-primary">before automating their business.</span>
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink leading-relaxed">
+              These are the real queries behind automation briefs. Here are our
+              honest answers — no sales fluff.
+            </p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div
+              class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-magnifying-glass text-primary text-xs" aria-hidden="true"></i>
+                <span class="text-[10px] uppercase tracking-wider text-muted-ink"
+                  >“business automation agency”</span
+                >
+              </div>
+              <h3 class="text-lg font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                What does a business automation team do?
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                We audit your manual workflows, design an automated version,
+                build the integrations, and monitor it in production — so it
+                keeps working long after we hand it over.
+              </p>
+            </div>
+
+            <div
+              class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-magnifying-glass text-primary text-xs" aria-hidden="true"></i>
+                <span class="text-[10px] uppercase tracking-wider text-muted-ink"
+                  >“what can I automate in my business”</span
+                >
+              </div>
+              <h3 class="text-lg font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                What can actually be automated?
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Anything repetitive, rule-based, or that involves moving data
+                between systems. If a person does it 5+ times a week by
+                copy-pasting, it's a candidate. Judgment and relationships
+                stay with your team.
+              </p>
+            </div>
+
+            <div
+              class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-magnifying-glass text-primary text-xs" aria-hidden="true"></i>
+                <span class="text-[10px] uppercase tracking-wider text-muted-ink"
+                  >“no code vs custom automation”</span
+                >
+              </div>
+              <h3 class="text-lg font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                No-code or custom code?
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Both, depending on the workflow. Zapier/Make/n8n for simple
+                glue; custom code for complex logic, high volume, or sensitive
+                data. We recommend the honest fit, not the easiest sell.
+              </p>
+            </div>
+
+            <div
+              class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-magnifying-glass text-primary text-xs" aria-hidden="true"></i>
+                <span class="text-[10px] uppercase tracking-wider text-muted-ink"
+                  >“how much does business automation cost”</span
+                >
+              </div>
+              <h3 class="text-lg font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                How much does it cost?
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Most single workflows land between ₹40,000–₹1,50,000 to build,
+                depending on integrations. We quote a fixed price after mapping
+                the workflow — not before we understand it.
+              </p>
+            </div>
+
+            <div
+              class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-magnifying-glass text-primary text-xs" aria-hidden="true"></i>
+                <span class="text-[10px] uppercase tracking-wider text-muted-ink"
+                  >“is business automation secure”</span
+                >
+              </div>
+              <h3 class="text-lg font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                Is it secure with our data?
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Yes — scoped API keys, encrypted secrets, role-based access,
+                and audit logs. Your data stays in your accounts, not ours.
+                Sensitive workflows can run entirely on your own infrastructure.
+              </p>
+            </div>
+
+            <div
+              class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group"
+            >
+              <div class="flex items-center gap-2 mb-3">
+                <i class="fa-solid fa-magnifying-glass text-primary text-xs" aria-hidden="true"></i>
+                <span class="text-[10px] uppercase tracking-wider text-muted-ink"
+                  >“what happens when automation breaks”</span
+                >
+              </div>
+              <h3 class="text-lg font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                What if a workflow fails?
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Every workflow we build has retries, error logs, and alerts to
+                whoever owns it. Simple failures retry automatically. Complex
+                failures pause and notify a human with the exact step that
+                broke.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 5. SERVICES BENTO ================= -->
+      <section
+        id="services"
+        class="py-20 lg:py-28 bg-surface border-y border-border"
+      >
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-cubes-stacked mr-2 fa-beat" aria-hidden="true"></i>
+              What we automate
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight">
+              The boring work,<br />
+              <span class="text-primary">handled by systems.</span>
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink leading-relaxed">
+              We don't automate "everything." We automate the specific steps
+              that eat hours without requiring judgment — and leave the
+              judgment to your team.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-5">
+            <div class="bento-tile md:col-span-2 rounded-sm border border-border bg-surface p-6 md:p-8">
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-users-gear fa-beat-fade" aria-hidden="true"></i>
+                </span>
+                <i
+                  class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs"
+                  aria-hidden="true"
+                ></i>
+              </div>
+              <h3 class="font-display text-xl font-bold text-ink mb-2">
+                Lead intake &amp; CRM sync
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Every new form submission, email, or WhatsApp message becomes
+                a clean record in your CRM — enriched with company data,
+                scored by AI, and routed to the right person. No more "did the
+                lead get added?" — and no more deals lost to slow follow-up.
+              </p>
+            </div>
+
+            <div class="bento-tile rounded-sm border border-border bg-surface p-6 md:p-8">
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-file-invoice-dollar fa-fade" aria-hidden="true"></i>
+                </span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink mb-2">
+                Invoice processing
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Email arrives → PDF parsed → data extracted → entry created →
+                approval routed → payment triggered.
+              </p>
+            </div>
+
+            <div class="bento-tile rounded-sm border border-border bg-surface p-6 md:p-8">
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-headset fa-shake" aria-hidden="true"></i>
+                </span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink mb-2">
+                Support triage
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Tickets categorized, tagged, routed, and drafted — with a human
+                in the loop for anything sensitive.
+              </p>
+            </div>
+
+            <div class="bento-tile md:col-span-2 rounded-sm border border-border bg-surface p-6 md:p-8">
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-warehouse fa-beat" aria-hidden="true"></i>
+                </span>
+              </div>
+              <h3 class="font-display text-xl font-bold text-ink mb-2">
+                Order &amp; inventory flows
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Orders sync from your store to your warehouse, inventory is
+                decremented in real time, shipping labels are generated, and
+                customers get tracking the moment the package leaves. All
+                without a human touching a spreadsheet.
+              </p>
+            </div>
+
+            <div class="bento-tile rounded-sm border border-border bg-surface p-6 md:p-8">
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-chart-pie fa-fade" aria-hidden="true"></i>
+                </span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink mb-2">
+                Reporting &amp; dashboards
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                Data pulled from every tool, refreshed daily, delivered to the
+                right people. No more Monday-morning spreadsheet gymnastics.
+              </p>
+            </div>
+
+            <div class="bento-tile md:col-span-2 rounded-sm border border-border bg-surface-raised p-6 md:p-8">
+              <div class="flex items-start justify-between mb-5">
+                <span
+                  class="flex h-11 w-11 items-center justify-center rounded-sm bg-primary/20 text-primary"
+                >
+                  <i class="fa-solid fa-user-plus fa-beat-fade" aria-hidden="true"></i>
+                </span>
+              </div>
+              <h3 class="font-display text-xl font-bold text-ink mb-2">
+                Employee onboarding
+              </h3>
+              <p class="text-sm text-muted-ink leading-relaxed">
+                New hire signs offer → accounts created → docs sent → training
+                assigned → manager notified — with checklists that actually get
+                completed. Because onboarding should feel like a welcome, not a
+                scavenger hunt.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 6. PLATFORMS ================= -->
+      <section id="platforms" class="py-20 lg:py-28 bg-background">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-layer-group mr-2 fa-beat" aria-hidden="true"></i>
+              Platforms
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight">
+              We build on what fits —<br />
+              <span class="text-primary">not what's easiest for us.</span>
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink leading-relaxed">
+              Every automation platform has a real trade-off. Here's an honest
+              read on where each one earns its place.
+            </p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors">
+              <div class="flex items-center gap-3 mb-4">
+                <span
+                  class="flex h-10 w-10 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-bolt text-base" aria-hidden="true"></i>
+                </span>
+                <h3 class="text-sm font-semibold text-ink">Zapier</h3>
+              </div>
+              <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                The most connector-rich platform. Great for simple glue and
+                trigger → action workflows between SaaS tools.
+              </p>
+              <p class="text-[10px] text-primary font-medium">
+                Best for: simple glue &amp; quick wins
+              </p>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors">
+              <div class="flex items-center gap-3 mb-4">
+                <span
+                  class="flex h-10 w-10 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-diagram-project text-base" aria-hidden="true"></i>
+                </span>
+                <h3 class="text-sm font-semibold text-ink">Make</h3>
+              </div>
+              <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                Visual, multi-step automation with real branching logic and
+                data transformation. Powerful without needing code.
+              </p>
+              <p class="text-[10px] text-primary font-medium">
+                Best for: multi-step flows &amp; branching
+              </p>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors">
+              <div class="flex items-center gap-3 mb-4">
+                <span
+                  class="flex h-10 w-10 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-cubes text-base" aria-hidden="true"></i>
+                </span>
+                <h3 class="text-sm font-semibold text-ink">n8n</h3>
+              </div>
+              <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                Self-hostable, code-friendly, and unlimited — ideal when data
+                sensitivity or volume rules out SaaS-only tools.
+              </p>
+              <p class="text-[10px] text-primary font-medium">
+                Best for: self-hosted &amp; custom code
+              </p>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors">
+              <div class="flex items-center gap-3 mb-4">
+                <span
+                  class="flex h-10 w-10 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-code text-base" aria-hidden="true"></i>
+                </span>
+                <h3 class="text-sm font-semibold text-ink">Custom code</h3>
+              </div>
+              <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                Full-stack automation for complex pricing, high volume, or
+                unique business logic that no visual tool handles cleanly.
+              </p>
+              <p class="text-[10px] text-primary font-medium">
+                Best for: complex logic &amp; volume
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 7. TECH MARQUEE ================= -->
+      <div
+        class="border-y border-border bg-surface py-6 overflow-hidden"
+        aria-label="Automation tools we work with"
+      >
+        <div class="marquee-track flex w-max">
+          <div class="marquee-copy flex items-center gap-10 pr-10 p-2">
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-bolt text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Zapier</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-diagram-project text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Make</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-cubes text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">n8n</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-hubspot text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">HubSpot</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-slack text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Slack</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-google text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Google Workspace</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-table-cells text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Airtable</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-microsoft text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Microsoft 365</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-credit-card text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Razorpay</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-whatsapp text-primary text-xl" aria-hidden="true"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">WhatsApp API</span>
+            </div>
+          </div>
+          <div class="marquee-copy flex items-center gap-10 pr-10" aria-hidden="true">
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-bolt text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Zapier</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-diagram-project text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Make</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-cubes text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">n8n</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-hubspot text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">HubSpot</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-slack text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Slack</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-google text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Google Workspace</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-table-cells text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Airtable</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-microsoft text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Microsoft 365</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-solid fa-credit-card text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">Razorpay</span>
+            </div>
+            <div class="flex items-center gap-4">
+              <i class="fa-brands fa-whatsapp text-primary text-xl"></i>
+              <span class="text-sm font-medium text-ink whitespace-nowrap">WhatsApp API</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= 8. PROBLEMS WE SOLVE ================= -->
+      <section id="problems" class="py-20 lg:py-28 bg-background">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-wrench mr-2 fa-beat" aria-hidden="true"></i>
+              Problems we fix
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight">
+              Where manual work<br />
+              <span class="text-primary">quietly drains the business.</span>
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink leading-relaxed">
+              If your team is doing any of these, there's a fix — and it's
+              rarely a new hire.
+            </p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <div class="flex items-start gap-4">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-clipboard-list fa-beat-fade" aria-hidden="true"></i>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                    "We copy-paste between five tools."
+                  </h3>
+                  <p class="text-xs text-muted-ink leading-relaxed">
+                    Every step between systems is a place for errors and delay.
+                    We wire direct integrations so the data flows — one source
+                    of truth, no reconciliation.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <div class="flex items-start gap-4">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-hourglass-half fa-fade" aria-hidden="true"></i>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                    "Leads sit in a spreadsheet for hours."
+                  </h3>
+                  <p class="text-xs text-muted-ink leading-relaxed">
+                    In sales, speed wins. We route leads to the right person in
+                    seconds — enriched, scored, and notified. No warm lead
+                    goes cold waiting for someone to notice it.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <div class="flex items-start gap-4">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-file-invoice fa-shake" aria-hidden="true"></i>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                    "Invoice entry eats a full day a week."
+                  </h3>
+                  <p class="text-xs text-muted-ink leading-relaxed">
+                    We parse PDFs and emails, extract the data, code it to the
+                    right account, and route approvals — with a human stepping
+                    in only for exceptions.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <div class="flex items-start gap-4">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-list-check fa-beat" aria-hidden="true"></i>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                    "Onboarding is a checklist nobody owns."
+                  </h3>
+                  <p class="text-xs text-muted-ink leading-relaxed">
+                    New hires wait days for accounts and docs while someone
+                    "gets to it." We automate the whole sequence — every step
+                    happens the moment the offer is signed.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <div class="flex items-start gap-4">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-chart-simple fa-fade" aria-hidden="true"></i>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                    "Reporting takes all Monday morning."
+                  </h3>
+                  <p class="text-xs text-muted-ink leading-relaxed">
+                    Someone spends hours pulling numbers into a spreadsheet
+                    that's stale by Tuesday. We build dashboards that refresh
+                    themselves and deliver the numbers where decisions happen.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="use-case rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <div class="flex items-start gap-4">
+                <span
+                  class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+                >
+                  <i class="fa-solid fa-triangle-exclamation fa-spin" aria-hidden="true"></i>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                    "Errors we only catch when a customer complains."
+                  </h3>
+                  <p class="text-xs text-muted-ink leading-relaxed">
+                    Manual processes fail silently. Automated ones validate at
+                    every step and alert you the moment something looks wrong —
+                    not after the invoice ships.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 9. USE CASES ================= -->
+      <section id="use-cases" class="py-20 lg:py-28 bg-surface border-y border-border">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-bullseye mr-2 fa-beat" aria-hidden="true"></i>
+              Where we help most
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight">
+              The briefs we say yes to
+            </h2>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="use-case flex items-start gap-4 rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+              >
+                <i class="fa-solid fa-handshake fa-beat-fade" aria-hidden="true"></i>
+              </span>
+              <div class="min-w-0">
+                <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                  Revenue ops automation
+                </h3>
+                <p class="text-xs text-muted-ink leading-relaxed">
+                  Lead routing, follow-up sequences, CRM hygiene, and quote
+                  generation — so sales spends its time selling.
+                </p>
+              </div>
+            </div>
+
+            <div class="use-case flex items-start gap-4 rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+              >
+                <i class="fa-solid fa-calculator fa-fade" aria-hidden="true"></i>
+              </span>
+              <div class="min-w-0">
+                <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                  Finance &amp; invoicing
+                </h3>
+                <p class="text-xs text-muted-ink leading-relaxed">
+                  AP/AR workflows, expense approvals, and reconciliation — with
+                  a clean audit trail for every rupee.
+                </p>
+              </div>
+            </div>
+
+            <div class="use-case flex items-start gap-4 rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+              >
+                <i class="fa-solid fa-headset fa-beat" aria-hidden="true"></i>
+              </span>
+              <div class="min-w-0">
+                <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                  Support triage
+                </h3>
+                <p class="text-xs text-muted-ink leading-relaxed">
+                  Auto-categorize, tag, route, and draft responses — so agents
+                  review and send instead of retyping.
+                </p>
+              </div>
+            </div>
+
+            <div class="use-case flex items-start gap-4 rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+              >
+                <i class="fa-solid fa-user-plus fa-spin" aria-hidden="true"></i>
+              </span>
+              <div class="min-w-0">
+                <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                  HR &amp; onboarding
+                </h3>
+                <p class="text-xs text-muted-ink leading-relaxed">
+                  Offer → accounts → docs → training → check-in, without a
+                  spreadsheet in sight.
+                </p>
+              </div>
+            </div>
+
+            <div class="use-case flex items-start gap-4 rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+              >
+                <i class="fa-solid fa-bullhorn fa-beat-fade" aria-hidden="true"></i>
+              </span>
+              <div class="min-w-0">
+                <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                  Marketing ops
+                </h3>
+                <p class="text-xs text-muted-ink leading-relaxed">
+                  Content repurposing, campaign sync, and lifecycle flows
+                  wired to real behavior — not guesswork.
+                </p>
+              </div>
+            </div>
+
+            <div class="use-case flex items-start gap-4 rounded-sm border border-border bg-surface p-5 hover:border-primary/40 transition-colors group">
+              <span
+                class="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-primary"
+              >
+                <i class="fa-solid fa-arrow-trend-up fa-fade" aria-hidden="true"></i>
+              </span>
+              <div class="min-w-0">
+                <h3 class="text-sm font-semibold text-ink mb-1 group-hover:text-primary transition-colors">
+                  Ops scaling post-funding
+                </h3>
+                <p class="text-xs text-muted-ink leading-relaxed">
+                  After a raise, the manual systems that got you here stop
+                  working. This is the rebuild.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 10. PROCESS ================= -->
+      <section id="process" class="py-20 lg:py-28 bg-background">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-route mr-2 fa-beat-fade" aria-hidden="true"></i>
+              How we work
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink">
+              From audit to running itself
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink">
+              A four-phase engagement designed to ship a working workflow fast
+              — then keep improving it.
+            </p>
+          </div>
+
+          <div class="relative">
+            <div
+              class="hidden md:block absolute top-8 left-[12%] right-[12%] h-0.5 bg-border"
+              aria-hidden="true"
+            >
+              <div id="process-line" class="h-full w-0 bg-primary"></div>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-10 md:gap-6">
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i class="fa-solid fa-magnifying-glass-chart text-primary text-lg fa-beat-fade" aria-hidden="true"></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">01 · Audit</h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  We shadow the current process, time each step, and map where
+                  the hours go. You get a clear list of what's worth
+                  automating — and what isn't.
+                </p>
+              </div>
+
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i class="fa-solid fa-map-location-dot text-primary text-lg fa-fade" aria-hidden="true"></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">02 · Design</h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  We map every trigger, data touch, decision, and action — so
+                  nothing is surprising when the workflow goes live.
+                </p>
+              </div>
+
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i class="fa-solid fa-hammer text-primary text-lg fa-beat" aria-hidden="true"></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">03 · Build</h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  We build the integrations, add guardrails, and run it in
+                  parallel with the manual process until you're ready to switch
+                  over.
+                </p>
+              </div>
+
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i class="fa-solid fa-chart-line text-primary text-lg fa-shake" aria-hidden="true"></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">04 · Monitor</h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  Logs, alerts, retries — we watch the system like a service.
+                  If a step fails, you know before your customers do.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 11. FAQ ================= -->
+      <section id="faq" class="py-20 lg:py-28 bg-surface border-y border-border">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-comments mr-2 fa-beat" aria-hidden="true"></i>
+              Questions, answered
+            </span>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight">
+              Frequently asked
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink leading-relaxed">
+              The questions ops leaders actually ask. If yours isn't here, ask
+              us directly — we answer honestly.
+            </p>
+          </div>
+
+          <div class="space-y-3" id="faq-list">
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >What can actually be automated?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                Anything repetitive, rule-based, or that involves moving data
+                between systems. Think: lead intake, invoice processing,
+                support triage, reporting, order fulfillment, onboarding. The
+                rule of thumb — if a person does it 5+ times a week by
+                copy-pasting, it's a candidate. If it requires judgment,
+                empathy, or relationships, it stays with your team.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >Do I need to replace my existing tools?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                Almost never. We build around what you already use — HubSpot,
+                Zoho, Salesforce, Slack, Notion, Google Workspace, Tally, your
+                custom internal APIs. If it has an API, we can connect it. If
+                it doesn't, we can still automate via email, file drops, or
+                screen flows where it makes sense.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >How long does it take to build a workflow?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                A single well-scoped workflow is usually 2–4 weeks from kickoff
+                to running. Multi-step workflows or those with custom
+                integrations take 4–8 weeks. We run the automated version in
+                parallel with the manual process for a week before switching
+                off, so you can see it working before you commit.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >What if a step needs a human decision?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                That's a "human-in-the-loop" workflow — we build it
+                deliberately. The system does the prep (data collection,
+                categorization, draft response) and then pauses for approval.
+                Common in invoicing, support replies, and high-value lead
+                routing. Automation handles the busywork; you handle the
+                judgment.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >How much does it cost?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                Most single workflows land between ₹40,000 and ₹1,50,000 to
+                build, depending on integrations and complexity. Ongoing
+                maintenance is optional and usually a small monthly fee. The
+                first call is free — we'll tell you honestly whether automation
+                makes financial sense for your specific process.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >Is it secure with our data?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                Yes. We use scoped API keys, encrypted secrets, role-based
+                access, and audit logs. Your data stays in your accounts — it
+                never flows through our infrastructure. For sensitive workflows
+                we can deploy entirely on your own cloud if needed.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >What happens when a workflow fails?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                Every workflow we build has retries, error logs, and alerts to
+                whoever owns it. Simple failures retry automatically. Complex
+                failures pause and notify a human with the exact step that
+                broke. Nothing quietly disappears — you always know what
+                happened and why.
+              </div>
+            </details>
+
+            <details class="group rounded-sm border border-border bg-surface">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden"
+              >
+                <span class="text-sm font-semibold text-ink"
+                  >Can you work with our existing team?</span
+                >
+                <i
+                  class="fa-solid fa-plus text-primary text-xs shrink-0 transition-transform duration-300 group-open:rotate-45"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="px-5 pb-5 -mt-1 text-sm text-muted-ink leading-relaxed">
+                Yes — many engagements are hybrid. We build the initial
+                workflows and hand over documentation, dashboards, and access.
+                Your team owns them going forward, or we stay on retainer for
+                maintenance and new workflows. Either model works.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 12. TESTIMONIAL ================= -->
+      <section id="proof" class="py-16 lg:py-20 bg-background">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center" data-masked-reveal>
+          <i
+            class="fa-solid fa-quote-left text-2xl text-primary/40 mb-6 fa-beat-fade"
+            aria-hidden="true"
+          ></i>
+          <blockquote
+            class="font-display text-xl md:text-2xl font-semibold text-ink leading-snug mb-6"
+          >
+            &ldquo;We were drowning in manual data entry — 3 people doing 6
+            hours of it every day. After the first workflow went live, that
+            dropped to 20 minutes of oversight. We didn't cut anyone's job; we
+            moved those hours into sales conversations.&rdquo;
+          </blockquote>
+          <div class="flex items-center justify-center gap-3">
+            <div
+              class="h-10 w-10 rounded-full bg-primary text-background flex items-center justify-center text-xs font-semibold"
+            >
+              AK
+            </div>
+            <div class="text-left">
+              <p class="text-sm font-semibold text-ink">Ankit Khanna</p>
+              <p class="text-xs text-muted-ink">Operations Lead, B2B Distribution</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 13. CTA ================= -->
+      <section class="py-20 lg:py-28 bg-primary relative overflow-hidden">
+        <div
+          class="absolute top-0 right-0 w-72 h-72 bg-background/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="absolute bottom-0 left-0 w-56 h-56 bg-background/10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/4"
+          aria-hidden="true"
+        ></div>
+
+        <div class="max-w-3xl mx-auto px-6 text-center relative z-10" data-masked-reveal>
+          <i
+            class="fa-solid fa-gears fa-spin text-4xl text-background/60 mb-6"
+            aria-hidden="true"
+          ></i>
+          <h2 class="font-display text-3xl md:text-4xl font-bold text-background mb-4">
+            Let's automate the work that eats your week.
+          </h2>
+          <p class="text-base text-background/75 mb-8 max-w-xl mx-auto">
+            Tell us the process that's eating your team's time. We'll map it,
+            show you what's automatable, and quote a fixed price before you
+            commit to anything.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-3 justify-center">
+            <a
+              href="contact.html"
+              class="magnetic inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-primary bg-background hover:bg-surface transition-colors"
+            >
+              <i class="fa-solid fa-rocket fa-bounce" aria-hidden="true"></i>
+              Book a scoping call
+            </a>
+            <a
+              href="services.html"
+              class="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-background border-2 border-background/30 hover:border-background hover:bg-background/10 transition-colors"
+            >
+              <i class="fa-solid fa-layer-group fa-beat" aria-hidden="true"></i>
+              Explore services
+            </a>
+          </div>
+          <p class="mt-6 text-[10px] text-background/60">
+            <i class="fa-solid fa-circle-check mr-1 fa-fade" aria-hidden="true"></i>
+            Free workflow audit. Fixed quote. No lock-in.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <!-- ================= GSAP ANIMATIONS ================= -->
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+
+      const reduceMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
+
+      /* ---------- Hero entrance ---------- */
+      if (!reduceMotion) {
+        const heroTl = gsap.timeline({
+          defaults: { ease: "power3.out" },
+          delay: 0.15,
+        });
+        gsap.set(
+          [
+            ".hero-eyebrow",
+            ".hero-title",
+            ".hero-subtitle",
+            ".hero-cta",
+            ".hero-trust",
+            ".hero-scroll",
+            ".hero-panel",
+          ],
+          { opacity: 0, y: 24 },
+        );
+        gsap.set(".hero-float-card", { opacity: 0, y: 12 });
+
+        heroTl
+          .to(".hero-eyebrow", { opacity: 1, y: 0, duration: 0.5 })
+          .to(".hero-title", { opacity: 1, y: 0, duration: 0.8 }, "-=0.3")
+          .to(".hero-subtitle", { opacity: 1, y: 0, duration: 0.6 }, "-=0.4")
+          .to(".hero-cta", { opacity: 1, y: 0, duration: 0.5 }, "-=0.3")
+          .to(".hero-trust", { opacity: 1, y: 0, duration: 0.4 }, "-=0.2")
+          .to(".hero-panel", { opacity: 1, y: 0, duration: 0.6 }, "-=0.3")
+          .to(".hero-float-card", { opacity: 1, y: 0, duration: 0.5, stagger: 0.12 }, "-=0.4")
+          .to(".hero-scroll", { opacity: 1, y: 0, duration: 0.4 }, "-=0.2");
+
+        gsap.fromTo(
+          ".order-row",
+          { opacity: 0, x: -12 },
+          {
+            opacity: 1,
+            x: 0,
+            duration: 0.4,
+            stagger: 0.12,
+            delay: 0.7,
+            ease: "power2.out",
+          },
+        );
+      }
+
+      /* ---------- Architecture layers ---------- */
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".arch-layer",
+          { opacity: 0, y: 20, scale: 0.98 },
+          {
+            opacity: 1,
+            y: 0,
+            scale: 1,
+            duration: 0.5,
+            stagger: 0.1,
+            ease: "power2.out",
+            scrollTrigger: {
+              trigger: "#what-is",
+              start: "top 72%",
+              once: true,
+            },
+          },
+        );
+      }
+
+      /* ---------- Masked word reveal ---------- */
+      function splitMaskedReveal(element) {
+        const heading = element.querySelector("h1, h2, h3");
+        if (!heading) return;
+
+        heading.setAttribute("aria-label", heading.textContent.trim());
+        const walker = document.createTreeWalker(heading, NodeFilter.SHOW_TEXT);
+        const textNodes = [];
+        while (walker.nextNode()) textNodes.push(walker.currentNode);
+
+        textNodes.forEach((textNode) => {
+          const fragment = document.createDocumentFragment();
+          textNode.textContent.split(/(\s+)/).forEach((part) => {
+            if (!part.trim()) {
+              fragment.appendChild(document.createTextNode(part));
+              return;
+            }
+            const mask = document.createElement("span");
+            mask.className = "inline-block overflow-hidden align-bottom";
+            mask.setAttribute("aria-hidden", "true");
+            const word = document.createElement("span");
+            word.className = "inline-block";
+            word.setAttribute("data-word", "");
+            word.textContent = part;
+            mask.appendChild(word);
+            fragment.appendChild(mask);
+          });
+          textNode.parentNode.replaceChild(fragment, textNode);
+        });
+      }
+
+      document.querySelectorAll("[data-masked-reveal]").forEach((el) => {
+        if (reduceMotion) return;
+        splitMaskedReveal(el);
+        const words = el.querySelectorAll("[data-word]");
+        if (!words.length) return;
+        gsap.fromTo(
+          words,
+          { yPercent: 110 },
+          {
+            yPercent: 0,
+            duration: 0.7,
+            ease: "power3.out",
+            stagger: 0.03,
+            scrollTrigger: { trigger: el, start: "top 82%", once: true },
+          },
+        );
+      });
+
+      /* ---------- Bento tiles ---------- */
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".bento-tile",
+          { opacity: 0, y: 30 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.6,
+            stagger: 0.08,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: "#services",
+              start: "top 78%",
+              once: true,
+            },
+          },
+        );
+      }
+
+      /* ---------- Use cases / search intent / problems / platforms ---------- */
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".use-case",
+          { opacity: 0, y: 20 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.5,
+            stagger: 0.05,
+            ease: "power2.out",
+            scrollTrigger: {
+              trigger: "#search-intent",
+              start: "top 80%",
+              once: true,
+            },
+          },
+        );
+      }
+
+      /* ---------- Process ---------- */
+      const processLine = document.getElementById("process-line");
+      if (processLine && !reduceMotion) {
+        gsap.to(processLine, {
+          width: "100%",
+          ease: "none",
+          scrollTrigger: {
+            trigger: "#process",
+            start: "top 70%",
+            end: "bottom 60%",
+            scrub: 1,
+          },
+        });
+      }
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".process-step",
+          { opacity: 0, y: 40 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.7,
+            stagger: 0.15,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: "#process",
+              start: "top 75%",
+              once: true,
+            },
+          },
+        );
+      }
+
+      /* ---------- Tech marquee ---------- */
+      const marqueeTrack = document.querySelector(".marquee-track");
+      if (marqueeTrack && !reduceMotion) {
+        const tween = gsap.to(marqueeTrack, {
+          xPercent: -50,
+          duration: 45,
+          ease: "none",
+          repeat: -1,
+        });
+        const wrapper = marqueeTrack.parentElement;
+        wrapper.addEventListener("mouseenter", () => tween.pause());
+        wrapper.addEventListener("mouseleave", () => tween.resume());
+      }
+
+      /* ---------- Stats count-up ---------- */
+      document.querySelectorAll(".stat-number").forEach((el) => {
+        const target = parseFloat(el.dataset.target);
+        const decimals = parseInt(el.dataset.decimal || 0, 10);
+        const suffix = el.dataset.suffix || "";
+        const counter = { val: 0 };
+
+        if (reduceMotion) {
+          el.textContent =
+            (decimals > 0 ? target.toFixed(decimals) : Math.round(target)) +
+            suffix;
+          return;
+        }
+
+        gsap.to(counter, {
+          val: target,
+          duration: 1.8,
+          ease: "power2.out",
+          scrollTrigger: { trigger: "#stats", start: "top 85%", once: true },
+          onUpdate: () => {
+            const display =
+              decimals > 0
+                ? counter.val.toFixed(decimals)
+                : Math.round(counter.val);
+            el.textContent = display + suffix;
+          },
+        });
+      });
+
+      /* ---------- Magnetic buttons ---------- */
+      if (!reduceMotion) {
+        document.querySelectorAll(".magnetic").forEach((btn) => {
+          btn.addEventListener("mousemove", (e) => {
+            const rect = btn.getBoundingClientRect();
+            const x = e.clientX - rect.left - rect.width / 2;
+            const y = e.clientY - rect.top - rect.height / 2;
+            gsap.to(btn, {
+              x: x * 0.15,
+              y: y * 0.15,
+              duration: 0.3,
+              ease: "power2.out",
+            });
+          });
+          btn.addEventListener("mouseleave", () => {
+            gsap.to(btn, {
+              x: 0,
+              y: 0,
+              duration: 0.4,
+              ease: "elastic.out(1, 0.4)",
+            });
+          });
+        });
+      }
+
+      /* ---------- FAQ: one open at a time ---------- */
+      const faqItems = document.querySelectorAll("#faq-list details");
+      faqItems.forEach((item) => {
+        item.addEventListener("toggle", () => {
+          if (!item.open) return;
+          faqItems.forEach((other) => {
+            if (other !== item) other.open = false;
+          });
+        });
+      });
+
+      /* ---------- Reduced motion safety ---------- */
+      if (reduceMotion) {
+        gsap.globalTimeline.clear();
+        gsap.set(
+          [
+            ".hero-eyebrow",
+            ".hero-title",
+            ".hero-subtitle",
+            ".hero-cta",
+            ".hero-trust",
+            ".hero-scroll",
+            ".hero-panel",
+            ".hero-float-card",
+            ".order-row",
+            ".arch-layer",
+            ".bento-tile",
+            ".use-case",
+            ".process-step",
+            "[data-masked-reveal]",
+            "[data-word]",
+          ],
+          { opacity: 1, y: 0, x: 0, scale: 1 },
+        );
+      }
+    </script>
+    <script src="./js/navbar.js"></script>
+    <script src="./js/footer.js"></script>
+  </body>
+</html>
