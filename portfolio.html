@@ -1,0 +1,1776 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio — Inspire Works</title>
+    <meta
+      name="description"
+      content="Explore Inspire Works' portfolio of high-converting websites and templates — restaurant, e-commerce, agency, and startup builds designed to convert."
+    />
+
+    <link rel="stylesheet" href="css/main.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  </head>
+
+  <body class="bg-background text-ink font-body antialiased overflow-x-hidden">
+    <div id="navbar-container" data-active-page="portfolio"></div>
+
+    <main>
+      <!-- ================= 1. HERO ================= -->
+      <section
+        id="hero"
+        class="relative flex items-center overflow-hidden pt-28 pb-16 lg:min-h-[90vh]"
+      >
+        <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+          <div
+            class="absolute -top-32 right-[-6rem] h-[26rem] w-[26rem] rounded-full bg-primary/10 blur-3xl"
+          ></div>
+          <div
+            class="absolute bottom-0 left-[-8rem] h-72 w-72 rounded-full bg-primary/5 blur-3xl"
+          ></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 w-full">
+          <div class="max-w-3xl">
+            <span
+              class="hero-eyebrow inline-flex items-center gap-2 text-xs font-medium tracking-[0.2em] uppercase text-primary mb-6 border-l-2 border-primary pl-4"
+            >
+              <i class="fa-solid fa-briefcase fa-beat-fade" aria-hidden="true"></i>
+              Portfolio
+            </span>
+
+            <h1
+              class="hero-title font-display text-5xl md:text-6xl lg:text-7xl font-bold text-ink leading-[1.05] mb-6"
+            >
+              Work that<br />
+              <span class="text-primary">converts.</span>
+            </h1>
+
+            <p
+              class="hero-subtitle text-base md:text-lg text-muted-ink max-w-xl leading-relaxed mb-8"
+            >
+              Templates, storefronts, and custom builds — each designed around
+              one job: moving a visitor one step closer to becoming a customer.
+              Browse the work, then tell us what you're building.
+            </p>
+
+            <div class="hero-cta flex flex-col sm:flex-row gap-3 mb-8">
+              <a
+                href="#work"
+                class="magnetic inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-background bg-primary hover:bg-primary-500 transition-colors duration-300"
+              >
+                <i class="fa-solid fa-arrow-down fa-bounce" aria-hidden="true"></i>
+                See the work
+              </a>
+              <a
+                href="contact.html"
+                class="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-ink border border-border hover:border-primary hover:text-primary transition-colors duration-300"
+              >
+                <i class="fa-solid fa-rocket fa-beat" aria-hidden="true"></i>
+                Start a project
+              </a>
+            </div>
+
+            <div
+              class="hero-trust flex flex-wrap gap-x-6 gap-y-2 text-xs text-muted-ink"
+            >
+              <span class="flex items-center gap-1.5">
+                <i
+                  class="fa-solid fa-location-dot text-primary fa-beat"
+                  aria-hidden="true"
+                ></i>
+                Ahmedabad, India
+              </span>
+              <span class="flex items-center gap-1.5">
+                <i
+                  class="fa-solid fa-mobile-screen text-primary fa-fade"
+                  aria-hidden="true"
+                ></i>
+                Mobile-first builds
+              </span>
+              <span class="flex items-center gap-1.5">
+                <i
+                  class="fa-solid fa-gauge-high text-primary fa-beat"
+                  aria-hidden="true"
+                ></i>
+                Performance-obsessed
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="hero-scroll absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
+        >
+          <span class="text-[10px] uppercase tracking-[0.2em] text-muted-ink"
+            >Scroll</span
+          >
+          <i
+            class="fa-solid fa-arrow-down text-muted-ink fa-bounce"
+            aria-hidden="true"
+          ></i>
+        </div>
+      </section>
+
+      <!-- ================= 2. STATS STRIP ================= -->
+      <section
+        id="stats"
+        class="my-8 lg:my-12 py-16 lg:py-20 border-y border-border bg-surface"
+      >
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-layer-group text-primary text-xl mb-3 fa-beat-fade"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="18"
+                data-suffix="+"
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                Projects shipped
+              </div>
+            </div>
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-industry text-primary text-xl mb-3 fa-fade"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="6"
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                Industries served
+              </div>
+            </div>
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-arrow-trend-up text-primary text-xl mb-3 fa-bounce"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="38"
+                data-suffix="%"
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                Avg. conversion lift
+              </div>
+            </div>
+            <div class="stat-item text-center">
+              <i
+                class="fa-solid fa-star text-primary text-xl mb-3 fa-beat"
+                aria-hidden="true"
+              ></i>
+              <div
+                class="stat-number text-4xl md:text-5xl font-display font-bold text-primary mb-1"
+                data-target="4.9"
+                data-decimal="1"
+              >
+                0
+              </div>
+              <div class="text-[11px] uppercase tracking-wider text-muted-ink">
+                Average client rating
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 3. FILTERS + PROJECT GRID ================= -->
+      <section id="work" class="py-20 lg:py-28 bg-background">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-10 lg:mb-12" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-folder-open mr-2 fa-beat" aria-hidden="true"></i>
+              Selected work
+            </span>
+            <h2
+              class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight"
+            >
+              Built for real businesses.<br />
+              <span class="text-primary">Designed to convert.</span>
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink leading-relaxed">
+              From restaurants to e-commerce to agency sites — each project
+              starts with the funnel, not the homepage.
+            </p>
+          </div>
+
+          <!-- Filter tabs -->
+          <div
+            class="portfolio-filters flex flex-wrap items-center justify-center gap-2 mb-10"
+            role="tablist"
+          >
+            <button
+              class="filter-btn active inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold rounded-sm border border-primary bg-primary text-background transition-colors"
+              data-filter="all"
+              role="tab"
+              aria-selected="true"
+            >
+              <i class="fa-solid fa-border-all text-[10px]" aria-hidden="true"></i>
+              All work
+            </button>
+            <button
+              class="filter-btn inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold rounded-sm border border-border bg-surface text-ink hover:border-primary hover:text-primary transition-colors"
+              data-filter="restaurant"
+              role="tab"
+              aria-selected="false"
+            >
+              <i class="fa-solid fa-utensils text-[10px]" aria-hidden="true"></i>
+              Restaurant
+            </button>
+            <button
+              class="filter-btn inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold rounded-sm border border-border bg-surface text-ink hover:border-primary hover:text-primary transition-colors"
+              data-filter="ecommerce"
+              role="tab"
+              aria-selected="false"
+            >
+              <i class="fa-solid fa-bag-shopping text-[10px]" aria-hidden="true"></i>
+              E-commerce
+            </button>
+            <button
+              class="filter-btn inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold rounded-sm border border-border bg-surface text-ink hover:border-primary hover:text-primary transition-colors"
+              data-filter="agency"
+              role="tab"
+              aria-selected="false"
+            >
+              <i class="fa-solid fa-building text-[10px]" aria-hidden="true"></i>
+              Agency
+            </button>
+            <button
+              class="filter-btn inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold rounded-sm border border-border bg-surface text-ink hover:border-primary hover:text-primary transition-colors"
+              data-filter="startup"
+              role="tab"
+              aria-selected="false"
+            >
+              <i class="fa-solid fa-rocket text-[10px]" aria-hidden="true"></i>
+              Startup
+            </button>
+          </div>
+
+          <!-- Project grid -->
+          <div class="portfolio-grid grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+            <!-- Project 1 -->
+            <article
+              class="portfolio-card use-case group rounded-sm border border-border bg-surface overflow-hidden hover:border-primary/40 transition-colors"
+              data-category="restaurant"
+            >
+              <div
+                class="relative h-48 bg-primary/5 flex items-center justify-center overflow-hidden"
+              >
+                <div
+                  class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                  aria-hidden="true"
+                ></div>
+                <i
+                  class="fa-solid fa-utensils text-5xl text-primary/30 group-hover:text-primary/50 transition-colors duration-500"
+                  aria-hidden="true"
+                ></i>
+                <span
+                  class="absolute top-3 left-3 text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-sm bg-surface/90 text-primary font-semibold border border-primary/20"
+                  >Restaurant</span
+                >
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-2 mb-2">
+                  <h3
+                    class="font-display text-lg font-bold text-ink group-hover:text-primary transition-colors"
+                  >
+                    The Pilot Chef
+                  </h3>
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs mt-1 shrink-0"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                  Rooftop café with F.R.I.E.N.D.S &amp; Marvel themes — sunsets,
+                  great food, and a reservation flow built to fill tables.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Reservations</span
+                  >
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Menu showcase</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article
+              class="portfolio-card use-case group rounded-sm border border-border bg-surface overflow-hidden hover:border-primary/40 transition-colors"
+              data-category="restaurant"
+            >
+              <div
+                class="relative h-48 bg-primary/5 flex items-center justify-center overflow-hidden"
+              >
+                <div
+                  class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                  aria-hidden="true"
+                ></div>
+                <i
+                  class="fa-solid fa-pizza-slice text-5xl text-primary/30 group-hover:text-primary/50 transition-colors duration-500"
+                  aria-hidden="true"
+                ></i>
+                <span
+                  class="absolute top-3 left-3 text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-sm bg-surface/90 text-primary font-semibold border border-primary/20"
+                  >Restaurant</span
+                >
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-2 mb-2">
+                  <h3
+                    class="font-display text-lg font-bold text-ink group-hover:text-primary transition-colors"
+                  >
+                    Canadian 2 for 1 Pizza
+                  </h3>
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs mt-1 shrink-0"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                  “2 pizzas for 1” — a bold offer-led storefront with online
+                  ordering, combo builder, and location-aware delivery.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Online ordering</span
+                  >
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Combo builder</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article
+              class="portfolio-card use-case group rounded-sm border border-border bg-surface overflow-hidden hover:border-primary/40 transition-colors"
+              data-category="restaurant"
+            >
+              <div
+                class="relative h-48 bg-primary/5 flex items-center justify-center overflow-hidden"
+              >
+                <div
+                  class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                  aria-hidden="true"
+                ></div>
+                <i
+                  class="fa-solid fa-bowl-food text-5xl text-primary/30 group-hover:text-primary/50 transition-colors duration-500"
+                  aria-hidden="true"
+                ></i>
+                <span
+                  class="absolute top-3 left-3 text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-sm bg-surface/90 text-primary font-semibold border border-primary/20"
+                  >Restaurant</span
+                >
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-2 mb-2">
+                  <h3
+                    class="font-display text-lg font-bold text-ink group-hover:text-primary transition-colors"
+                  >
+                    The BiryAn
+                  </h3>
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs mt-1 shrink-0"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                  A modern take on traditional biryani — rich flavors, premium
+                  ingredients, and a menu experience that sells the aroma before
+                  the first click.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Brand storytelling</span
+                  >
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Menu UX</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article
+              class="portfolio-card use-case group rounded-sm border border-border bg-surface overflow-hidden hover:border-primary/40 transition-colors"
+              data-category="restaurant"
+            >
+              <div
+                class="relative h-48 bg-primary/5 flex items-center justify-center overflow-hidden"
+              >
+                <div
+                  class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                  aria-hidden="true"
+                ></div>
+                <i
+                  class="fa-solid fa-cake-candles text-5xl text-primary/30 group-hover:text-primary/50 transition-colors duration-500"
+                  aria-hidden="true"
+                ></i>
+                <span
+                  class="absolute top-3 left-3 text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-sm bg-surface/90 text-primary font-semibold border border-primary/20"
+                  >Bakery</span
+                >
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-2 mb-2">
+                  <h3
+                    class="font-display text-lg font-bold text-ink group-hover:text-primary transition-colors"
+                  >
+                    Fillo
+                  </h3>
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs mt-1 shrink-0"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                  Premium pastries and desserts crafted with creativity — every
+                  bite blends flavor and finesse. A storefront that feels as
+                  good as the first bite.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Product showcase</span
+                  >
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Order flow</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 5 -->
+            <article
+              class="portfolio-card use-case group rounded-sm border border-border bg-surface overflow-hidden hover:border-primary/40 transition-colors"
+              data-category="ecommerce"
+            >
+              <div
+                class="relative h-48 bg-primary/5 flex items-center justify-center overflow-hidden"
+              >
+                <div
+                  class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                  aria-hidden="true"
+                ></div>
+                <i
+                  class="fa-solid fa-bread-slice text-5xl text-primary/30 group-hover:text-primary/50 transition-colors duration-500"
+                  aria-hidden="true"
+                ></i>
+                <span
+                  class="absolute top-3 left-3 text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-sm bg-surface/90 text-primary font-semibold border border-primary/20"
+                  >E-commerce</span
+                >
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-2 mb-2">
+                  <h3
+                    class="font-display text-lg font-bold text-ink group-hover:text-primary transition-colors"
+                  >
+                    WheatBakes
+                  </h3>
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs mt-1 shrink-0"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                  Whole-grain breads, cakes, and cookies — a clean commerce
+                  storefront that makes healthy indulgence easy to browse and
+                  easier to buy.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Catalog UX</span
+                  >
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Cart flow</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 6 -->
+            <article
+              class="portfolio-card use-case group rounded-sm border border-border bg-surface overflow-hidden hover:border-primary/40 transition-colors"
+              data-category="ecommerce"
+            >
+              <div
+                class="relative h-48 bg-primary/5 flex items-center justify-center overflow-hidden"
+              >
+                <div
+                  class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                  aria-hidden="true"
+                ></div>
+                <i
+                  class="fa-solid fa-leaf text-5xl text-primary/30 group-hover:text-primary/50 transition-colors duration-500"
+                  aria-hidden="true"
+                ></i>
+                <span
+                  class="absolute top-3 left-3 text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-sm bg-surface/90 text-primary font-semibold border border-primary/20"
+                  >E-commerce</span
+                >
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-2 mb-2">
+                  <h3
+                    class="font-display text-lg font-bold text-ink group-hover:text-primary transition-colors"
+                  >
+                    Greens &amp; More
+                  </h3>
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs mt-1 shrink-0"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                  Fresh salads, smoothies, and balanced meals — a vibrant
+                  commerce build with category browsing, subscription options,
+                  and a fast checkout.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Subscription</span
+                  >
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Quick checkout</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 7 -->
+            <article
+              class="portfolio-card use-case group rounded-sm border border-border bg-surface overflow-hidden hover:border-primary/40 transition-colors"
+              data-category="ecommerce"
+            >
+              <div
+                class="relative h-48 bg-primary/5 flex items-center justify-center overflow-hidden"
+              >
+                <div
+                  class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                  aria-hidden="true"
+                ></div>
+                <i
+                  class="fa-solid fa-mug-hot text-5xl text-primary/30 group-hover:text-primary/50 transition-colors duration-500"
+                  aria-hidden="true"
+                ></i>
+                <span
+                  class="absolute top-3 left-3 text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-sm bg-surface/90 text-primary font-semibold border border-primary/20"
+                  >E-commerce</span
+                >
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-2 mb-2">
+                  <h3
+                    class="font-display text-lg font-bold text-ink group-hover:text-primary transition-colors"
+                  >
+                    Roastown Global
+                  </h3>
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs mt-1 shrink-0"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                  Redefining coffee roasting with handpicked beans and bold
+                  global flavors — a D2C storefront built for subscription
+                  coffee and repeat orders.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >D2C storefront</span
+                  >
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Repeat purchase</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 8 -->
+            <article
+              class="portfolio-card use-case group rounded-sm border border-border bg-surface overflow-hidden hover:border-primary/40 transition-colors"
+              data-category="restaurant"
+            >
+              <div
+                class="relative h-48 bg-primary/5 flex items-center justify-center overflow-hidden"
+              >
+                <div
+                  class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                  aria-hidden="true"
+                ></div>
+                <i
+                  class="fa-solid fa-plate-wheat text-5xl text-primary/30 group-hover:text-primary/50 transition-colors duration-500"
+                  aria-hidden="true"
+                ></i>
+                <span
+                  class="absolute top-3 left-3 text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-sm bg-surface/90 text-primary font-semibold border border-primary/20"
+                  >Restaurant</span
+                >
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-2 mb-2">
+                  <h3
+                    class="font-display text-lg font-bold text-ink group-hover:text-primary transition-colors"
+                  >
+                    Wahthali
+                  </h3>
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs mt-1 shrink-0"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                  A fine-dining experience celebrating traditional Indian
+                  flavors — premium dishes, elegant storytelling, and a
+                  reservation-first layout.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Fine dining UX</span
+                  >
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Reservations</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 9 -->
+            <article
+              class="portfolio-card use-case group rounded-sm border border-border bg-surface overflow-hidden hover:border-primary/40 transition-colors"
+              data-category="agency"
+            >
+              <div
+                class="relative h-48 bg-primary/5 flex items-center justify-center overflow-hidden"
+              >
+                <div
+                  class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                  aria-hidden="true"
+                ></div>
+                <i
+                  class="fa-solid fa-users-gear text-5xl text-primary/30 group-hover:text-primary/50 transition-colors duration-500"
+                  aria-hidden="true"
+                ></i>
+                <span
+                  class="absolute top-3 left-3 text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-sm bg-surface/90 text-primary font-semibold border border-primary/20"
+                  >Agency</span
+                >
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-2 mb-2">
+                  <h3
+                    class="font-display text-lg font-bold text-ink group-hover:text-primary transition-colors"
+                  >
+                    Agency Website
+                  </h3>
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs mt-1 shrink-0"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                  Explore creative design, global collaboration, and seamless
+                  team scaling — a portfolio-led agency site built to win
+                  retainers, not just clicks.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Portfolio UX</span
+                  >
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Lead capture</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 10 -->
+            <article
+              class="portfolio-card use-case group rounded-sm border border-border bg-surface overflow-hidden hover:border-primary/40 transition-colors"
+              data-category="ecommerce"
+            >
+              <div
+                class="relative h-48 bg-primary/5 flex items-center justify-center overflow-hidden"
+              >
+                <div
+                  class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                  aria-hidden="true"
+                ></div>
+                <i
+                  class="fa-solid fa-ice-cream text-5xl text-primary/30 group-hover:text-primary/50 transition-colors duration-500"
+                  aria-hidden="true"
+                ></i>
+                <span
+                  class="absolute top-3 left-3 text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-sm bg-surface/90 text-primary font-semibold border border-primary/20"
+                  >E-commerce</span
+                >
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-2 mb-2">
+                  <h3
+                    class="font-display text-lg font-bold text-ink group-hover:text-primary transition-colors"
+                  >
+                    Fresco Scoops
+                  </h3>
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs mt-1 shrink-0"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                  Fresh, flavorful, and irresistibly creamy treats — a vibrant
+                  ice cream storefront with flavor showcases and trending scoops
+                  designed for dessert lovers.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Flavor explorer</span
+                  >
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Order online</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 11 -->
+            <article
+              class="portfolio-card use-case group rounded-sm border border-border bg-surface overflow-hidden hover:border-primary/40 transition-colors"
+              data-category="ecommerce"
+            >
+              <div
+                class="relative h-48 bg-primary/5 flex items-center justify-center overflow-hidden"
+              >
+                <div
+                  class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                  aria-hidden="true"
+                ></div>
+                <i
+                  class="fa-solid fa-burger text-5xl text-primary/30 group-hover:text-primary/50 transition-colors duration-500"
+                  aria-hidden="true"
+                ></i>
+                <span
+                  class="absolute top-3 left-3 text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-sm bg-surface/90 text-primary font-semibold border border-primary/20"
+                  >E-commerce</span
+                >
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-2 mb-2">
+                  <h3
+                    class="font-display text-lg font-bold text-ink group-hover:text-primary transition-colors"
+                  >
+                    BurgerHub
+                  </h3>
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs mt-1 shrink-0"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                  A bright, modern burger storefront with combo offers, customer
+                  favorites, and a smooth ordering flow — built to turn cravings
+                  into carts.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Combo offers</span
+                  >
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Fast checkout</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 12 -->
+            <article
+              class="portfolio-card use-case group rounded-sm border border-border bg-surface overflow-hidden hover:border-primary/40 transition-colors"
+              data-category="restaurant"
+            >
+              <div
+                class="relative h-48 bg-primary/5 flex items-center justify-center overflow-hidden"
+              >
+                <div
+                  class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                  aria-hidden="true"
+                ></div>
+                <i
+                  class="fa-solid fa-champagne-glasses text-5xl text-primary/30 group-hover:text-primary/50 transition-colors duration-500"
+                  aria-hidden="true"
+                ></i>
+                <span
+                  class="absolute top-3 left-3 text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-sm bg-surface/90 text-primary font-semibold border border-primary/20"
+                  >Restaurant</span
+                >
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-2 mb-2">
+                  <h3
+                    class="font-display text-lg font-bold text-ink group-hover:text-primary transition-colors"
+                  >
+                    Modern Restaurant
+                  </h3>
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs mt-1 shrink-0"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                  A stylish, fully responsive restaurant template featuring
+                  dining highlights, chef profiles, testimonials, and an online
+                  table reservation system.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Chef profiles</span
+                  >
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Reservations</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 13 -->
+            <article
+              class="portfolio-card use-case group rounded-sm border border-border bg-surface overflow-hidden hover:border-primary/40 transition-colors"
+              data-category="restaurant"
+            >
+              <div
+                class="relative h-48 bg-primary/5 flex items-center justify-center overflow-hidden"
+              >
+                <div
+                  class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                  aria-hidden="true"
+                ></div>
+                <i
+                  class="fa-solid fa-birthday-cake text-5xl text-primary/30 group-hover:text-primary/50 transition-colors duration-500"
+                  aria-hidden="true"
+                ></i>
+                <span
+                  class="absolute top-3 left-3 text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-sm bg-surface/90 text-primary font-semibold border border-primary/20"
+                  >Bakery</span
+                >
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-2 mb-2">
+                  <h3
+                    class="font-display text-lg font-bold text-ink group-hover:text-primary transition-colors"
+                  >
+                    Premium Bakery &amp; Pastry
+                  </h3>
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs mt-1 shrink-0"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                  A warm, elegant bakery template with product categories,
+                  specialty showcases, team profiles, and customer reviews —
+                  built for indulgence and trust.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Category UX</span
+                  >
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Reviews</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 14 -->
+            <article
+              class="portfolio-card use-case group rounded-sm border border-border bg-surface overflow-hidden hover:border-primary/40 transition-colors"
+              data-category="startup"
+            >
+              <div
+                class="relative h-48 bg-primary/5 flex items-center justify-center overflow-hidden"
+              >
+                <div
+                  class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                  aria-hidden="true"
+                ></div>
+                <i
+                  class="fa-solid fa-lightbulb text-5xl text-primary/30 group-hover:text-primary/50 transition-colors duration-500"
+                  aria-hidden="true"
+                ></i>
+                <span
+                  class="absolute top-3 left-3 text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-sm bg-surface/90 text-primary font-semibold border border-primary/20"
+                  >Startup</span
+                >
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-2 mb-2">
+                  <h3
+                    class="font-display text-lg font-bold text-ink group-hover:text-primary transition-colors"
+                  >
+                    Startup
+                  </h3>
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs mt-1 shrink-0"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                  Launch your vision with expert guidance — a startup site
+                  designed for strategic clarity, investor trust, and a clear
+                  path to first customers.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Investor-ready</span
+                  >
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Lead capture</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 15 -->
+            <article
+              class="portfolio-card use-case group rounded-sm border border-border bg-surface overflow-hidden hover:border-primary/40 transition-colors"
+              data-category="agency"
+            >
+              <div
+                class="relative h-48 bg-primary/5 flex items-center justify-center overflow-hidden"
+              >
+                <div
+                  class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                  aria-hidden="true"
+                ></div>
+                <i
+                  class="fa-solid fa-chart-pie text-5xl text-primary/30 group-hover:text-primary/50 transition-colors duration-500"
+                  aria-hidden="true"
+                ></i>
+                <span
+                  class="absolute top-3 left-3 text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-sm bg-surface/90 text-primary font-semibold border border-primary/20"
+                  >Agency</span
+                >
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-2 mb-2">
+                  <h3
+                    class="font-display text-lg font-bold text-ink group-hover:text-primary transition-colors"
+                  >
+                    Consultant Agency
+                  </h3>
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs mt-1 shrink-0"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                  Expert guidance to help businesses grow — a consultant agency
+                  site that streamlines operations, builds authority, and
+                  converts visitors into discovery calls.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Authority building</span
+                  >
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Booking flow</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 16 -->
+            <article
+              class="portfolio-card use-case group rounded-sm border border-border bg-surface overflow-hidden hover:border-primary/40 transition-colors"
+              data-category="agency"
+            >
+              <div
+                class="relative h-48 bg-primary/5 flex items-center justify-center overflow-hidden"
+              >
+                <div
+                  class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                  aria-hidden="true"
+                ></div>
+                <i
+                  class="fa-solid fa-comments-dollar text-5xl text-primary/30 group-hover:text-primary/50 transition-colors duration-500"
+                  aria-hidden="true"
+                ></i>
+                <span
+                  class="absolute top-3 left-3 text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-sm bg-surface/90 text-primary font-semibold border border-primary/20"
+                  >Agency</span
+                >
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-2 mb-2">
+                  <h3
+                    class="font-display text-lg font-bold text-ink group-hover:text-primary transition-colors"
+                  >
+                    The Consult
+                  </h3>
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square text-muted-ink text-xs mt-1 shrink-0"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <p class="text-xs text-muted-ink leading-relaxed mb-3">
+                  Unlock your company's full potential — a consulting site with
+                  tailored insights, practical frameworks, and a clear path from
+                  visitor to booked engagement.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Frameworks</span
+                  >
+                  <span
+                    class="text-[9px] px-1.5 py-0.5 rounded-sm bg-primary/10 text-primary font-medium"
+                    >Lead magnet</span
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Empty state -->
+          <div
+            id="portfolio-empty"
+            class="hidden text-center py-16"
+          >
+            <i
+              class="fa-solid fa-folder-open text-4xl text-muted-ink/40 mb-4"
+              aria-hidden="true"
+            ></i>
+            <p class="text-sm text-muted-ink">
+              No projects in this category yet — check back soon, or
+              <a href="contact.html" class="text-primary underline">tell us what you need</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 4. FEATURED CASE STUDY ================= -->
+      <section
+        id="featured"
+        class="py-20 lg:py-28 bg-surface border-y border-border"
+      >
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+            <!-- Left: mockup -->
+            <div class="relative">
+              <div
+                class="absolute -inset-4 rounded-sm bg-primary/5 blur-2xl"
+                aria-hidden="true"
+              ></div>
+              <div
+                class="relative rounded-md border border-border bg-background shadow-warm-lg overflow-hidden"
+              >
+                <!-- Chrome bar -->
+                <div
+                  class="flex items-center gap-2 px-4 py-3 border-b border-border bg-surface-raised"
+                >
+                  <span
+                    class="h-2.5 w-2.5 rounded-full bg-error/70"
+                    aria-hidden="true"
+                  ></span>
+                  <span
+                    class="h-2.5 w-2.5 rounded-full bg-warning/70"
+                    aria-hidden="true"
+                  ></span>
+                  <span
+                    class="h-2.5 w-2.5 rounded-full bg-success/70"
+                    aria-hidden="true"
+                  ></span>
+                  <span class="ml-3 text-[10px] text-muted-ink truncate"
+                    >pilotchef.com</span
+                  >
+                </div>
+                <!-- Mock content -->
+                <div class="p-6">
+                  <div
+                    class="flex items-center justify-between mb-6"
+                  >
+                    <div class="flex items-center gap-2">
+                      <span
+                        class="flex h-8 w-8 items-center justify-center rounded-sm bg-primary text-background"
+                      >
+                        <i
+                          class="fa-solid fa-utensils text-xs"
+                          aria-hidden="true"
+                        ></i>
+                      </span>
+                      <span class="text-xs font-semibold text-ink"
+                        >The Pilot Chef</span
+                      >
+                    </div>
+                    <div class="flex items-center gap-3">
+                      <span class="text-[10px] text-muted-ink">Menu</span>
+                      <span class="text-[10px] text-muted-ink">Reservations</span>
+                      <span
+                        class="text-[10px] font-semibold text-background bg-primary px-2 py-1 rounded-sm"
+                        >Book a table</span
+                      >
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-3 gap-3 mb-6">
+                    <div
+                      class="h-24 rounded-sm bg-primary/10 flex items-center justify-center"
+                    >
+                      <i
+                        class="fa-solid fa-image text-primary/40 text-lg"
+                        aria-hidden="true"
+                      ></i>
+                    </div>
+                    <div
+                      class="h-24 rounded-sm bg-primary/10 flex items-center justify-center"
+                    >
+                      <i
+                        class="fa-solid fa-image text-primary/40 text-lg"
+                        aria-hidden="true"
+                      ></i>
+                    </div>
+                    <div
+                      class="h-24 rounded-sm bg-primary/10 flex items-center justify-center"
+                    >
+                      <i
+                        class="fa-solid fa-image text-primary/40 text-lg"
+                        aria-hidden="true"
+                      ></i>
+                    </div>
+                  </div>
+                  <div class="space-y-2">
+                    <div class="h-3 w-3/4 rounded-sm bg-border"></div>
+                    <div class="h-3 w-1/2 rounded-sm bg-border"></div>
+                    <div class="h-3 w-2/3 rounded-sm bg-border"></div>
+                  </div>
+                  <div class="mt-6 flex items-center gap-3">
+                    <span
+                      class="text-[10px] font-semibold text-background bg-primary px-4 py-2 rounded-sm"
+                      >Reserve now</span
+                    >
+                    <span class="text-[10px] text-muted-ink"
+                      >or call +91 98765 43210</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: copy -->
+            <div data-masked-reveal>
+              <span
+                class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+              >
+                <i
+                  class="fa-solid fa-star mr-2 fa-beat-fade"
+                  aria-hidden="true"
+                ></i>
+                Featured case study
+              </span>
+              <h2
+                class="font-display text-3xl md:text-4xl font-bold text-ink leading-tight mb-4"
+              >
+                The Pilot Chef —<br />
+                <span class="text-primary">from menu to full tables.</span>
+              </h2>
+              <p class="text-sm text-muted-ink leading-relaxed mb-6">
+                A rooftop café with F.R.I.E.N.D.S and Marvel themes needed a
+                site that matched its personality — and actually filled
+                reservations. We built a visual-first experience with a
+                frictionless booking flow, theme-led storytelling, and
+                mobile-first performance.
+              </p>
+
+              <div class="grid grid-cols-3 gap-4 mb-8">
+                <div class="text-center p-3 rounded-sm border border-border bg-background">
+                  <p
+                    class="text-xl font-display font-bold text-primary mb-0.5"
+                  >
+                    +42%
+                  </p>
+                  <p class="text-[10px] text-muted-ink uppercase tracking-wider">
+                    Reservations
+                  </p>
+                </div>
+                <div class="text-center p-3 rounded-sm border border-border bg-background">
+                  <p
+                    class="text-xl font-display font-bold text-primary mb-0.5"
+                  >
+                    1.6s
+                  </p>
+                  <p class="text-[10px] text-muted-ink uppercase tracking-wider">
+                    Load time
+                  </p>
+                </div>
+                <div class="text-center p-3 rounded-sm border border-border bg-background">
+                  <p
+                    class="text-xl font-display font-bold text-primary mb-0.5"
+                  >
+                    3.2x
+                  </p>
+                  <p class="text-[10px] text-muted-ink uppercase tracking-wider">
+                    Mobile engagement
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex flex-col sm:flex-row gap-3">
+                <a
+                  href="contact.html"
+                  class="magnetic inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-semibold rounded-sm text-background bg-primary hover:bg-primary-500 transition-colors"
+                >
+                  <i class="fa-solid fa-rocket fa-bounce" aria-hidden="true"></i>
+                  Start a project like this
+                </a>
+                <a
+                  href="#work"
+                  class="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-semibold rounded-sm text-ink border border-border hover:border-primary hover:text-primary transition-colors"
+                >
+                  <i class="fa-solid fa-arrow-left fa-beat" aria-hidden="true"></i>
+                  Back to all work
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 5. PROCESS ================= -->
+      <section id="process" class="py-20 lg:py-28 bg-background">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16" data-masked-reveal>
+            <span
+              class="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-3 block"
+            >
+              <i class="fa-solid fa-route mr-2 fa-beat-fade" aria-hidden="true"></i>
+              How we work
+            </span>
+            <h2
+              class="font-display text-3xl md:text-4xl font-bold text-ink"
+            >
+              From brief to launch
+            </h2>
+            <p class="mt-4 text-sm text-muted-ink">
+              A four-phase engagement designed to launch fast — and keep
+              improving after.
+            </p>
+          </div>
+
+          <div class="relative">
+            <div
+              class="hidden md:block absolute top-8 left-[12%] right-[12%] h-0.5 bg-border"
+              aria-hidden="true"
+            >
+              <div id="process-line" class="h-full w-0 bg-primary"></div>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-10 md:gap-6">
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i
+                    class="fa-solid fa-magnifying-glass-chart text-primary text-lg fa-beat-fade"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">
+                  01 · Discover
+                </h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  We understand your business, audience, and the single action
+                  the site must drive — then map the funnel before any pixels
+                  move.
+                </p>
+              </div>
+
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i
+                    class="fa-solid fa-pen-ruler text-primary text-lg fa-fade"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">
+                  02 · Design
+                </h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  The high-conversion path — hero, proof, CTA — is designed
+                  first. Every layout choice has a reason behind it.
+                </p>
+              </div>
+
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i
+                    class="fa-solid fa-hammer text-primary text-lg fa-beat"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">
+                  03 · Build
+                </h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  Weekly staging builds with real content. QA covers mobile,
+                  load speed, and every edge case that matters.
+                </p>
+              </div>
+
+              <div class="process-step text-center relative">
+                <div
+                  class="step-circle w-16 h-16 mx-auto rounded-full bg-background border-2 border-primary flex items-center justify-center mb-5 relative z-10"
+                >
+                  <i
+                    class="fa-solid fa-rocket text-primary text-lg fa-shake"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+                <h3 class="font-display font-semibold text-ink mb-2">
+                  04 · Launch &amp; grow
+                </h3>
+                <p class="text-sm text-muted-ink leading-relaxed">
+                  We deploy, wire up analytics, and stay close for the first 30
+                  days — so what real visitors find is fixed fast.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 6. TESTIMONIAL ================= -->
+      <section
+        id="proof"
+        class="py-16 lg:py-20 bg-surface border-y border-border"
+      >
+        <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center" data-masked-reveal>
+          <i
+            class="fa-solid fa-quote-left text-2xl text-primary/40 mb-6 fa-beat-fade"
+            aria-hidden="true"
+          ></i>
+          <blockquote
+            class="font-display text-xl md:text-2xl font-semibold text-ink leading-snug mb-6"
+          >
+            &ldquo;We'd been burned by pretty sites that didn't convert. Inspire
+            Works started with the booking flow and worked backwards. The
+            result: more reservations in the first month than the previous
+            quarter combined.&rdquo;
+          </blockquote>
+          <div class="flex items-center justify-center gap-3">
+            <div
+              class="h-10 w-10 rounded-full bg-primary text-background flex items-center justify-center text-xs font-semibold"
+            >
+              AM
+            </div>
+            <div class="text-left">
+              <p class="text-sm font-semibold text-ink">Arjun Mehta</p>
+              <p class="text-xs text-muted-ink">
+                Owner, The Pilot Chef
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 7. CTA ================= -->
+      <section class="py-20 lg:py-28 bg-primary relative overflow-hidden">
+        <div
+          class="absolute top-0 right-0 w-72 h-72 bg-background/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="absolute bottom-0 left-0 w-56 h-56 bg-background/10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/4"
+          aria-hidden="true"
+        ></div>
+
+        <div
+          class="max-w-3xl mx-auto px-6 text-center relative z-10"
+          data-masked-reveal
+        >
+          <i
+            class="fa-solid fa-briefcase text-4xl text-background/60 mb-6 fa-bounce"
+            aria-hidden="true"
+          ></i>
+          <h2
+            class="font-display text-3xl md:text-4xl font-bold text-background mb-4"
+          >
+            Want your project to be next?
+          </h2>
+          <p class="text-base text-background/75 mb-8 max-w-xl mx-auto">
+            Tell us what you're building. We'll map the honest fastest path to a
+            site that actually converts — and show you similar work we've
+            shipped.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-3 justify-center">
+            <a
+              href="contact.html"
+              class="magnetic inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-primary bg-background hover:bg-surface transition-colors"
+            >
+              <i class="fa-solid fa-rocket fa-bounce" aria-hidden="true"></i>
+              Book a scoping call
+            </a>
+            <a
+              href="services.html"
+              class="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-sm text-background border-2 border-background/30 hover:border-background hover:bg-background/10 transition-colors"
+            >
+              <i class="fa-solid fa-layer-group fa-beat" aria-hidden="true"></i>
+              Explore services
+            </a>
+          </div>
+          <p class="mt-6 text-[10px] text-background/60">
+            <i
+              class="fa-solid fa-circle-check mr-1 fa-fade"
+              aria-hidden="true"
+            ></i>
+            Free scoping call. Fixed quote. You own the site.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <!-- ================= GSAP ANIMATIONS ================= -->
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+
+      const reduceMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
+
+      /* ---------- Hero entrance ---------- */
+      if (!reduceMotion) {
+        const heroTl = gsap.timeline({
+          defaults: { ease: "power3.out" },
+          delay: 0.15,
+        });
+        gsap.set(
+          [
+            ".hero-eyebrow",
+            ".hero-title",
+            ".hero-subtitle",
+            ".hero-cta",
+            ".hero-trust",
+            ".hero-scroll",
+          ],
+          { opacity: 0, y: 24 },
+        );
+
+        heroTl
+          .to(".hero-eyebrow", { opacity: 1, y: 0, duration: 0.5 })
+          .to(".hero-title", { opacity: 1, y: 0, duration: 0.8 }, "-=0.3")
+          .to(".hero-subtitle", { opacity: 1, y: 0, duration: 0.6 }, "-=0.4")
+          .to(".hero-cta", { opacity: 1, y: 0, duration: 0.5 }, "-=0.3")
+          .to(".hero-trust", { opacity: 1, y: 0, duration: 0.4 }, "-=0.2")
+          .to(".hero-scroll", { opacity: 1, y: 0, duration: 0.4 }, "-=0.2");
+      }
+
+      /* ---------- Masked word reveal ---------- */
+      function splitMaskedReveal(element) {
+        const heading = element.querySelector("h1, h2, h3");
+        if (!heading) return;
+
+        heading.setAttribute("aria-label", heading.textContent.trim());
+        const walker = document.createTreeWalker(heading, NodeFilter.SHOW_TEXT);
+        const textNodes = [];
+        while (walker.nextNode()) textNodes.push(walker.currentNode);
+
+        textNodes.forEach((textNode) => {
+          const fragment = document.createDocumentFragment();
+          textNode.textContent.split(/(\s+)/).forEach((part) => {
+            if (!part.trim()) {
+              fragment.appendChild(document.createTextNode(part));
+              return;
+            }
+            const mask = document.createElement("span");
+            mask.className = "inline-block overflow-hidden align-bottom";
+            mask.setAttribute("aria-hidden", "true");
+            const word = document.createElement("span");
+            word.className = "inline-block";
+            word.setAttribute("data-word", "");
+            word.textContent = part;
+            mask.appendChild(word);
+            fragment.appendChild(mask);
+          });
+          textNode.parentNode.replaceChild(fragment, textNode);
+        });
+      }
+
+      document.querySelectorAll("[data-masked-reveal]").forEach((el) => {
+        if (reduceMotion) return;
+        splitMaskedReveal(el);
+        const words = el.querySelectorAll("[data-word]");
+        if (!words.length) return;
+        gsap.fromTo(
+          words,
+          { yPercent: 110 },
+          {
+            yPercent: 0,
+            duration: 0.7,
+            ease: "power3.out",
+            stagger: 0.03,
+            scrollTrigger: { trigger: el, start: "top 82%", once: true },
+          },
+        );
+      });
+
+      /* ---------- Portfolio cards entrance ---------- */
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".portfolio-card",
+          { opacity: 0, y: 24 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.5,
+            stagger: 0.06,
+            ease: "power2.out",
+            scrollTrigger: {
+              trigger: "#work",
+              start: "top 78%",
+              once: true,
+            },
+          },
+        );
+      }
+
+      /* ---------- Filtering ---------- */
+      const filterBtns = document.querySelectorAll(".filter-btn");
+      const cards = document.querySelectorAll(".portfolio-card");
+      const emptyState = document.getElementById("portfolio-empty");
+
+      function filterProjects(filter) {
+        let visibleCount = 0;
+        cards.forEach((card) => {
+          const match =
+            filter === "all" || card.dataset.category === filter;
+          if (match) {
+            card.classList.remove("hidden");
+            visibleCount++;
+          } else {
+            card.classList.add("hidden");
+          }
+        });
+        if (emptyState) {
+          emptyState.classList.toggle("hidden", visibleCount > 0);
+        }
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterBtns.forEach((b) => {
+            b.classList.remove(
+              "active",
+              "border-primary",
+              "bg-primary",
+              "text-background",
+            );
+            b.classList.add(
+              "border-border",
+              "bg-surface",
+              "text-ink",
+            );
+            b.setAttribute("aria-selected", "false");
+          });
+          btn.classList.add(
+            "active",
+            "border-primary",
+            "bg-primary",
+            "text-background",
+          );
+          btn.classList.remove("border-border", "bg-surface", "text-ink");
+          btn.setAttribute("aria-selected", "true");
+
+          filterProjects(btn.dataset.filter);
+
+          if (!reduceMotion) {
+            gsap.fromTo(
+              ".portfolio-card:not(.hidden)",
+              { opacity: 0, y: 16 },
+              {
+                opacity: 1,
+                y: 0,
+                duration: 0.35,
+                stagger: 0.04,
+                ease: "power2.out",
+                overwrite: true,
+              },
+            );
+          }
+        });
+      });
+
+      /* ---------- Process: line draw + step stagger ---------- */
+      const processLine = document.getElementById("process-line");
+      if (processLine && !reduceMotion) {
+        gsap.to(processLine, {
+          width: "100%",
+          ease: "none",
+          scrollTrigger: {
+            trigger: "#process",
+            start: "top 70%",
+            end: "bottom 60%",
+            scrub: 1,
+          },
+        });
+      }
+      if (!reduceMotion) {
+        gsap.fromTo(
+          ".process-step",
+          { opacity: 0, y: 40 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.7,
+            stagger: 0.15,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: "#process",
+              start: "top 75%",
+              once: true,
+            },
+          },
+        );
+      }
+
+      /* ---------- Stats count-up ---------- */
+      document.querySelectorAll(".stat-number").forEach((el) => {
+        const target = parseFloat(el.dataset.target);
+        const decimals = parseInt(el.dataset.decimal || 0, 10);
+        const suffix = el.dataset.suffix || "";
+        const counter = { val: 0 };
+
+        if (reduceMotion) {
+          el.textContent =
+            (decimals > 0 ? target.toFixed(decimals) : Math.round(target)) +
+            suffix;
+          return;
+        }
+
+        gsap.to(counter, {
+          val: target,
+          duration: 1.8,
+          ease: "power2.out",
+          scrollTrigger: { trigger: "#stats", start: "top 85%", once: true },
+          onUpdate: () => {
+            const display =
+              decimals > 0
+                ? counter.val.toFixed(decimals)
+                : Math.round(counter.val);
+            el.textContent = display + suffix;
+          },
+        });
+      });
+
+      /* ---------- Magnetic buttons ---------- */
+      if (!reduceMotion) {
+        document.querySelectorAll(".magnetic").forEach((btn) => {
+          btn.addEventListener("mousemove", (e) => {
+            const rect = btn.getBoundingClientRect();
+            const x = e.clientX - rect.left - rect.width / 2;
+            const y = e.clientY - rect.top - rect.height / 2;
+            gsap.to(btn, {
+              x: x * 0.15,
+              y: y * 0.15,
+              duration: 0.3,
+              ease: "power2.out",
+            });
+          });
+          btn.addEventListener("mouseleave", () => {
+            gsap.to(btn, {
+              x: 0,
+              y: 0,
+              duration: 0.4,
+              ease: "elastic.out(1, 0.4)",
+            });
+          });
+        });
+      }
+
+      /* ---------- Reduced motion safety ---------- */
+      if (reduceMotion) {
+        gsap.globalTimeline.clear();
+        gsap.set(
+          [
+            ".hero-eyebrow",
+            ".hero-title",
+            ".hero-subtitle",
+            ".hero-cta",
+            ".hero-trust",
+            ".hero-scroll",
+            ".portfolio-card",
+            ".process-step",
+            "[data-masked-reveal]",
+            "[data-word]",
+          ],
+          { opacity: 1, y: 0, x: 0, scale: 1 },
+        );
+      }
+    </script>
+    <script src="./js/navbar.js"></script>
+    <script src="./js/footer.js"></script>
+  </body>
+</html>
